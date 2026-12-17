@@ -30,7 +30,41 @@ footer{background:linear-gradient(90deg,#4e81f5,#4777f4);color:#fff;margin:32px 
 .offergrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:18px 0}.offergrid article{overflow-wrap:anywhere}.offergrid article>button{margin-top:auto}.opportunity .soft{border-left:3px solid #82a5ff}.top nav{gap:clamp(10px,2.5vw,44px)}.top nav button{white-space:nowrap}.sign .more{color:#204dc1;background:white}.heading>.flex{flex-wrap:wrap}.opportunity .pill{color:#2253cb}.offergrid .face{width:46px;height:46px}
 @media(max-width:1040px){.offergrid{grid-template-columns:1fr 1fr}.top nav{gap:12px}}
 @media(max-width:710px){.offergrid{grid-template-columns:1fr}.top nav{gap:0;justify-content:space-between}.top nav button{font-size:clamp(11px,3.25vw,14px);padding:0}.home .heading p{max-width:214px}.top .account>div{right:-50px}}
-</style><style>.coachIntro{margin-bottom:18px;background:linear-gradient(110deg,#fff,#e4ecff 65%,#f2edff);padding:18px 22px}.coachGrid{grid-template-columns:1.3fr 1fr;align-items:start}.coachGrid .reason p{color:#324466}.coachGrid textarea{background:#f8faff}.coachGrid .sign{background:linear-gradient(110deg,#315dee,#8975f4)}.coachGrid .sign svg{display:none}.coachGrid .sign>*:not(svg){max-width:100%}.coachGrid .sign:after{content:'✦';position:absolute;right:18px;top:-40px;font-size:156px;color:#ffffff20;pointer-events:none}.coachGrid .sign{gap:8px}.coachGrid .sign h2{font-size:25px}.coachGrid .sign p{font-size:14px}.coachGrid select{width:100%}.coachGrid .spread label{min-width:117px}.coachGrid .reason{padding-block:10px}.top nav{gap:clamp(9px,1.8vw,32px)}@media(max-width:1000px){.coachGrid{grid-template-columns:1fr}.top nav{gap:8px}.top nav button{font-size:13px}}@media(max-width:650px){.top nav{gap:15px;overflow-x:auto;justify-content:start}.top nav button{flex:none}.coachIntro .flex{align-items:start}.coachIntro .ico{display:none}.home .heading{gap:16px}.coachIntro{flex-wrap:wrap}}</style><style>.linkWeek{display:flex;align-items:center;gap:8px;color:#355ea6;font-size:13px}.linkWeek input{width:16px;height:16px;margin:0;accent-color:#315feb}</style><header id="head"></header><main id="app"></main><dialog id="modal"></dialog>
+</style><style>.coachIntro{margin-bottom:18px;background:linear-gradient(110deg,#fff,#e4ecff 65%,#f2edff);padding:18px 22px}.coachGrid{grid-template-columns:1.3fr 1fr;align-items:start}.coachGrid .reason p{color:#324466}.coachGrid textarea{background:#f8faff}.coachGrid .sign{background:linear-gradient(110deg,#315dee,#8975f4)}.coachGrid .sign svg{display:none}.coachGrid .sign>*:not(svg){max-width:100%}.coachGrid .sign:after{content:'✦';position:absolute;right:18px;top:-40px;font-size:156px;color:#ffffff20;pointer-events:none}.coachGrid .sign{gap:8px}.coachGrid .sign h2{font-size:25px}.coachGrid .sign p{font-size:14px}.coachGrid select{width:100%}.coachGrid .spread label{min-width:117px}.coachGrid .reason{padding-block:10px}.top nav{gap:clamp(9px,1.8vw,32px)}@media(max-width:1000px){.coachGrid{grid-template-columns:1fr}.top nav{gap:8px}.top nav button{font-size:13px}}@media(max-width:650px){.top nav{gap:15px;overflow-x:auto;justify-content:start}.top nav button{flex:none}.coachIntro .flex{align-items:start}.coachIntro .ico{display:none}.home .heading{gap:16px}.coachIntro{flex-wrap:wrap}}</style><style>.linkWeek{display:flex;align-items:center;gap:8px;color:#355ea6;font-size:13px}.linkWeek input{width:16px;height:16px;margin:0;accent-color:#315feb}</style><style>
+.studentFollowups{display:flex;flex-direction:column;gap:14px}
+.studentSectionHead{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.studentSectionHead p{margin-top:3px;font-size:13px}
+.followupCard{min-height:150px;justify-content:space-between;gap:10px;padding:15px 16px}
+.followupTop{display:flex;align-items:center;gap:11px;min-width:0}
+.followupTop .face{width:44px;height:44px}
+.followupName{min-width:0}
+.followupName strong{font-size:16px}
+.followupName small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.followupMeta{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px}
+.followupMeta b,.directoryCardFoot b{color:#2859de;font-weight:600}
+.followupNext{line-height:1.5}
+.statusChip{display:inline-flex;align-items:center;border-radius:999px;padding:3px 9px;font-size:12px;font-weight:600;white-space:nowrap;background:#eef2f7;color:#596782}
+.statusChip.review{background:#fff0e7;color:#c94d1d}
+.statusChip.working{background:#edf4ff;color:#315feb}
+.statusChip.planning{background:#f2edff;color:#7954bf}
+.statusChip.done{background:#e9f4ee;color:#267761}
+.directory{padding:16px;display:flex;flex-direction:column;gap:12px}
+.directoryTools{display:grid;grid-template-columns:minmax(220px,2fr) repeat(2,minmax(145px,1fr));gap:10px}
+.directoryTools input,.directoryTools select{width:100%;height:44px;margin:0}
+.directoryCount{font-size:13px}
+.directoryGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.directoryCard{min-width:0;min-height:112px;display:flex;flex-direction:column;justify-content:space-between;gap:14px;text-align:left;border:1px solid #e3e7e4;border-radius:14px;padding:14px;background:white}
+.directoryCard:hover{transform:translateY(-2px);border-color:#aac5ff;color:inherit}
+.directoryPerson{display:flex;align-items:center;gap:11px;min-width:0}
+.directoryPerson .face{width:44px;height:44px}
+.directoryPerson strong{display:block;font-size:16px}
+.directoryPerson small{display:block;margin-top:3px}
+.directoryCardFoot{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12px}
+.directoryEmpty{grid-column:1/-1;text-align:center;padding:28px;color:#69777c}
+@media(max-width:900px){.directoryGrid{grid-template-columns:repeat(2,minmax(0,1fr))}.directoryTools{grid-template-columns:repeat(2,minmax(0,1fr))}.directoryTools input{grid-column:1/-1}}
+@media(max-width:650px){.studentSectionHead{align-items:flex-start;flex-direction:column}.followupCard:last-child{grid-column:1/-1;flex-direction:column;align-items:stretch}.directoryGrid,.directoryTools{grid-template-columns:1fr}.directoryTools input{grid-column:auto}.directoryCard{min-height:100px}}
+</style>
+<header id="head"></header><main id="app"></main><dialog id="modal"></dialog>
 <style>
 @media(max-width:710px){.top nav{gap:0;justify-content:space-between}.top nav button{font-size:clamp(11px,3.35vw,14px);padding:0}}
 #quickFrame{border:0;display:block;width:100%;height:680px;scroll-margin-top:95px}
@@ -153,6 +187,7 @@ const sample=['下课后赶去图书馆的同学，来杯醒脑拿铁吗？下�
 const positions=[[14,25],[74,22],[48,44],[23,72],[74,74],[27,19],[87,30],[56,52],[34,83],[86,83],[30,34],[65,23],[41,58],[63,86],[9,43]]
 const base='拾光咖啡 · 校园营销季',key='paths-fde-1'
 let S={},i=0,page=5,filter=-1,view=0,draft='',level=1,project=base,mode='离线模拟',busy=false
+let directoryQuery='',directoryStatus='全部状态',directoryDirection=-1
 try{S=JSON.parse(localStorage.getItem(key))||{}}catch{}
 const esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),get=n=>S[n]||{},dir=n=>get(n).d??groups[n],cur=()=>get(i),save=()=>{try{localStorage.setItem(key,JSON.stringify(S))}catch{}},records=n=>get(n).log||[],last=n=>records(n).at(-1),status=n=>get(n).task?'待提交':last(n)?.confirmed?'已复核':last(n)?'待复核':'待安排'
 const goalTasks=['把方案整理成一份可交给门店执行的工作单，标清时间和负责人。','准备 60 秒答辩，预判评委的一个质疑并用数据回应。','说说哪一步最吸引你，下一次想换哪个岗位。','核算每单能留下多少钱，提出一个控制亏损的办法。','选一个课堂概念解释方案，并给出一个反例。']
@@ -208,7 +243,7 @@ return `<svg class="face" viewBox="0 0 64 64" aria-hidden="true"><rect width="64
 function btn(t,a,c='plain'){return `<button class="${c}" onclick="${a}">${t}</button>`}
 function go(p,n=i){if(busy)return;if(p===0&&filter>=0&&dir(n)!==filter)filter=-1;i=n;page=p;modal.close();if(p===1){let m=mentorOf(i);goal=m?.confirmed?m.aim:dir(i);pending=m?.confirmed?m.role:last(i)?.d??dir(i);draft='';level=cur().task?.l??recent(i,pending)?.nextLevel??[1,2,0,1,1,0,1,0,2,0,2,1,0,1,1][i];project=cur().task?.project||base}render();scrollTo(0,0)}
 function tabs(arr,active,fn){return '<div class="switch">'+arr.map((t,k)=>btn(t,fn+'('+k+')',k===active?'active':'')).join('')+'</div>'}
-function reset(){if(confirm('清除本次演示的任务和作品，恢复初始班级？')){S={};seedPortfolio();save();filter=-1;view=0;cohort=0;go(5,0)}}
+function reset(){if(confirm('清除本次演示的任务和作品，恢复初始班级？')){S={};seedPortfolio();save();filter=-1;view=0;directoryQuery='';directoryStatus='全部状态';directoryDirection=-1;go(5,0)}}
 function show(html){modal.innerHTML='<div class="stack">'+html+'</div>';modal.showModal()}
 function person(n){return `<div class="flex person">${face(n)}<div><h2>${names[n]}</h2><small>电商 2401 · ${dirs[dir(n)]}方向　${status(n)}</small></div></div>`}
 function title(t,s,b=''){return `<div class="row heading"><div><h1>${!t.startsWith('你好')&&t.length<=7?t.slice(0,-2)+'<em>'+t.slice(-2)+'</em>':t}</h1><p>${s}</p></div>${b}</div>`}
@@ -216,6 +251,44 @@ function choose(n){if(filter>=0&&dir(n)!==filter)filter=-1;i=n;render()}
 function changeView(v){view=v;render()}
 function group(d){filter=d;if(d>=0&&dir(i)!==d)i=names.findIndex((_,n)=>dir(n)===d);render()}
 function roster(all=false){return '<div class="list">'+names.map((t,n)=>!all&&filter>=0&&dir(n)!==filter?'':btn(face(n)+'<div>'+t+'<small>'+jobs[dir(n)]+' · '+status(n)+'</small></div>',all?'go(1,'+n+')':'inspect('+n+')','flex '+(i===n?'chosen':''))).join('')+'</div>'}
+function attentionRank(n){
+ const order={'待复核':0,'待提交':1,'待安排':2,'已复核':3}
+ return order[status(n)]??4
+}
+function directoryStudents(){
+ const query=directoryQuery.trim().toLowerCase()
+ return names.map((_,n)=>n).filter(n=>{
+  const role=get(n).task?.d??last(n)?.d??dir(n)
+  const searchText=(names[n]+' '+dirs[dir(n)]+' '+jobs[role]+' '+status(n)).toLowerCase()
+  return (!query||searchText.includes(query))&&(directoryStatus==='全部状态'||status(n)===directoryStatus)&&(directoryDirection<0||dir(n)===directoryDirection)
+ }).sort((a,b)=>attentionRank(a)-attentionRank(b)||a-b)
+}
+function statusTone(n){
+ return status(n)==='待复核'?'review':status(n)==='待提交'?'working':status(n)==='待安排'?'planning':'done'
+}
+function directoryCard(n){
+ const role=get(n).task?.d??last(n)?.d??dir(n)
+ return '<button class="directoryCard" type="button" onclick="inspect('+n+')" aria-label="查看'+names[n]+'的成长档案，当前状态'+status(n)+'"><div class="directoryPerson">'+face(n)+'<div><strong>'+esc(names[n])+'</strong><small>'+dirs[dir(n)]+'方向 · '+jobs[role]+'</small></div></div><div class="directoryCardFoot"><span class="statusChip '+statusTone(n)+'">'+status(n)+'</span><b>查看档案 →</b></div></button>'
+}
+function directoryRoster(){
+ const states=['全部状态','待复核','待提交','待安排','已复核']
+ const stateOptions=states.map(s=>'<option value="'+s+'"'+(directoryStatus===s?' selected':'')+'>'+s+'</option>').join('')
+ const directionOptions='<option value="-1">全部方向</option>'+dirs.map((d,n)=>'<option value="'+n+'"'+(directoryDirection===n?' selected':'')+'>'+d+'</option>').join('')
+ const results=directoryStudents()
+ return '<div class="directory"><div class="directoryTools"><input type="search" aria-label="搜索学生姓名、方向或岗位" placeholder="搜索姓名、方向或岗位" value="'+esc(directoryQuery)+'" oninput="updateDirectoryQuery(this.value)"><select aria-label="按状态筛选" onchange="setDirectoryStatus(this.value)">'+stateOptions+'</select><select aria-label="按发展方向筛选" onchange="setDirectoryDirection(this.value)">'+directionOptions+'</select></div><p class="directoryCount" id="directoryCount">显示 '+results.length+' 位学生，共 '+names.length+' 位</p><div class="directoryGrid" id="directoryGrid">'+(results.length?results.map(directoryCard).join(''):'<div class="directoryEmpty">没有找到符合条件的学生，试试调整筛选条件。</div>')+'</div></div>'
+}
+function refreshDirectory(){
+ const grid=document.getElementById('directoryGrid'),count=document.getElementById('directoryCount')
+ if(!grid||!count)return
+ const results=directoryStudents()
+ count.textContent='显示 '+results.length+' 位学生，共 '+names.length+' 位'
+ grid.innerHTML=results.length?results.map(directoryCard).join(''):'<div class="directoryEmpty">没有找到符合条件的学生，试试调整筛选条件。</div>'
+}
+function updateDirectoryQuery(value){directoryQuery=value;refreshDirectory()}
+function setDirectoryStatus(value){directoryStatus=value;refreshDirectory()}
+function setDirectoryDirection(value){directoryDirection=Number(value);refreshDirectory()}
+function openRoster(){view=1;filter=-1;directoryQuery='';directoryStatus='全部状态';directoryDirection=-1;go(0)}
+
 function inspect(n){choose(n);profile()}
 
 function map(){
@@ -225,9 +298,10 @@ ${[[15,8],[83,9],[49,27],[15,88],[84,60]].map(([x,y],k)=>`<button class="zone" s
 ${positions.map(([x,y],n)=>`<button title="${names[n]}" onclick="choose(${n})" class="pin ${get(n).task?'await':last(n)?.confirmed?'done':last(n)?'await':''} ${i===n?'sel':''}" style="left:${x}%;top:${y}%;opacity:${filter<0||dir(n)===filter?1:.18}" ${filter>=0&&dir(n)!==filter?'disabled':''}>${face(n)}<span>${names[n]}</span></button>`).join('')}</div>`}
 function evidence(n){if(n>=5)return ['曾为社团写过招新标题，还没有独立跟进报名转化。','上次实训能解释流量变化，尚未排除时段影响。','做过一次顾客访谈，希望再了解收银岗位。','主动比较过两家供应商报价，尚未评估销量波动。','能区分冲动消费与计划消费，还需结合门店实例。','独立做过宣传片，尚未比较不同开场的留存。','能做简单图表，还需要练习选择合理的对照组。','擅长整理访谈记录，想尝试独立提问。','尝试用问卷分析消费行为，还没做过反例分析。','能写清新品卖点，尚未设计到店转化环节。'][n-5];return ['两次脚本都从同学的校园生活切入，尚未独立策划活动。','能独立计算转化率，上次复盘还主动比较了两组数据。','体验过门店接待，想尝试一个新的岗位。','完成了套餐成本表，还需要验证定价依据。','能解释消费动机，尝试将理论应用到门店案例。'][groups[n]]}
 function insight(){let r=last(i);return `${!r&&!cur().task?'<div class="reason"><small>待验证的问题</small><h3>'+probes[dir(i)]+'</h3></div>':''}<div class="note"><h3 class="accent">✦　${r?'最新实训反馈':'潜力线索'}</h3><p>${esc(r?.feedback||evidence(i))}</p></div><div><small>建议下一步</small><h3>${esc(cur().task?.text||r?.next||req[dir(i)])}</h3></div>`}
-function dashboard(){return title('班级成长沙盘','电子商务 2401 班　 /　15 名学生　 /　新商科实训','<div class="flex">'+btn('成长回放','replay()','')+btn('✦　发现潜力','discover()','primary')+'</div>')+`<div class="grid"><section class="box map"><div class="row"><h2>发展方向分布</h2>${tabs(['地图','名单'],view,'changeView')}</div>${view?'<div style="padding:12px">'+roster()+'</div>':map()}<div class="row legend">${['全部',...dirs].map((t,n)=>btn((n?'<b class="dot" style="background:'+colors[n-1]+'"></b>':'')+t,'group('+(n-1)+')',filter===n-1?'soft':'plain')).join('')}</div></section>
-<aside class="box stack"><div class="row"><h2>潜力观察</h2>${btn('完整画像 ↗','profile()','plain accent')}</div>${person(i)}${insight()}${btn(cur().task?'查看已下发任务 →':status(i)==='待复核'?'复核作品 →':'为'+names[i]+'安排任务 →',status(i)==='待复核'?'review()':'go(1)','primary')}</aside></div>
-<section class="box stack"><div class="row"><h2>培养跟进</h2>${btn('查看全部记录 →','go(2)')}</div>${[...new Set([...names.map((_,n)=>n).filter(n=>get(n).task||last(n)),0,1,2])].slice(0,3).map(n=>`<div class="row line"><div class="flex">${face(n)}<b>${names[n]}</b><span class="pill">${dirs[dir(n)]}</span></div><p>${esc(get(n).task?.project||last(n)?.project||jobs[dir(n)])}</p>${btn(status(n)+'　›','go('+(last(n)&&!get(n).task?2:1)+','+n+')','plain accent')}</div>`).join('')}</section>`}
+function dashboard(){
+ const legend=view?'':'<div class="row legend">'+['全部',...dirs].map((t,n)=>btn((n?'<b class="dot" style="background:'+colors[n-1]+'"></b>':'')+t,'group('+(n-1)+')',filter===n-1?'soft':'plain')).join('')+'</div>'
+ return title('班级成长总览','电子商务 2401 班　 /　15 名学生　 /　新商科实训','<div class="flex">'+btn('成长回放','replay()','')+btn('✦　发现潜力','discover()','primary')+'</div>')+'<div class="grid"><section class="box map"><div class="row"><h2>'+(view?'班级学生名单':'发展方向分布')+'</h2>'+tabs(['地图总览','学生名单'],view,'changeView')+'</div>'+(view?directoryRoster():map())+legend+'</section><aside class="box stack"><div class="row"><h2>潜力观察</h2>'+btn('完整画像 ↗','profile()','plain accent')+'</div>'+person(i)+insight()+btn(cur().task?'查看已下发任务 →':status(i)==='待复核'?'复核作品 →':'为'+names[i]+'安排任务 →',status(i)==='待复核'?'review()':'go(1)','primary')+'</aside></div><section class="box stack"><div class="row"><h2>培养跟进</h2>'+btn('查看全部记录 →','go(2)')+'</div>'+[...new Set([...names.map((_,n)=>n).filter(n=>get(n).task||last(n)),0,1,2])].slice(0,3).map(n=>'<div class="row line"><div class="flex">'+face(n)+'<b>'+names[n]+'</b><span class="pill">'+dirs[dir(n)]+'</span></div><p>'+esc(get(n).task?.project||last(n)?.project||jobs[dir(n)])+'</p>'+btn(status(n)+'　›','go('+(last(n)&&!get(n).task?2:1)+','+n+')','plain accent')+'</div>').join('')+'</section>'
+}
 function profile(){show('<div class="row"><h2>成长画像</h2>'+btn('关闭 ×','modal.close()')+'</div>'+person(i)+'<div class="soft">上次实训 · '+evidence(i)+'</div>'+insight()+historyList()+btn('安排实训','go(1)','primary'))}
 function historyList(){return records(i).slice().reverse().map(r=>`<details class="line"><summary>${esc(r.project)} · ${r.confirmed?'已复核':'待复核'} · ${levels[r.l]}</summary><p class="copy">${esc(r.work)}</p><b>${esc(r.feedback)}</b><p>${esc(r.next)} · ${r.source}</p></details>`).join('')}
 function picker(){return '<select aria-label="切换学生" onchange="go(page,+this.value)">'+names.map((t,n)=>'<option value="'+n+'" '+(n===i?'selected':'')+'>'+t+' · '+dirs[dir(n)]+'</option>').join('')+'</select>'}
@@ -276,7 +350,6 @@ function confirmReview(){let r=last(i);r.nextLevel=+document.querySelector('#nex
 function track(){return title('培养档案','按学生查看作品原文、反馈与下一步安排。',picker())+'<div class="grid"><div class="box stack">'+person(i)+stampSummary(true)+(mentorOf(i)?.confirmed?planBox(mentorOf(i),true):'')+(cur().task?taskBox(cur().task):'')+(last(i)?feedback(last(i))+btn('复核与调整','review()','primary')+historyList():'<p>尚无新作品</p>')+btn('安排下一项任务','go(1)','')+'</div><div class="box stack"><h2>班级进度</h2>'+names.map((t,n)=>btn(t+'　·　'+status(n),'go(2,'+n+')',i===n?'soft':'plain')).join('')+'</div></div>'}
 function skills(){let r=last(i);if(!r)return '';return '<h3>本次能力线索 · '+jobs[r.d]+'</h3>'+r.skills.map(([t,y])=>'<div class="row line">'+t+'<span class="pill">'+(y?'找到相关表述':'待探索')+'</span></div>').join('')+'<small>关键词仅供定位，是否掌握由教师结合原文判断。</small>'}
 function passport(){return title('成长护照','我的作品与实践记录','<div class="flex">'+btn('实践简历','resume()','more')+picker()+'</div>')+'<div class="grid"><div class="box stack">'+person(i)+stampSummary()+skills()+'<h2>实践证据</h2>'+historyList()+'<div class="soft">初始记录　'+evidence(i)+'</div>'+btn('探索其他岗位','explore()','')+'</div><div class="box stack">'+route()+btn('返回实训空间','go(3)','primary')+'</div></div>'}
-let cohort=0
 const palettes=[['#eff5ff','#d0e3ff','#194ec6','#3667ec'],['#5558f3','#ba9afa','#fff','#7954ef'],['#fff2e9','#fce5e8','#c63e36','#ff7666'],['#e9fbfd','#d1f1fd','#007f88','#14c1c9'],['#f1f4ff','#dce9ff','#224dbd','#4575f7']]
 function artwork(n){
 const c=palettes[n][3],id='art'+n
@@ -288,11 +361,29 @@ const drawings=[
 [0,1,2].map(k=>`<g transform="translate(${21+k*32} ${88-k*18})"><path d="M0 0L16-7L34 0L18 8Z" fill="#fff"/><path d="M0 0L18 8V${20+k*18}L0 ${13+k*18}Z" fill="url(#light)"/><path d="M18 8L34 0V${13+k*18}L18 ${20+k*18}Z" fill="url(#shade)"/></g>`).join('')+'<path d="M12 79Q71 56 92 20L80 15L118 2L114 42L103 31Q78 62 12 79" fill="url(#shade)" stroke="#ffffff88"/>']
 return `<svg viewBox="0 0 145 116" aria-hidden="true"><defs><linearGradient id="shade" x2=".8" y2="1"><stop stop-color="#ffffff"/><stop offset=".44" stop-color="${c}" stop-opacity=".65"/><stop offset="1" stop-color="${c}"/></linearGradient><linearGradient id="light" x2=".9" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="${c}" stop-opacity=".42"/></linearGradient></defs><ellipse cx="77" cy="103" rx="62" ry="9" fill="${c}" opacity=".12"/>${drawings[n]}</svg>`.replaceAll('shade',id+'s').replaceAll('light',id+'l')}
 function tiny(k){return `<span class="ico" style="--a:${['#ffbc69','#9984f5','#6597ff','#5bd5b7','#a882ee'][k]};--b:${['#f5a345','#6762ee','#537bea','#20ba96','#8662de'][k]}"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="${['M6 3h12v18l-6-4-6 4z M10 9h4M12 7v4','M2 8l10-5 10 5-10 5zM3 12l9 5 9-5M3 16l9 5 9-5','M12 6Q7 3 3 5v14q4-2 9 1 5-3 9-1V5q-4-2-9 1v14','M5 4h14q2 0 2 2v10q0 2-2 2h-5l-4 3v-3H5q-2 0-2-2V6q0-2 2-2M8 11h.1M12 11h.1M16 11h.1','M4 14v-3a8 8 0 0 1 16 0v6q0 4-7 4M4 12h3v6H4zM20 12h-3v6h3z'][k]}"/></svg></span>`}
-function changeCohort(k){cohort=Math.min(2,Math.max(0,Math.floor(+k||0)));render()}
 function openReview(){let n=names.findIndex((_,n)=>status(n)==='待复核');go(2,n<0?i:n)}
+function shortcutCard(item,n){
+ const [t,s,p,f,a,action]=item
+ return '<button class="tile" onclick="'+action+'"><div class="cover" style="--pale:'+palettes[n][0]+';--tone:'+palettes[n][1]+';--fg:'+palettes[n][2]+'"><strong>'+t+'</strong><span>'+s+'</span>'+artwork(n)+'</div><p>'+p+'</p><div class="end">'+f+'<b>'+a+' →</b></div></button>'
+}
+function followupStudents(){
+ return names.map((_,n)=>n).sort((a,b)=>attentionRank(a)-attentionRank(b)||a-b).slice(0,5)
+}
+function followupHint(n){
+ const state=status(n)
+ if(state==='待复核')return '下一步：复核最新实训作品'
+ if(state==='待提交')return '下一步：等待学生提交作品'
+ if(state==='待安排')return '下一步：安排一项适合的实训'
+ return '最新作品已复核，可回看成长记录'
+}
+function followupCard(n){
+ const role=get(n).task?.d??last(n)?.d??dir(n)
+ return '<button class="brief followupCard" type="button" onclick="inspect('+n+')" aria-label="查看'+names[n]+'成长档案，当前状态'+status(n)+'"><div class="followupTop">'+face(n)+'<div class="followupName"><strong>'+esc(names[n])+'</strong><small>'+dirs[dir(n)]+'方向 · '+jobs[role]+'</small></div></div><div class="followupMeta"><span class="statusChip '+statusTone(n)+'">'+status(n)+'</span><b>查看档案 →</b></div><small class="followupNext">'+followupHint(n)+'</small></button>'
+}
 function homePage(){
-let cards=[['潜力发现','从作品看见闪光点','对照实训记录，为学生安排一次验证潜力的机会。',names[i],'查看线索','discover()'],['实训工坊','同一项目，多种任务','按培养目标、岗位和难度，定制一次企业实训。','拾光咖啡','进入工坊','go(1)'],['作品复核','核对证据与建议','查看学生提交的作品原文，调整下一阶段的练习。',names.filter((_,n)=>status(n)==='待复核').length+' 份待复核','查看进度','openReview()'],['机会中心','把作品变成新机会','匹配实习、竞赛与校内项目，审核学生的参与申请。',queue().length+' 份待审核','管理机会','go(6)'],['成长回放','回看每一步变化','从最初的观察到最新作品，回顾培养方案的变化。',records(i).length+' 份作品','查看回放','replay()']]
-return '<section class="home">'+title('教师工作台','电子商务 2401 班　·　15 名学生　·　'+queue().length+' 份申请待审核','<div class="flex">'+btn('查看沙盘','go(0)','more')+btn('✦ 体验成长导师','go(11)','primary')+'</div>')+'<div class="five">'+cards.map(([t,s,p,f,a,action],n)=>`<button class="tile" onclick="${action}"><div class="cover" style="--pale:${palettes[n][0]};--tone:${palettes[n][1]};--fg:${palettes[n][2]}"><strong>${t}</strong><span>${s}</span>${artwork(n)}</div><p>${p}</p><div class="end">${f}<b>${a} →</b></div></button>`).join('')+'</div><div class="five">'+names.slice(cohort*5,cohort*5+5).map((t,k)=>{let n=cohort*5+k;return `<button class="brief" onclick="inspect(${n})"><div class="flex">${tiny(k)}<div><strong>${t}</strong><small>${dirs[dir(n)]}方向 · ${jobs[get(n).task?.d??last(n)?.d??dir(n)]}</small></div></div><div class="end">${status(n)}<b>→</b></div></button>`}).join('')+'</div><div class="flex pager"><button aria-label="上一页" onclick="changeCohort(cohort-1)" '+(!cohort?'disabled':'')+'>‹</button>'+[0,1,2].map(k=>btn(k+1,'changeCohort('+k+')',k===cohort?'on':'')).join('')+'<button aria-label="下一页" onclick="changeCohort(cohort+1)" '+(cohort===2?'disabled':'')+'>›</button><label>跳至　<input type="number" min="1" max="3" value="'+(cohort+1)+'" onchange="changeCohort(this.value-1)">　页</label></div></section>'}
+ let cards=[['潜力发现','从作品看见闪光点','对照实训记录，为学生安排一次验证潜力的机会。',names[i],'查看线索','discover()'],['实训工坊','同一项目，多种任务','按培养目标、岗位和难度，定制一次企业实训。','拾光咖啡','进入工坊','go(1)'],['作品复核','核对证据与建议','查看学生提交的作品原文，调整下一阶段的练习。',names.filter((_,n)=>status(n)==='待复核').length+' 份待复核','查看进度','openReview()'],['机会中心','把作品变成新机会','匹配实习、竞赛与校内项目，审核学生的参与申请。',queue().length+' 份待审核','管理机会','go(6)'],['成长回放','回看每一步变化','从最初的观察到最新作品，回顾培养方案的变化。',records(i).length+' 份作品','查看回放','replay()']]
+ return '<section class="home">'+title('教师工作台','电子商务 2401 班　·　'+names.length+' 名学生　·　'+queue().length+' 份申请待审核','<div class="flex">'+btn('班级成长总览','go(0)','more')+btn('体验学生端 AI 导师','go(11)','primary')+'</div>')+'<div class="five">'+cards.map(shortcutCard).join('')+'</div><section class="studentFollowups"><div class="studentSectionHead"><div><h2>优先跟进学生</h2><p>按待处理事项排序 · 全班 '+names.length+' 人</p></div>'+btn('查看全部学生（'+names.length+'） →','openRoster()','more')+'</div><div class="five">'+followupStudents().map(followupCard).join('')+'</div></section></section>'
+}
 const offers=()=>S.offers??=[
  {title:'校园新媒体工作室',type:'项目',d:0,cap:5,brief:'与校园记者一起策划迎新短视频，负责开场文案与到店转化复盘。'},
  {title:'电商数据分析挑战赛',type:'竞赛',d:1,cap:3,brief:'对比两组营销实验，解释转化差异并完成现场答辩。'},
