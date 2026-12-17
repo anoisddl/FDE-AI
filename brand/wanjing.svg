@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 448">
+<title>万径</title>
+<defs><linearGradient id="wjBook" x2="0" y2="1"><stop stop-color="#58A6FF"/><stop offset=".62" stop-color="#386CF8"/><stop offset="1" stop-color="#315FEB"/></linearGradient></defs>
+<path fill="url(#wjBook)" d="M224 257C218 197 213 161 192 136C163 104 104 78 52 68Q45 67 45 74V225Q45 230 51 231C95 240 132 260 162 284Q113 259 52 253.5Q45 253 45 260V302Q45 308 51 309C106 315 168 340 216 379Q224 385 232 379C280 340 342 315 397 309Q403 308 403 302V260Q403 253 396 253.5Q335 259 286 284C316 260 353 240 397 231Q403 230 403 225V74Q403 67 396 68C344 78 285 104 256 136C235 161 230 197 224 257Z"/>
+</svg>

@@ -1,0 +1,510 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20448%20448%22%3E%0A%3Ctitle%3E%E4%B8%87%E5%BE%84%3C/title%3E%0A%3Cdefs%3E%3ClinearGradient%20id%3D%22wjBook%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%2358A6FF%22/%3E%3Cstop%20offset%3D%22.62%22%20stop-color%3D%22%23386CF8%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23315FEB%22/%3E%3C/linearGradient%3E%3C/defs%3E%0A%3Cpath%20fill%3D%22url%28%23wjBook%29%22%20d%3D%22M224%20257C218%20197%20213%20161%20192%20136C163%20104%20104%2078%2052%2068Q45%2067%2045%2074V225Q45%20230%2051%20231C95%20240%20132%20260%20162%20284Q113%20259%2052%20253.5Q45%20253%2045%20260V302Q45%20308%2051%20309C106%20315%20168%20340%20216%20379Q224%20385%20232%20379C280%20340%20342%20315%20397%20309Q403%20308%20403%20302V260Q403%20253%20396%20253.5Q335%20259%20286%20284C316%20260%20353%20240%20397%20231Q403%20230%20403%20225V74Q403%2067%20396%2068C344%2078%20285%20104%20256%20136C235%20161%20230%20197%20224%20257Z%22/%3E%0A%3C/svg%3E"><title>万径 · 职业成长实验场</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#202d32;background:#f6f7f5;font:14px/1.65 Arial,"Microsoft YaHei","Noto Sans CJK SC",sans-serif}button,input,textarea,select{font:inherit;color:inherit;border:1px solid #dce1df;border-radius:10px;background:white;padding:10px 15px}button,select{cursor:pointer}button{font-weight:600;transition:.18s}button:hover{transform:translateY(-2px);border-color:#ff7040;color:#dc4f1e}button:disabled{opacity:.5;cursor:default}.primary,.primary:hover{background:#ee592a;color:white;border-color:#ee592a}.plain{background:none;border:0;padding:8px}.muted,small,p{color:#69777c}small{font-size:12px}header{background:white;border-bottom:1px solid #e6e9e6}main,.top{max-width:1350px;margin:auto;padding:0 4%}.top,.row,nav,.flex{display:flex;align-items:center;gap:12px}.top,.row{justify-content:space-between}.top{height:76px}.brand{font-size:23px;letter-spacing:1px;font-weight:900}.brand small{letter-spacing:2px;font-size:11px;color:#273637}.top nav button{height:76px;border-radius:0;color:#687477;padding:0 17px}.top nav .active{color:#e65724;border-bottom:3px solid}main{padding-bottom:50px}h1,h2,h3,p{margin:0}h1{font-size:29px;letter-spacing:-1px}h2{font-size:19px}h3{font-size:16px}.heading{margin:29px 0 22px}.grid{display:grid;grid-template-columns:minmax(0,2.15fr) minmax(310px,1fr);gap:20px;margin-bottom:20px}.box{border:1px solid #e3e7e4;background:white;border-radius:20px;padding:23px;box-shadow:0 3px 9px #23302904;min-width:0}.map{padding:0;overflow:hidden;display:flex;flex-direction:column}.map>.row{padding:17px 21px}.switch{background:#f2f4f3;border-radius:10px;padding:4px;display:flex}.switch button{background:none;padding:5px 12px;border:0;font-size:13px;color:#697477}.switch .active{background:white;box-shadow:0 1px 5px #0001;color:#25373c}.land{position:relative;background:#f3f7f3;flex:1;min-height:366px;isolation:isolate}.land>svg{position:absolute;width:100%;height:100%;z-index:-1}.pin,.zone{position:absolute;transform:translate(-50%,-50%);background:none;border:0;padding:0}.pin:hover,.zone:hover{transform:translate(-50%,-50%) scale(1.1);z-index:5}.face{width:43px;height:43px;border-radius:50%;display:block;flex:none}.pin .face{border:3px solid white;box-shadow:0 3px 7px #263d4630;width:clamp(34px,3.6vw,53px);height:auto}.pin.sel .face{outline:3px solid #ff632c;outline-offset:2px}.pin span{display:none;position:absolute;top:calc(100% + 5px);left:50%;transform:translateX(-50%);background:#26383d;color:white;border-radius:6px;padding:2px 9px;white-space:nowrap;font-size:12px}.pin.sel span,.pin:hover span{display:block}.pin.sel span{background:#ee592a}.zone{white-space:nowrap;font-size:14px;font-weight:700;color:#36494b}.legend{flex-wrap:wrap;gap:6px}.legend button{font-size:13px;padding:4px 7px}.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}.accent{color:#dc5020}.pill{display:inline-block;font-size:12px;padding:3px 9px;border-radius:7px;background:#fff0e7;color:#c94d1d;font-weight:600}.stack{display:flex;flex-direction:column;gap:16px}.stack>.primary{margin-top:auto}.person .face{width:58px;height:58px}.note{background:#fff6ed;border:1px solid #ffe8d6;border-radius:14px;padding:16px}.note p{color:#674836;margin-top:7px}.soft{background:#f4f7f6;border-radius:13px;padding:15px}.line{border-top:1px solid #ebeeea;padding:12px 0}.bar{height:7px;border-radius:8px;background:#e9eeeb;margin:7px 0}.bar div{background:#47977d;height:100%;border-radius:8px}.list{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.list button{text-align:left}.list small{display:block;font-weight:400}.list .chosen{border-color:#f5936d;background:#fffbf6}textarea,input{width:100%;margin-top:6px}textarea{min-height:110px;resize:vertical}label{font-weight:600}textarea{font-weight:400}select{max-width:100%}dialog{max-width:min(550px,94vw);padding:26px;border:none;border-radius:22px;color:inherit}dialog::backdrop{background:#12283366;backdrop-filter:blur(3px)}.spread{display:flex;gap:10px;flex-wrap:wrap}.spread>*{flex:1}.hero{background:#183e39;color:white;position:relative;overflow:hidden}.hero p,.hero small{color:#cae5d9}.hero h1{font-size:30px}.hero:after{content:"";position:absolute;width:270px;height:270px;right:-105px;top:-120px;border-radius:48%;border:26px solid #f8bc69;box-shadow:0 0 0 24px #ec7851,0 0 0 48px #549584;transform:rotate(20deg)}.hero>*{position:relative;z-index:1;max-width:78%}.copy{white-space:pre-wrap;overflow-wrap:anywhere}.list,.box,.land{animation:enter .26s ease-out}@keyframes enter{from{opacity:.4;translate:0 3px}}footer{text-align:center;padding:22px;color:#778385;font-size:12px}
+@media(max-width:900px){.grid{grid-template-columns:1fr}.top{flex-wrap:wrap;height:auto;padding-top:10px}.top nav{order:3;width:100%;justify-content:center}.top nav button{height:46px;padding:0 8px}.list{grid-template-columns:repeat(2,1fr)}.land{min-height:390px}.box:not(.map){padding:17px}.heading{margin:20px 0;flex-wrap:wrap}.brand small{display:none}.top{gap:5px}.heading h1{font-size:24px}}
+@media(max-width:540px){.list{grid-template-columns:1fr}.land{min-height:350px}.zone{font-size:12px}.map>.row{padding:14px 10px}.legend{justify-content:start}.legend button{padding:3px}.row{flex-wrap:wrap}.top nav{gap:0}.top nav button{font-size:13px}.hero:after{right:-200px}.hero h1{font-size:23px}.brand{font-size:19px}.top .flex{gap:5px}.switch button{padding:5px 9px}.pin .face{width:30px}}
+</style><style>
+body{background:#f6f7f3;color:#1a3332}.top nav .active,.accent{color:#cd481c}.box{box-shadow:0 4px 16px #143d3406}.land{min-height:405px;background:#eff6e9}.zone{background:#ffffffdb;border:1px solid #ffffffaa;padding:3px 12px;border-radius:30px;box-shadow:0 2px 5px #26373012}.pin.sel:before{content:'';position:absolute;inset:-12px;border:2px solid #ec6739;border-radius:100%;animation:sonar 2.3s infinite;pointer-events:none}.pin.sel{z-index:3}.pin.done:after{content:'✓';position:absolute;right:-6px;top:-5px;background:#126e57;color:white;border:2px solid white;border-radius:50%;width:20px}.pin.await:after{content:'•';position:absolute;right:-6px;top:-5px;background:#ed602b;color:white;border:2px solid white;border-radius:50%;width:20px}@keyframes sonar{0%{scale:.8;opacity:1}100%{scale:1.28;opacity:0}}.bubble{padding:12px 16px;border-radius:12px;background:#e9f4ee;color:#1b5e4a}.bubble p{color:#407266}.eyebrow{color:#267761;font-size:12px;font-weight:bold;letter-spacing:1px}.sign{position:relative;overflow:hidden;background:#123e38;color:white;border-radius:16px;padding:20px}.sign p{color:#c4e6da}.sign h2{margin:7px 0}.sign small{color:#f5cb96}.sign svg{position:absolute;right:8px;bottom:6px;width:112px}.sign>*:not(svg){max-width:72%}.wide{width:100%}.ticket{background:#fff8e9;border:1px dashed #e4b568;border-radius:14px;padding:15px}.ticket input{accent-color:#ec602c;padding:0}.ticket b{font-size:20px}.case{padding:16px;border-radius:14px;border:1px solid #d9e3de}.case.now{background:#edf7ee;border-color:#addac2}.mini{font-size:12px;color:#587770}.case p{margin-top:8px}.box .line{padding:9px 0}.diff{display:grid;grid-template-columns:1fr 1fr;gap:12px}.reason{border-left:3px solid #599e87;padding:6px 12px}.timeline{display:flex;gap:6px;background:#f2f5f2;padding:5px;border-radius:10px}.timeline button{flex:1;font-size:12px}.timeline .active{background:#184c40;color:white}.copy,h3{overflow-wrap:anywhere}.spread label select{width:100%}.spread label{min-width:130px}.pin .face{box-shadow:0 4px 8px #33584235}.map .land{overflow:hidden}.legend{padding:14px 20px!important}dialog{width:560px;max-height:92vh}dialog .line{padding:3px 0}dialog textarea{min-height:74px}dialog .stack{gap:12px}.land .trace{stroke-dasharray:7 7;animation:travel 15s linear infinite}@keyframes travel{to{stroke-dashoffset:-140}}@media(max-width:600px){.sign svg{width:80px;right:0}.diff{grid-template-columns:1fr}.land{min-height:356px}.zone{padding:1px 5px}.heading .flex{flex-wrap:wrap}.land .building{opacity:.65}.spread label{min-width:106px}.timeline button{padding:8px 4px}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<style>
+:root{--blue:#315feb;--ink:#192742;--shadow:0 6px 18px #335a9910,0 2px 5px #335a9906}
+body{background:radial-gradient(ellipse at 80% 6%,#d8e7ff 0,transparent 34%),radial-gradient(ellipse at 0 100%,#dae7ff,transparent 39%),linear-gradient(125deg,#f8fbff,#f0f5fe);background-attachment:fixed;color:var(--ink);min-height:100vh;display:flex;flex-direction:column;isolation:isolate}
+body:before,body:after{content:'';position:fixed;z-index:-1;border-radius:50%;pointer-events:none;background:linear-gradient(120deg,#a3c5ff85,#e5f7ff90 69%,#a0cbff50);box-shadow:inset 18px -20px 40px #85b5ff33}
+body:before{width:260px;height:260px;right:10%;top:-88px}body:after{width:330px;height:330px;left:11%;bottom:-240px}
+header{background:linear-gradient(100deg,#ffffffed,#ffffffb5 60%,#e2ecffd9);border-color:#fff;box-shadow:0 1px 7px #486b9f08}
+.top,main{width:100%;max-width:1480px;padding-inline:4%}.top{height:82px}.top .brand{font-size:19px;letter-spacing:1px;line-height:1.25;text-align:left;padding:0;gap:16px;white-space:nowrap}.brand small{display:block;letter-spacing:1.4px;font-size:10px;color:#6c7994;margin-top:4px}.top nav{gap:clamp(10px,3.5vw,66px)}.top nav button{position:relative;color:#2b3651;padding:0 3px;font-size:16px;font-weight:500;height:82px}.top nav .active{color:var(--blue);border:0;font-weight:700}.top nav .active:after{position:absolute;content:'';height:4px;border-radius:4px;background:var(--blue);bottom:0;left:50%;width:32px;transform:translateX(-50%)}
+.account summary{display:flex;align-items:center;gap:8px;cursor:pointer}.account{position:relative}.account .face{width:31px;height:31px}.account>div{position:absolute;right:0;top:44px;z-index:12;background:white;border-radius:12px;box-shadow:0 9px 32px #23407625;padding:8px;width:158px}.account button{width:100%}.role,.more{border-radius:40px;padding:6px 20px;font-weight:500}.role,.primary,.primary:hover{background:linear-gradient(100deg,#386cf8,#7581fa);border:1px solid #ffffff91;box-shadow:0 5px 12px #466bf024;color:white}.more{background:#ffffffab;color:var(--blue);border:2px solid white;box-shadow:var(--shadow);padding:8px 25px}
+button:hover,.accent,.eyebrow,.top nav button:hover{color:var(--blue);border-color:#94afff}.role:hover{color:white}.primary:hover,.role:hover{filter:brightness(1.06)}button:focus-visible,input:focus,select:focus,textarea:focus{outline:3px solid #658dff60;border-color:#6287ed}button,input,select,textarea{border-color:#dce5f6}p,small,.muted{color:#63708a}
+main{flex:1;display:flex;flex-direction:column;padding-bottom:0}.heading{margin:36px 0 24px}h1{letter-spacing:0;font-size:26px}.heading h1 em{color:var(--blue);font-style:normal}.heading p{margin-top:3px}.home{flex:1;display:flex;flex-direction:column;justify-content:center;padding:27px 0;gap:clamp(18px,3vh,36px)}.home .heading{margin:0}.five{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(14px,2vw,36px)}
+.tile,.brief,.box,dialog{box-shadow:var(--shadow);border:2px solid #ffffffeb;border-radius:12px;background:#ffffffd9}.tile,.brief{text-align:left;padding:0;overflow:hidden;display:flex;flex-direction:column;font-weight:400;min-width:0;transition:.24s}.tile:hover,.brief:hover{transform:translateY(-5px);border-color:#fff;box-shadow:0 12px 28px #3056a724;color:inherit}
+.cover{width:100%;height:clamp(145px,12vw,197px);position:relative;background:linear-gradient(125deg,var(--pale),var(--tone));padding:clamp(14px,1.35vw,23px);overflow:hidden;color:var(--fg);isolation:isolate}.cover:after{content:'';position:absolute;z-index:-2;width:125%;height:72%;border-radius:55%;background:linear-gradient(180deg,#ffffff60,transparent);bottom:-38%;right:-30%;transform:rotate(-17deg)}.cover strong{font-size:clamp(19px,1.64vw,28px);display:block;letter-spacing:.5px}.cover span{display:block;font-size:clamp(12px,1vw,16px);font-weight:500}.cover span:after{content:'';display:block;border-radius:4px;background:currentColor;height:3px;width:22px;margin-top:12px}.cover svg{position:absolute;right:-2%;bottom:-3%;width:65%;max-height:66%;transition:.3s;z-index:-1;filter:drop-shadow(0 6px 6px #3c55a326)}.tile:hover svg{transform:translateY(-5px) rotate(3deg)}
+.tile p{padding:17px 16px 12px;color:#42506a;font-size:14px;line-height:1.85;flex:1}.end{display:flex;justify-content:space-between;align-items:center;width:100%;padding:14px 16px 17px;color:#75819c;font-size:13px}.end b{color:#2859de;font-weight:600}.brief{padding:18px 16px 0;justify-content:space-between}.brief .end{padding:20px 0 13px}.brief .flex{align-items:start;gap:12px}.brief strong{font-size:16px}.brief small{display:block;margin-top:4px;color:#596782;font-size:13px}.ico{display:grid;place-items:center;border-radius:9px;width:47px;height:47px;flex:none;background:linear-gradient(135deg,var(--a),var(--b));box-shadow:inset 0 1px 4px #fff8}.ico svg{width:26px}
+.pager{justify-content:center;gap:12px;margin-top:6px}.pager button,.pager input{border:none;background:#ffffffb8;box-shadow:0 3px 10px #4665a00a;padding:0;width:39px;height:39px;font-weight:500;border-radius:7px;text-align:center;margin:0}.pager .on{background:linear-gradient(135deg,#4276fc,#668df9);color:white}.pager input{width:53px}.pager label{font-weight:400;color:#54617c;margin-left:12px}
+footer{background:linear-gradient(90deg,#4e81f5,#4777f4);color:#fff;margin:32px -4.35% 0;padding:16px;font-size:14px}.home+footer{margin-top:0}
+.box{background:#ffffffed}.soft,.switch,.timeline{background:#f0f5ff}.switch .active,.pill,.note h3,.bubble b,.mini{color:#325ed1}.pill,.note,.bubble,.case.now,.list .chosen{background:#edf3ff;border-color:#ccdcff}.note p,.bubble p{color:#455a82}.reason{border-color:#729afa}.sign{background:linear-gradient(120deg,#2056d8,#7674f5)}.sign small,.sign p{color:#f2f7ff}.timeline .active,.pin.sel span,.pin.await:after{background:#386cf8}.pin.sel .face{outline-color:#386cf8}.pin.sel:before{border-color:#5e8aff}.ticket{background:#fff7f1;border-color:#ffbf9e}.ticket input{accent-color:var(--blue)}.land{background:#f2f7ff}.zone{color:#334561}.box.map{padding:0}
+@media(max-width:1140px){.five{gap:14px}.tile p,.end{padding-inline:12px;font-size:12px}.brief{padding:14px 11px 0}.brief .flex{gap:8px}.ico{width:36px;height:36px}.brief small{font-size:12px}.top nav{gap:20px}.top nav button{font-size:14px}.cover{height:140px}.account summary{font-size:13px}}
+@media(max-width:900px){.top{height:auto}.top nav button{height:48px}.top nav{gap:6vw}.five{grid-template-columns:repeat(3,minmax(0,1fr))}.cover{height:155px}.home{justify-content:start}.heading h1{font-size:24px}.heading{margin-top:21px}.brand small{display:block}.top{padding-top:14px}}
+@media(max-width:650px){.five{grid-template-columns:1fr 1fr;gap:12px}.top nav{justify-content:space-between;gap:2px}.account summary span{display:none}.role,.more{padding:6px 12px;font-size:13px}.cover{height:139px;padding:12px}.home{padding:24px 0;gap:18px}.heading h1{font-size:22px}.heading p{font-size:12px}.brief .flex{align-items:center}.brief .end{padding-top:12px}.tile p{padding-top:10px}.end{padding:8px 10px 12px}.pager{gap:7px}.pager button,.pager input{width:32px;height:32px}.pager label{margin-left:2px;font-size:12px}.ico{width:32px;height:32px}.brief small{font-size:11px}.top .brand{font-size:16px}.brand small{font-size:8px}.brand svg{width:30px}.top .brand{gap:12px}.tile:last-child,.brief:last-child{grid-column:1/-1}.tile:last-child{display:grid;grid-template-columns:48% 52%;grid-template-rows:1fr auto}.tile:last-child .cover{grid-row:1/3;height:100%}.tile:last-child p{padding:15px 11px}.brief:last-child{flex-direction:row;align-items:center;padding-bottom:12px}.brief:last-child .end{width:auto;gap:10px}.cover svg{max-width:125px}footer{font-size:12px}.account .face{width:26px;height:26px}}
+</style>
+<style>
+.offergrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:18px 0}.offergrid article{overflow-wrap:anywhere}.offergrid article>button{margin-top:auto}.opportunity .soft{border-left:3px solid #82a5ff}.top nav{gap:clamp(10px,2.5vw,44px)}.top nav button{white-space:nowrap}.sign .more{color:#204dc1;background:white}.heading>.flex{flex-wrap:wrap}.opportunity .pill{color:#2253cb}.offergrid .face{width:46px;height:46px}
+@media(max-width:1040px){.offergrid{grid-template-columns:1fr 1fr}.top nav{gap:12px}}
+@media(max-width:710px){.offergrid{grid-template-columns:1fr}.top nav{gap:0;justify-content:space-between}.top nav button{font-size:clamp(11px,3.25vw,14px);padding:0}.home .heading p{max-width:214px}.top .account>div{right:-50px}}
+</style><style>.coachIntro{margin-bottom:18px;background:linear-gradient(110deg,#fff,#e4ecff 65%,#f2edff);padding:18px 22px}.coachGrid{grid-template-columns:1.3fr 1fr;align-items:start}.coachGrid .reason p{color:#324466}.coachGrid textarea{background:#f8faff}.coachGrid .sign{background:linear-gradient(110deg,#315dee,#8975f4)}.coachGrid .sign svg{display:none}.coachGrid .sign>*:not(svg){max-width:100%}.coachGrid .sign:after{content:'✦';position:absolute;right:18px;top:-40px;font-size:156px;color:#ffffff20;pointer-events:none}.coachGrid .sign{gap:8px}.coachGrid .sign h2{font-size:25px}.coachGrid .sign p{font-size:14px}.coachGrid select{width:100%}.coachGrid .spread label{min-width:117px}.coachGrid .reason{padding-block:10px}.top nav{gap:clamp(9px,1.8vw,32px)}@media(max-width:1000px){.coachGrid{grid-template-columns:1fr}.top nav{gap:8px}.top nav button{font-size:13px}}@media(max-width:650px){.top nav{gap:15px;overflow-x:auto;justify-content:start}.top nav button{flex:none}.coachIntro .flex{align-items:start}.coachIntro .ico{display:none}.home .heading{gap:16px}.coachIntro{flex-wrap:wrap}}</style><style>.linkWeek{display:flex;align-items:center;gap:8px;color:#355ea6;font-size:13px}.linkWeek input{width:16px;height:16px;margin:0;accent-color:#315feb}</style><header id="head"></header><main id="app"></main><dialog id="modal"></dialog>
+<style>
+@media(max-width:710px){.top nav{gap:0;justify-content:space-between}.top nav button{font-size:clamp(11px,3.35vw,14px);padding:0}}
+#quickFrame{border:0;display:block;width:100%;height:680px;scroll-margin-top:95px}
+.quickStamps{display:flex;gap:10px;flex-wrap:wrap}
+.quickStamps span{display:flex;gap:6px;align-items:center;font-size:13px}
+.quickStamps svg{width:30px}
+</style>
+<template id="quickTemplate"><style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 84% 30%,#f7f4ff,transparent 60%),linear-gradient(125deg,#dce7ff,#f3f7ff 54%,#dce6ff);min-height:100vh;color:#101836;font:15px/1.6 system-ui,"Microsoft Yahei",sans-serif}header,main{max-width:1340px;margin:auto;padding:0 3.5%}header,.line,nav,.say,.choice{display:flex;align-items:center;gap:11px}header,.line{justify-content:space-between}header{height:92px}.brand{font-size:20px;font-weight:850;display:flex;align-items:center;gap:10px}.brand svg{width:36px}button,input{color:inherit;font:inherit}button{border:none;background:none;border-radius:15px;font-weight:650;padding:9px 14px;cursor:pointer;transition:.18s}button:hover{background:#eef3ff;color:#194ee6}button:active{scale:.96}button:focus-visible{outline:3px solid #799dff}main{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;padding-bottom:32px}section{min-width:0;display:flex;flex-direction:column;gap:18px;background:linear-gradient(158deg,#fff,#fdfdff);padding:clamp(18px,2vw,32px);border:2px solid white;border-radius:34px;box-shadow:0 15px 50px #4062bd16;min-height:clamp(640px,80vh,760px)}h1,h2,p{margin:0}h1{font-size:clamp(25px,2.4vw,33px);letter-spacing:-1px}h2{font-size:22px}small,p{color:#606985}small{font-size:13px}.num{font-weight:800;color:#8491b3;letter-spacing:2px}.cta{background:linear-gradient(#386aff,#2054ee);box-shadow:0 5px 0 #1643cd,0 9px 20px #3562ed27;color:white;padding:13px 16px;font-size:17px;border-radius:40px;margin-top:auto;width:100%}.cta:hover{background:#194fe6;color:white;transform:translateY(-2px)}.cta:active{transform:translateY(3px)}.cta:disabled{background:#b4c4e5;box-shadow:none;cursor:default}.say svg{width:54px;flex:none;animation:float 3s infinite ease-in-out}.say div{background:#e2efff;border-radius:17px 17px 17px 3px;padding:12px 14px;font-size:14px;font-weight:600}.cards{display:grid;gap:12px}.choice{text-align:left;background:#fff;width:100%;border:1.5px solid #e0e5f2;border-radius:19px;box-shadow:0 3px 0 #e8edf7;position:relative;padding:10px 11px;line-height:1.5}.choice svg{width:clamp(56px,5vw,78px);flex:none}.choice b{display:block;font-size:17px}.choice small{font-weight:450}.choice.active{background:linear-gradient(130deg,#fdfbff,#eee8ff);border-color:#9567f8;box-shadow:0 3px 0 #d7c7ff}.choice.active svg{transform:rotate(-6deg) scale(1.08)}.choice em{position:absolute;font-style:normal;top:6px;right:8px;background:#ffda68;border-radius:15px;font-size:11px;padding:1px 8px}.hero{width:100%;aspect-ratio:1;position:relative;background:radial-gradient(ellipse,#f4e7ff 3%,transparent 68%);padding:0}.hero:hover{background:radial-gradient(ellipse,#e9eaff,transparent 68%)}.hero svg{position:absolute;filter:drop-shadow(0 7px 5px #5b56d725);animation:float 3s infinite ease-in-out}.hero:before{content:"";position:absolute;inset:7% 4%;background:linear-gradient(95deg,#ffa7da55,#a7abff4a,#80deff36);clip-path:polygon(6% 5%,94% 0,66% 96%,34% 96%);mask-image:linear-gradient(transparent,#000 70%,transparent)}.hero:after{content:"";position:absolute;bottom:5%;left:23%;width:54%;height:10%;border-radius:100%;box-shadow:0 0 22px #a788ff7a,0 0 10px #ffdd87 inset;border:2px solid white;z-index:0}.hero.pop svg{animation:pop .65s both}.center{display:flex;flex-direction:column;align-items:center;justify-content:center;flex:1;text-align:center;gap:8px}.art{width:100%;overflow:visible;filter:drop-shadow(0 5px 4px #4448ac26)}.task{padding:19px;border-radius:22px;background:linear-gradient(130deg,#edf5ff,#f4edff)}.task svg{width:80px}.task h2{margin:10px 0;font-size:19px}.task strong{color:#5c47c9}.tag{font-size:12px;font-weight:650;background:#fff;padding:4px 10px;border-radius:20px;color:#6054bc}.answer{display:block;text-align:left;width:100%;border:1.5px solid #dee5f4;padding:13px 14px;font-weight:550;margin:9px 0}.selected{background:#e9f0ff;border-color:#4175ff;color:#164ccc}.slider{width:100%;accent-color:#315cf9}.cash{font-size:21px;font-weight:800;color:#24705b}.rose{color:#c64b38}.result{padding:16px;background:#f0f9f5;border-radius:16px}.result p{color:#245a49}.sub{font-size:13px;color:#5e6d90}.seal{width:120px;animation:pop .55s both}.saved{border-radius:20px;background:#f0f4ff;text-align:left;width:100%;padding:14px}.saved b{display:block;margin-bottom:6px}.saved p{font-size:14px}.ghost{background:#ffffff87;font-size:13px}.collect{display:flex;gap:12px;justify-content:center}.collect button{width:48px;height:48px;background:#eef2fa;padding:4px;border:1px dashed #c3cfea}.collect .have{background:#e8f1ff;border:1px solid #91afff}.collect .show{outline:2px solid #3969ff}nav{display:none}#snack{position:fixed;top:20px;left:50%;transform:translateX(-50%);border-radius:22px;background:#152347;color:#fff;padding:10px 20px;z-index:5;white-space:nowrap}#snack:empty{display:none}@keyframes float{50%{translate:0 -5px}}@keyframes pop{0%{scale:.3;opacity:.4}65%{scale:1.04}100%{scale:1}}@media(max-width:1000px){body{background:#edf2ff}header,main,nav{max-width:500px;margin:auto}header{height:68px}.brand{font-size:17px}main{display:block;padding:12px 10px 20px}nav{display:flex;justify-content:space-evenly;padding:0 8px;gap:3px}nav button{flex:1;border-radius:20px;color:#596482;padding:7px 0;font-size:14px}nav .current{background:white;color:#2158fa;box-shadow:0 3px 6px #1e449010}section{display:none;padding:22px;gap:15px;min-height:min(690px,calc(100svh - 138px))}section.current{display:flex}.hero{max-width:330px}h1{font-size:30px}.choice svg{width:63px}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+ .hero{max-width:260px;margin-bottom:17px}.hero svg,.art{filter:drop-shadow(0 3px 3px #5655bd1e)}.hero:after{bottom:6%;left:27%;width:46%;height:7%;box-shadow:0 0 16px #a788ff50,inset 0 0 7px #ffdd8755}.choice svg{width:48px}.choice{padding:13px 15px;gap:14px;min-height:80px}.choice.active svg{transform:translateY(-1px)}.choice em{font-size:10px;top:9px;right:11px}.choice small{display:block;margin-top:4px}.say svg{width:40px}.task svg{width:52px}.seal{width:86px}.collect .art{width:32px;display:block;margin:auto}.cards{gap:15px}.task{padding:21px}.hero:before{opacity:.65}.say div{padding:11px 14px}.center{gap:10px}@media(max-width:1100px){.choice{padding:11px;gap:10px}.choice svg{width:42px}.hero{max-width:235px}}@media(max-width:370px){.choice small{font-size:12px}.choice em{right:6px}.choice svg{width:38px}} .micro{width:22px;height:22px;vertical-align:middle;margin-right:6px;flex:none}
+#tips .sub,.result b,.saved b{display:flex;align-items:center;text-align:left}
+.result b{color:#176852}
+.result .micro{width:30px;height:30px}
+.saved .micro{width:19px;height:19px}
+.seal{position:relative;isolation:isolate;width:94px;height:94px;display:grid;place-items:center;margin-bottom:10px}
+.seal .art{width:76px}
+.seal .medal{position:absolute;width:138px;height:114px;top:-5px;left:-22px;z-index:-1}
+@media(max-width:355px){.choice em{position:static;margin-left:auto;flex:none;padding:1px 4px}.choice small{font-size:11px}.choice{gap:5px;padding:8px}.collect{gap:6px}}
+
+body{background:transparent;min-height:0}
+main{padding:6px 0 24px}
+section{min-height:640px;box-shadow:0 5px 15px #4062bd09}
+@media(max-width:1000px){section{min-height:555px}main{padding-top:12px}}
+@media(max-width:355px){section{padding:14px}nav button{padding:7px 4px}.choice em{display:none}}
+</style>
+<nav id="tabs"></nav><main><section id="book"></section><section id="choose"></section><section id="play"></section></main><div id="snack" role="status"></div>
+<script>
+
+const art=parent.art,tasks=parent.quickLab.tasks
+const student=parent.quickLab.student()
+let stage=0,job=0,pick=null,done={},view=0,hint=false,complete=false,timer
+const $=s=>document.getElementById(s),btn=(t,a,c='cta')=>'<button class="'+c+'" onclick="'+a+'">'+t+'</button>',head=(n,t)=>'<div class="line"><h1>'+t+'</h1><span class="num">0'+n+'</span></div>',say=t=>'<div class="say">'+art(4)+'<div>'+t+'</div></div>'
+function toast(s){$('snack').textContent=s;clearTimeout(timer);timer=setTimeout(()=>$('snack').textContent='',2000)}
+function tab(n){stage=n;[...document.querySelectorAll('section')].forEach((el,k)=>el.classList.toggle('current',k===n));$('tabs').innerHTML=['成长护照','岗位探索','学伴挑战'].map((t,k)=>btn(t,'tab('+k+')',k===n?'current':'')).join('');if($('tabs').dataset.ready && matchMedia('(max-width:1000px)').matches)frameElement.scrollIntoView({block:'nearest'})}
+function jump(n){tab(n);let el=document.querySelectorAll('section')[n];el.animate([{boxShadow:'0 0 0 4px #7b9bff'},{boxShadow:'0 0 0 0 transparent'}],{duration:900});if(n===2&&matchMedia('(min-width:1001px)').matches)el.querySelector('button,input')?.focus({preventScroll:true})}
+function hero(){return '<button class="hero" aria-label="点亮护照" onclick="this.classList.remove(\'pop\');void this.offsetWidth;this.classList.add(\'pop\');toast(\'完成一个挑战，收集第一枚印章！\')">'+[[8,13,15,19],[1,43,6,21],[4,69,21,17],[6,29,36,16],[7,58,41,18],[5,29,55,42]].map(([k,x,y,w],j)=>art(k,'left:'+x+'%;top:'+y+'%;width:'+w+'%;z-index:1;animation-delay:-'+j*.39+'s')).join('')+['#ffaf38','#fe84ca','#458dff','#8d60f9','#ffac2f','#73bcff'].map((c,j)=>'<i style="position:absolute;left:'+[14,51,21,17,81,35][j]+'%;top:'+[37,31,53,70,57,5][j]+'%;color:'+c+';font-size:'+(j%2?12:16)+'px">'+(j%2?'●':'✦')+'</i>').join('')+'</button>'}
+function detail(key){
+const drawings={
+hint:'<path d="M12 1v2M2 11h2m16 0h2M4 4l1.6 1.6M20 4l-1.6 1.6" stroke="#ffa420" stroke-width="1.7" stroke-linecap="round"/><path d="M9 17c0-3-3-3-3-7a6 6 0 0 1 12 0c0 4-3 4-3 7Z" fill="url(#bulbGold)"/><path d="M9 10q0-2 2-3" stroke="white" stroke-linecap="round" stroke-width="1.6"/><rect x="9" y="18" width="6" height="3.5" rx="1.7" fill="#7377e6"/>',
+success:'<path d="M7 13 4 22l4-1 2 2 2-8 3 8 2-2 4 1-4-10" fill="#7560e5"/><circle cx="12" cy="9" r="8" fill="#159d84"/><circle cx="12" cy="8.3" r="7.4" fill="url(#jadeCheck)"/><path d="m8.5 8.4 2.3 2.3 4.7-4.8" stroke="white" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>',
+saved:'<path d="M4 6q0-3 3-3h5l2 3h5q2 0 2 2v10q0 2-2 2H6q-2 0-2-2Z" fill="#5262dd"/><rect x="6" y="7" width="13" height="9" rx="1" fill="white"/><path d="M2 11q0-1 2-1h16q2 0 2 2l-1 6q0 2-2 2H6q-2 0-2-2Z" fill="#82adff"/><path d="M7 14h5" stroke="white" stroke-width="1.8" stroke-linecap="round"/>'
+}
+return '<svg class="micro" aria-hidden="true" viewBox="0 0 24 24" fill="none">'+(key==='hint'?'<defs><linearGradient id="bulbGold" x2="0.5" y2="1"><stop stop-color="#ffef79"/><stop offset="1" stop-color="#ff9b00"/></linearGradient></defs>':key==='success'?'<defs><linearGradient id="jadeCheck" x2=".4" y2="1"><stop stop-color="#7df6b8"/><stop offset="1" stop-color="#0eb997"/></linearGradient></defs>':'')+drawings[key]+'</svg>'
+}
+function medal(){
+return '<svg aria-hidden="true" class="medal" viewBox="0 0 138 114"><path d="m46 70-5 40 18-10 10 10 10-10 18 10-6-40" fill="#b2a3ff"/><circle cx="69" cy="52" r="45" fill="#fff" stroke="#ffcc60" stroke-width="4"/><circle cx="69" cy="52" r="39" fill="#fffbef" stroke="#ffdb8d" stroke-dasharray="3 4"/><path fill="#ffb122" d="M16 13q1 8 8 9-7 1-8 9-1-8-8-9 7-1 8-9M124 62q1 7 7 8-6 1-7 8-1-7-7-8 6-1 7-8"/><circle cx="118" cy="21" r="3" fill="#85c4ff"/><circle cx="14" cy="75" r="3" fill="#a38cff"/></svg>'
+}
+function passport(){
+let count=Object.keys(done).length
+$('book').innerHTML=head(1,'成长护照')+(count?'<div class="center"><div class="seal">'+medal()+art(view)+'</div><small>已收集 '+count+' / 4 枚岗位印章</small><h2>'+tasks[view][7]+' · 已点亮</h2><div class="collect">'+tasks.map((t,n)=>btn(done[n]?'<span role="img" aria-label="查看'+t[7]+'">'+art(n)+'</span>':'<span aria-label="体验'+t[0]+'">＋</span>',done[n]?'view='+n+';passport()':'selectJob('+n+');jump(1)',done[n]?'have '+(view===n?'show':''):'')).join('')+'</div><div class="saved"><b>'+detail("saved")+'练习记录 · '+tasks[view][0]+'</b><p>'+done[view]+'</p></div></div>'+btn(count===4?'再试一个岗位 →':'继续探索 →','more()'):'<div class="center">'+hero()+'<h2>你的第一枚印章</h2><p>完成一次挑战，收集岗位印章</p></div>'+btn('去体验岗位　→','jump(1)'))
+}
+function more(){let n=tasks.findIndex((t,n)=>!done[n]);selectJob(n<0?(job+1)%4:n);jump(1)}
+function choices(){$('choose').innerHTML=head(2,'岗位探索')+say('选一个感兴趣的岗位试试吧！')+'<div class="cards">'+tasks.map(([t,s],n)=>btn(art(n)+'<div><b>'+t+'</b><small>'+s+'</small></div>'+(done[n]?'<em>已完成</em>':!n?'<em>推荐</em>':''),'selectJob('+n+')','choice '+(n===job?'active':''))).join('')+'</div>'+btn('开始体验　→','jump(2)')}
+function selectJob(n){job=n;pick=n===2?4:null;hint=complete=false;choices();challenge()}
+function money(n){pick=+n;let left=400-pick*200;$('calc').innerHTML='<div class="line"><b>每杯 ¥'+pick+'</b><b class="cash '+(left<0?'rose':'')+'">'+(left<0?'超支':'剩余')+' ¥'+Math.abs(left)+'</b></div><small>推广支出 ¥'+(300+pick*200)+' · 经营结余 ¥'+(900-pick*200)+'</small>';if($('tips'))$('tips').innerHTML=btn(detail('hint')+'给我一个提示','hint=true;challenge()','sub')}
+function challenge(){
+ let t=tasks[job]
+ $('play').innerHTML=head(3,complete?'挑战完成':'学伴挑战')+'<div class="task"><div class="line">'+art(job)+'<span class="tag">'+t[0]+'</span></div><h2>'+t[2]+'</h2></div>'+(complete?'<div class="result"><b>'+detail("success")+''+t[7]+'印章已收录</b><p>'+done[job]+'</p></div>'+say(t[5])+btn('查看成长护照 →','jump(0)'): (job===2?'<div><input aria-label="每杯补贴" class="slider" type="range" min="0" max="6" step="1" value="'+pick+'" oninput="money(this.value)"><div id="calc"></div></div>':'<div>'+t[3].map((x,n)=>btn((n?'B':'A')+'　'+x,'pick='+n+';hint=false;challenge()','answer '+(pick===n?'selected':''))).join('')+'</div>')+'<div id="tips" aria-live="polite">'+(hint?say(t[6]):btn(detail('hint')+'给我一个提示','hint=true;challenge()','sub'))+'</div>'+btn('提交答案　→','submitAnswer()'))+'<div class="line"><small>星星学伴 · 练习反馈</small>'+btn('换个岗位','jump(1)','sub')+'</div>'
+ if(job===2&&!complete)moneyInitial()
+ function moneyInitial(){let tips=$('tips').innerHTML;money(pick);$('tips').innerHTML=tips}
+}
+function submitAnswer(){let t=tasks[job];if(pick===null)return toast('先选择一个答案吧');if(pick!==t[4]){hint=true;challenge();toast('还差一点，再试试！');return}complete=true;done[job]=job===2?'每杯补贴 2 元，推广费 700 元。':t[3][pick];view=job;parent.quickLab.store(student,Object.keys(done).map(Number),job);passport();choices();challenge();if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;for(let j=0;j<24;j++){let a=document.createElement('i');a.style='position:fixed;top:44%;left:50%;height:10px;width:7px;z-index:9;pointer-events:none;background:'+['#8649fd','#ffc02b','#33d5aa','#5cb5ff'][j%4];document.body.append(a);a.animate([{transform:'translate(0,0)'},{transform:'translate('+(Math.random()-.5)*80+'vw,'+(Math.random()-.65)*90+'vh) rotate(420deg)',opacity:0}],{duration:1200}).onfinish=()=>a.remove()}}
+
+for(const n of parent.quickLab.stamps()){
+ const t=tasks[n]
+ done[n]=n===2?'每杯补贴 2 元，推广费 700 元。':t[3][t[4]]
+ view=n
+}
+selectJob(tasks.findIndex((_,n)=>!done[n])<0?0:tasks.findIndex((_,n)=>!done[n]))
+passport()
+tab(1)
+$('tabs').dataset.ready='1'
+new ResizeObserver(()=>{if(frameElement) frameElement.style.height=Math.ceil(document.body.getBoundingClientRect().height)+'px'}).observe(document.body)
+</script>
+</template>
+<script>
+let serial=0
+function art(k,style=''){
+let id='v'+serial++,s=['#b58aff','#ffb147','#49e2d6','#72abff','#79f9ad','#5772ff','#ffdd59','#85daff','#ba81ff'][k],d=['#6424d7','#ef6512','#03a4b1','#3354ed','#0abe70','#282bdc','#ff8c05','#1764ef','#7126db'][k]
+const gold='<path d="m50 15 10 21 24 3-18 17 4 24-20-11-21 11 4-24-18-17 24-3Z" fill="url(#sun)" stroke="#ffb22b" stroke-width="2" stroke-linejoin="round"/>'
+const items=[
+ '<g transform="rotate(-5 50 50)"><rect x="12" y="39" width="76" height="49" rx="10" fill="url(#paint)"/><path d="M12 39H88V51H12Z" fill="#6632c7"/><path d="M19 51l9-12h11l-9 12zm23 0 9-12h11l-9 12zm23 0 9-12h11l-9 12z" fill="#eee6ff"/><g transform="rotate(-15 12 39)"><rect x="12" y="24" width="76" height="15" rx="5" fill="url(#paint)"/><path d="M17 24h11l10 15H27zm23 0h11l10 15H50zm23 0h11l10 15H73z" fill="#f1ecff"/></g><path d="M44 60v18l17-9Z" fill="url(#sun)" stroke="#ffcb4d" stroke-width="3" stroke-linejoin="round"/></g>',
+'<path d="M10 47Q55 42 70 13l-11-3 25-6-1 23-7-7Q60 47 10 47" fill="url(#sun)"/>'+[0,1,2].map(n=>'<g transform="translate('+(9+28*n)+' '+(63-n*18)+')"><rect rx="4" width="23" height="'+(24+n*18)+'" fill="url(#paint)"/><rect width="23" height="5" rx="3" fill="#ffe39b"/><path d="M18 5V'+(22+n*18)+'" stroke="#e96614" stroke-width="6" opacity=".55"/></g>').join(''),
+ '<rect x="14" y="32" width="72" height="56" rx="7" fill="url(#paint)"/><rect x="23" y="54" width="25" height="22" rx="3" fill="#9fecff" stroke="white" stroke-width="3"/><path fill="#dcf9ff" d="M56 88V53h21v35Z"/><path fill="#74cfff" d="M59 88V56h15v32Z"/><rect x="26" y="10" width="48" height="14" rx="5" fill="url(#paint)"/><path d="M20 20H80L90 40H10Z" fill="#fff"/>'+Array.from({length:5},(_,n)=>'<path d="M'+(20+n*12)+' 20h12L'+(26+n*16)+' 40a8 8 0 0 1-16 0Z" fill="'+(n%2?'#fff':'url(#paint)')+'"/>').join(''),
+'<g transform="rotate(-8 50 50)"><rect x="15" y="10" width="60" height="77" rx="10" fill="url(#paint)"/><path stroke="white" stroke-linecap="round" stroke-width="6" d="M27 26h34M27 40h26M27 54h10M27 68h9"/></g><path stroke="#ffad26" stroke-linecap="round" stroke-width="12" d="m74 70 16 19"/><circle cx="61" cy="56" r="21" fill="#c2e7ff" fill-opacity=".8" stroke="url(#sun)" stroke-width="9"/><path d="M50 55q1-9 9-10" stroke="white" fill="none" stroke-width="5" stroke-linecap="round"/>',
+'<path d="M50 5C64 5 63 29 76 34S97 40 95 51 73 65 66 72 61 95 49 95 36 73 25 68 3 61 5 49 25 37 32 27 39 5 50 5" fill="url(#paint)"/><path d="M40 43v12m20-12v12" stroke="#17333b" stroke-width="6" stroke-linecap="round"/><path stroke="#fff" stroke-opacity=".75" d="M23 43q12-4 17-15" fill="none" stroke-width="4" stroke-linecap="round"/>',
+ '<g transform="rotate(-12 50 50)"><rect x="13" y="16" width="76" height="72" rx="9" fill="#7662e9"/><rect x="15" y="13" width="72" height="71" rx="8" fill="#efeaff" stroke="#c6bfff" stroke-width="1.5"/><rect x="65" y="24" width="16" height="20" rx="4" fill="#d2c7ff"/><circle cx="73" cy="31" r="4" fill="#fcfaff"/><path d="M68 41q5-10 10 0" fill="#fff"/><path d="M65 53h15M65 60h12" stroke="#c9baff" stroke-width="3" stroke-linecap="round"/><path d="M12 22Q12 15 19 14L57 7Q62 6 62 12V77Q62 82 57 83L20 90Q12 91 12 83Z" fill="#2733ac"/><path d="M12 20Q12 14 19 13L56 6Q61 5 61 11V74Q61 79 56 80L18 87Q12 88 12 82Z" fill="url(#paint)"/><path d="M18 20v59" stroke="#ffffff" stroke-opacity=".32" stroke-width="1.5"/><g transform="translate(20 19) scale(.39)">'+gold+'</g><path d="M26 61l25-5M31 67l15-3" stroke="white" stroke-linecap="round" stroke-width="3"/></g>',
+'<path d="M52 6 14 56H43L34 94 86 35H56L67 6Z" stroke="#ed8e00" stroke-width="6" stroke-linejoin="round" fill="url(#paint)"/>',
+'<path d="M4 32 94 9 69 88 43 61 25 78 31 48Z" fill="url(#paint)"/><path d="M31 48 94 9 43 61 25 78Z" fill="#bfe8ff"/><path d="M43 61 94 9 34 59 25 78Z" fill="#1a50cf"/>',
+'<path fill="url(#paint)" d="m50 4 12 8 15-1 6 14 12 8-2 16 5 12-13 11-5 14-16 1-14 9-12-8-16-2-6-14L4 62l4-15-3-14 13-9 6-14 14 2Z"/><circle cx="50" cy="50" r="33" fill="#ffffff18" stroke="#ffffff77"/><path d="m31 51 13 13 25-30" stroke="white" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>']
+return '<svg aria-hidden="true" class="art" style="'+style+'" viewBox="-3 -3 106 106"><defs><linearGradient id="'+id+'" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#fff"/><stop offset=".22" stop-color="'+s+'"/><stop offset=".85" stop-color="'+d+'"/><stop offset="1" stop-color="'+s+'"/></linearGradient><linearGradient id="'+id+'g" x2=".5" y2="1"><stop stop-color="#fff38a"/><stop offset=".65" stop-color="#ffcc31"/><stop offset="1" stop-color="#ff8f15"/></linearGradient></defs>'+items[k].replaceAll('#paint','#'+id).replaceAll('#sun','#'+id+'g')+'</svg>'}
+
+const quickTasks=[
+['内容运营','挑选校园咖啡店的开场','想让刚下课的同学停下脚步，哪句开场更贴近他们？',['本店新品上市，欢迎大家光临！','下课只剩十分钟？扫码下单，路过就能取。'],1,'你抓住了下课时间短这个烦恼，还给出了具体行动。','想想看，刚下课的同学最担心的是口味，还是排队时间？','场景文案'],
+['数据分析','对比两组推广效果','海报 A 有 100 人扫码，20 人下单。海报 B 有 50 人扫码，15 人下单。哪张转化率更高？',['海报 A，订单更多','海报 B，扫码后下单比例更高'],1,'A 的转化率是 20%，B 是 30%。你分清了订单数和转化率。','试着用下单人数除以扫码人数，再比较这两个比例。','转化分析'],
+['门店经营','算出每杯补贴上限','预计卖出 200 杯，每杯售价 15 元、成本 9 元。推广预算 700 元，海报费 300 元，最多能补贴多少元一杯？',[],2,'每杯补贴 2 元正好用完预算，扣除成本和推广费还剩 500 元。','从预算中先扣掉海报费，再把余下的钱分给 200 杯。','经营预算'],
+['市场调研','发现顾客的真实需求','想了解同学为什么没有进店，你会怎么问？',['刚刚经过店门口的时候，你在想什么？','是不是因为价格太贵了？'],0,'开放式提问给对方留下了讲述真实经历的空间。','先别替顾客猜原因。试试让对方先讲自己的经历。','用户访谈']]
+
+// Only practice IDs are persisted. Reviewed work and eligibility stay separate.
+window.quickLab={
+ tasks:quickTasks,student:()=>i,
+ stamps:()=>quickTasks.map((_,n)=>n).filter(n=>cur().stamps?.includes(n)).sort((a,b)=>cur().stamps.indexOf(a)-cur().stamps.indexOf(b)),
+ store(student,ids,latest){
+   if(student!==i || page!==10)return
+   S[i]={...cur(),stamps:[...ids.filter(n=>n!==latest),latest]}
+   save()
+ }
+}
+function stampSummary(teacher=false){
+ const ids=quickLab.stamps()
+ if(teacher&&!ids.length)return ''
+ return '<div class="soft stack"><div class="row"><b>岗位初体验 · '+ids.length+'/4 枚印章</b>'+
+ (teacher?'':btn('去挑战 →','go(10)','plain accent'))+'</div><div class="quickStamps">'+
+ (ids.length?ids.map(n=>'<span>'+art(n)+quickTasks[n][7]+'</span>').join(''):'<span>'+art(5)+'试一个岗位，点亮第一枚印章</span>')+
+ '</div><small>自主练习记录，不计入正式作品评定。</small></div>'
+}
+
+const names='林晓雨 陈浩 赵宇 王悦 李明 周可 苏安 许诺 陈果 方俊 夏宁 沈一 周航 叶可欣 郑阳'.split(' '),dirs=['就业','竞赛','探索','创业','升学'],colors=['#58ad88','#9b87d6','#e9a440','#ef8977','#639ceb'],groups=[0,1,2,3,4,0,1,2,3,4,0,1,2,4,0],levels=['引导练习','独立实践','拓展挑战'],jobs=['内容运营','数据分析','岗位探索','门店经营','营销研究'],req=['写一段短视频开场，交代目标人群与行动邀请','设计两组推广实验，写清对照条件与转化指标','选一个感兴趣的岗位，说明要做的事和想了解的问题','为套餐定价，估算单份成本与保本销量','用消费者行为理论解释一个购买动机并举例'],guide=['按「对象、行动、理由」填写，附一个具体例子。','独立提出方案，说明选择依据和效果指标。','对比两种方案，说明预算限制、预期效果及风险。']
+const sample=['下课后赶去图书馆的同学，来杯醒脑拿铁吗？下午三点凭学生证到店领券。用一周的核销率判断效果。','对比两班学生看到不同开场的到店转化率，保持价格一致。预算各100元，风险是两班人数不同。','我想体验店员，采访下课的同学，了解他们为什么排队。','为学生推出15元套餐，成本9元，固定支出300元，保本销量50份。','例如学生跟随同学买咖啡，因为从众心理会影响购买选择。']
+const positions=[[14,25],[74,22],[48,44],[23,72],[74,74],[27,19],[87,30],[56,52],[34,83],[86,83],[30,34],[65,23],[41,58],[63,86],[9,43]]
+const base='拾光咖啡 · 校园营销季',key='paths-fde-1'
+let S={},i=0,page=5,filter=-1,view=0,draft='',level=1,project=base,mode='离线模拟',busy=false
+try{S=JSON.parse(localStorage.getItem(key))||{}}catch{}
+const esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),get=n=>S[n]||{},dir=n=>get(n).d??groups[n],cur=()=>get(i),save=()=>{try{localStorage.setItem(key,JSON.stringify(S))}catch{}},records=n=>get(n).log||[],last=n=>records(n).at(-1),status=n=>get(n).task?'待提交':last(n)?.confirmed?'已复核':last(n)?'待复核':'待安排'
+const goalTasks=['把方案整理成一份可交给门店执行的工作单，标清时间和负责人。','准备 60 秒答辩，预判评委的一个质疑并用数据回应。','说说哪一步最吸引你，下一次想换哪个岗位。','核算每单能留下多少钱，提出一个控制亏损的办法。','选一个课堂概念解释方案，并给出一个反例。']
+const probes=['能独立写出让特定顾客愿意行动的开场吗？','能设计一次公平的营销对照实验吗？','能通过观察说明岗位的实际需求吗？','能用成本数据解释定价吗？','能把消费理论用到真实情境中吗？']
+const obs=[['脚本 A · 午后三点','“下课赶去图书馆，路上还有五分钟。”'],['脚本 B · 晚自习','“复习到一半，你想和室友分享哪一杯？”']]
+let goal=0,phase=0
+function campus(){return [[182,167,0],[737,69,1],[395,259,2],[98,267,3],[686,289,4]].map(([x,y,k])=>`<g class="building" transform="translate(${x} ${y}) scale(.74)"><ellipse cy="18" rx="48" ry="11" fill="#263c3919"/><path fill="#fff9e9" d="M-35-18L9-5V25L-35 13Z"/><path fill="#cebfa6" d="M9-5L39-21V10L9 25Z"/><path fill="${['#498978','#8165b0','#db8b2e','#e56240','#4c81b0'][k]}" d="M-41-17L-25-42L19-30L9-2Z"/><path fill="#fff3d4" d="M9-2L19-30L43-20Z"/><path fill="#ffffff" d="M-25-42L3-54L48-42L19-30Z"/><path fill="#566e69" d="M19-30L48-42L43-20Z"/><path fill="#35595a" d="M-30-9l8 2v11l-8-2ZM-16-5l8 2v11l-8-2ZM-3 0l8 2v19l-8-2ZM17 0l6-3v10l-6 3ZM28-6l6-3v10l-6 3Z"/><path d="M-14-45v-21" stroke="#56766a" stroke-width="2"/><path d="M-14-66l17 5-17 6" fill="#ff6a31"/></g>`).join('')}
+function cup(){return '<svg viewBox="0 0 130 134"><circle cx="65" cy="75" r="54" fill="#f3bc6b"/><g transform="rotate(12 65 75)"><path fill="#fffaed" d="M32 32h66l-9 90H41Z"/><path fill="#ed6637" d="M33 54h63l-4 44H38Z"/><path d="M25 38h80V28H99V18H31v10h-6Z" fill="#f5edda"/><path d="M29 28h72" stroke="#c9b28d" stroke-width="3"/><ellipse cx="65" cy="76" rx="10" ry="15" fill="#fff9e8"/><path d="M65 61Q54 70 65 76T65 91" fill="none" stroke="#ec6637" stroke-width="2"/></g></svg>'}
+function discover(){
+let d=cur().task?.d??(mentorOf(i)?.confirmed?mentorOf(i).role:last(i)?.d??dir(i))
+show('<div class="row"><h2>发现潜力 · '+names[i]+'</h2>'+btn('关闭 ×','modal.close()')+'</div><div class="sign">'+cup()+'<small>待验证的问题　/　'+jobs[d]+'</small><h2>'+probes[d]+'</h2><p>用一次独立任务，看看线索能否复现。</p></div>'+(i===0?obs.map(([a,b])=>'<div class="reason"><small>'+a+'</small><h3>'+b+'</h3></div>').join(''):'<div class="reason">'+evidence(i)+'</div>')+'<div class="note"><b>为什么值得一试</b><p>'+evidence(i)+' 新任务会留下可复核的原文。</p></div>'+historyList()+btn(cur().task?'查看已下发任务 →':'设计验证任务 →','go(1)','primary'))}
+function planChange(){goal=+document.querySelector('#goal').value;pending=+document.querySelector('#job').value;level=+document.querySelector('#difficulty').value;document.querySelector('#plan').innerHTML='';document.querySelector('#focus').innerHTML=focusBox()}
+function focusBox(){return '<div class="bubble"><b>'+probes[pending]+'</b><p>'+goalTasks[goal]+'</p></div>'}
+function compare(){show('<div class="row"><h2>换个目标，任务怎么变？</h2>'+btn('关闭 ×','modal.close()')+'</div><p>固定岗位和难度，只改变本次培养目标。</p><div class="soft">'+jobs[pending]+' · '+levels[level]+'<br>'+req[pending]+'</div>'+dirs.map((t,n)=>btn('<b>'+t+'</b>　'+goalTasks[n],'setGoal('+n+')',n===goal?'bubble':'case')).join(''))}
+function setGoal(n){document.querySelector('#goal').value=n;modal.close();planChange()}
+function cacheDraft(){
+ let w=document.querySelector('#work')
+ if(!cur().task||!w)return
+ cur().draftWork={text:w.value,amount:allowance}
+ save()
+}
+function restoreDraft(){
+ let w=document.querySelector('#work'),d=cur().draftWork
+ if(!w)return
+ w.value=d?.text||''
+ let slider=document.querySelector('.ticket input')
+ if(slider){slider.value=d?.amount??4;simulate(+slider.value)}
+}
+function shock(){return '<div class="ticket stack"><div class="row"><strong>店长来信 · 预算临时下调</strong><span class="pill">情境挑战</span></div><p>推广费从 1,000 元减到 700 元。每杯售价 15 元、成本 9 元，预计售出 200 杯。每杯补贴多少，才付得起 300 元海报费？</p><input type="range" aria-label="每杯补贴" min="0" max="6" value="4" oninput="simulate(+this.value);cacheDraft()"><div id="cash"></div>'+btn('把决策写入方案','recordChoice()','')+'</div>'}
+let allowance=4
+function simulate(x){allowance=x;let total=x*200+300;document.querySelector('#cash').innerHTML='<div class="row"><b>每杯 ¥'+x+'</b><b style="color:'+(total>700?'#b74022':'#237253')+'">'+(total>700?'超支 ¥'+(total-700):'余款 ¥'+(700-total))+'</b></div><small>推广支出 ¥'+total+'　·　扣除成本和推广费后剩余 ¥'+(1200-total)+'</small>'}
+function recordChoice(){let w=document.querySelector('#work');w.value=w.value.replace(/\n?按 200 杯估算[^\n]*/g,'');w.value+='\n按 200 杯估算，每杯补贴 '+allowance+' 元，加上海报费共 '+(allowance*200+300)+' 元，'+(allowance>2?'超出预算，需调整。':'在预算内。');cacheDraft();w.focus()}
+function progressCard(r){return '<div class="bubble"><div class="eyebrow">潜力验证　/　'+(r.confirmed?'教师已复核':'等待复核')+'</div><h3>'+probes[r.d]+'</h3><p>'+esc(r.decision||'已收到作品，以下为待核对的线索')+'</p></div><div class="diff"><div class="case"><small>本次 · '+levels[r.l]+'</small><h3>'+jobs[r.d]+'</h3></div><div class="case now"><small>下一次 · 教师可调整</small><h3>'+levels[r.nextLevel]+'</h3></div></div>'}
+function replay(){let logs=records(i);show('<div class="row"><h2>'+names[i]+' · 成长回放</h2>'+btn('关闭 ×','modal.close()')+'</div><div class="timeline">'+['初始观察','作品证据','培养调整'].map((t,n)=>btn(t,'replayAt('+n+')')).join('')+'</div><section id="moment" class="stack"></section>');replayAt(logs.length?2:0)}
+function replayAt(k){let r=last(i);document.querySelectorAll('.timeline button').forEach((el,n)=>el.classList.toggle('active',n===k));document.querySelector('#moment').innerHTML=!k?'<div class="soft">'+evidence(i)+'</div>':!r?'<p>完成一次实训后，此处会展示作品证据。</p>':k===1?'<div class="reason copy">'+esc(r.work)+'</div>'+skills():progressCard(r)+'<p>'+esc(r.next)+'</p>'+historyList()}
+
+function retrieve(text){
+const examples=[
+['人群与场景','下课赶去图书馆的同学 晚自习 室友 考试周 复习 教室 学生宿舍','换成刚结束训练的同学，改写第一句，比较两组扫码率。'],
+['转化路径','学生证 到店领券 核销率 扫码 下单 转化率 领券率 数据','记录看见海报、扫码、核销三个环节的人数，找出流失最多的一步。'],
+['价格与利润','套餐 原材料 成本 定价 毛利 盈亏 保本 折扣 补贴 预算 利润','把预计销量下调三成，重新计算可承受的最高补贴。'],
+['实验设计','对照 实验 对比 变量 样本 随机 价格一致 两组 时间一致','只改变宣传文案，列出要保持一致的两个条件。'],
+['社交传播','分享 朋友圈 双人 邀请 室友 搭子 拼团 转发 好友 推荐','为同伴邀请设计专属码，区分自然到店和邀请带来的订单。'],
+['访谈调研','访谈 采访 观察 排队 问卷 调研 需求 用户反馈','把诱导性问题改为开放提问，记录两条顾客原话。']]
+const grams=t=>t.split(/[^\u4e00-\u9fa5]+/).flatMap(w=>Array.from(w.slice(1),(_,i)=>w.slice(i,i+2)))
+let docs=examples.map(x=>new Set(grams(x[1]))),query=new Set(grams(text))
+return docs.map((d,k)=>{let words=[...query].filter(w=>d.has(w)),score=words.reduce((s,w)=>s+Math.log(7/docs.filter(z=>z.has(w)).length),0)/Math.sqrt(d.size*Math.max(1,query.size));return {words,score,title:examples[k][0],action:examples[k][2]}}).sort((a,b)=>b.score-a.score).find(x=>x.words.length>=2)}
+function resources(r){let m=r.match;return m?'<div class="reason"><span class="eyebrow">相似案例 · 本地文本检索</span><h3>'+m.title+'</h3><p>'+m.action+'</p><small>共同片段　'+m.words.slice(0,4).join(' / ')+'</small></div>':''}
+
+function face(n){
+let hair=['#3d302c','#282c37','#53382a','#342929'][n%4],girl=[0,3,5,7,8,10,13].includes(n)
+return `<svg class="face" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" fill="${['#ffd8af','#c3dfed','#f7d69f','#ded5f7','#bae1cc'][n%5]}"/><rect x="12" y="8" width="40" height="${girl?48:31}" rx="18" fill="${hair}"/><ellipse cx="32" cy="65" rx="25" ry="17" fill="${['#f38656','#496584','#539587','#a283bc'][n%4]}"/><path stroke="#ffccaa" stroke-width="10" d="M32 43v11"/><ellipse cx="32" cy="32" rx="17" ry="19" fill="#ffdab9"/><path d="${girl?'M13 32Q10 4 33 7Q54 8 51 32Q39 24 32 15Q28 25 13 32':'M13 28Q8 6 32 8L45 4L43 10Q57 12 49 29L41 20L23 25L26 20Z'}" fill="${hair}"/><g fill="#372f31"><circle cx="25" cy="33" r="1.7"/><circle cx="39" cy="33" r="1.7"/></g><path d="M28 41q4 4 8 0" stroke="#a85a50" fill="none" stroke-width="1.7"/>${n%3===1?'<g fill="none" stroke="#444" stroke-width="1.5"><circle cx="24" cy="33" r="6"/><circle cx="40" cy="33" r="6"/><path d="M30 33h4"/></g>':''}</svg>`}
+function btn(t,a,c='plain'){return `<button class="${c}" onclick="${a}">${t}</button>`}
+function go(p,n=i){if(busy)return;if(p===0&&filter>=0&&dir(n)!==filter)filter=-1;i=n;page=p;modal.close();if(p===1){let m=mentorOf(i);goal=m?.confirmed?m.aim:dir(i);pending=m?.confirmed?m.role:last(i)?.d??dir(i);draft='';level=cur().task?.l??recent(i,pending)?.nextLevel??[1,2,0,1,1,0,1,0,2,0,2,1,0,1,1][i];project=cur().task?.project||base}render();scrollTo(0,0)}
+function tabs(arr,active,fn){return '<div class="switch">'+arr.map((t,k)=>btn(t,fn+'('+k+')',k===active?'active':'')).join('')+'</div>'}
+function reset(){if(confirm('清除本次演示的任务和作品，恢复初始班级？')){S={};seedPortfolio();save();filter=-1;view=0;cohort=0;go(5,0)}}
+function show(html){modal.innerHTML='<div class="stack">'+html+'</div>';modal.showModal()}
+function person(n){return `<div class="flex person">${face(n)}<div><h2>${names[n]}</h2><small>电商 2401 · ${dirs[dir(n)]}方向　${status(n)}</small></div></div>`}
+function title(t,s,b=''){return `<div class="row heading"><div><h1>${!t.startsWith('你好')&&t.length<=7?t.slice(0,-2)+'<em>'+t.slice(-2)+'</em>':t}</h1><p>${s}</p></div>${b}</div>`}
+function choose(n){if(filter>=0&&dir(n)!==filter)filter=-1;i=n;render()}
+function changeView(v){view=v;render()}
+function group(d){filter=d;if(d>=0&&dir(i)!==d)i=names.findIndex((_,n)=>dir(n)===d);render()}
+function roster(all=false){return '<div class="list">'+names.map((t,n)=>!all&&filter>=0&&dir(n)!==filter?'':btn(face(n)+'<div>'+t+'<small>'+jobs[dir(n)]+' · '+status(n)+'</small></div>',all?'go(1,'+n+')':'inspect('+n+')','flex '+(i===n?'chosen':''))).join('')+'</div>'}
+function inspect(n){choose(n);profile()}
+
+function map(){
+let paths=['M-40 2 Q120 -55 245 15 T285 165 Q210 221 110 201T-30 248Z','M411 -25 Q455 79 512 139 T829 149L840 -40Z','M306 58Q374 14 456 119T499 257Q424 318 326 264T306 58','M-30 272 Q123 172 291 271T341 440H-20Z','M417 436Q393 309 533 242T830 206V425Z']
+return `<div class="land"><svg viewBox="0 0 800 400" preserveAspectRatio="none"><defs><pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1" fill="#39513f" opacity=".13"/></pattern></defs>${paths.map((d,k)=>`<g fill="${colors[k]}" stroke="${colors[k]}"><path d="${d}" fill-opacity=".19" stroke-opacity=".3"/>${[8,16,24].map(w=>`<path d="${d}" fill="none" stroke-width="${w}" stroke-opacity=".05"/>`).join('')}</g>`).join('')}<rect width="800" height="400" fill="url(#dots)"/><path d="M-10 155Q92 160 112 100T272 132Q368 219 384 176T592 88Q674 60 698 120T592 296Q501 355 464 220T184 288Q144 361 272 332T520 406" stroke="white" stroke-width="5" fill="none" class="trace"/>${[[55,94],[66,103],[216,162],[198,173],[545,58],[595,189],[727,223],[119,313],[367,342],[382,332],[536,315],[290,82]].map(([x,y])=>`<g transform="translate(${x} ${y})"><path d="M0 3V14" stroke="#759078" stroke-width="3"/><path d="M0 -15L-10 8H10Z" fill="#75ac8d"/><path d="M0 -15V8H10Z" fill="#538774"/></g>`).join('')}${campus()}</svg>
+${[[15,8],[83,9],[49,27],[15,88],[84,60]].map(([x,y],k)=>`<button class="zone" style="left:${x}%;top:${y}%" onclick="group(${k})">${dirs[k]} · ${names.filter((_,n)=>dir(n)===k).length}</button>`).join('')}
+${positions.map(([x,y],n)=>`<button title="${names[n]}" onclick="choose(${n})" class="pin ${get(n).task?'await':last(n)?.confirmed?'done':last(n)?'await':''} ${i===n?'sel':''}" style="left:${x}%;top:${y}%;opacity:${filter<0||dir(n)===filter?1:.18}" ${filter>=0&&dir(n)!==filter?'disabled':''}>${face(n)}<span>${names[n]}</span></button>`).join('')}</div>`}
+function evidence(n){if(n>=5)return ['曾为社团写过招新标题，还没有独立跟进报名转化。','上次实训能解释流量变化，尚未排除时段影响。','做过一次顾客访谈，希望再了解收银岗位。','主动比较过两家供应商报价，尚未评估销量波动。','能区分冲动消费与计划消费，还需结合门店实例。','独立做过宣传片，尚未比较不同开场的留存。','能做简单图表，还需要练习选择合理的对照组。','擅长整理访谈记录，想尝试独立提问。','尝试用问卷分析消费行为，还没做过反例分析。','能写清新品卖点，尚未设计到店转化环节。'][n-5];return ['两次脚本都从同学的校园生活切入，尚未独立策划活动。','能独立计算转化率，上次复盘还主动比较了两组数据。','体验过门店接待，想尝试一个新的岗位。','完成了套餐成本表，还需要验证定价依据。','能解释消费动机，尝试将理论应用到门店案例。'][groups[n]]}
+function insight(){let r=last(i);return `${!r&&!cur().task?'<div class="reason"><small>待验证的问题</small><h3>'+probes[dir(i)]+'</h3></div>':''}<div class="note"><h3 class="accent">✦　${r?'最新实训反馈':'潜力线索'}</h3><p>${esc(r?.feedback||evidence(i))}</p></div><div><small>建议下一步</small><h3>${esc(cur().task?.text||r?.next||req[dir(i)])}</h3></div>`}
+function dashboard(){return title('班级成长沙盘','电子商务 2401 班　 /　15 名学生　 /　新商科实训','<div class="flex">'+btn('成长回放','replay()','')+btn('✦　发现潜力','discover()','primary')+'</div>')+`<div class="grid"><section class="box map"><div class="row"><h2>发展方向分布</h2>${tabs(['地图','名单'],view,'changeView')}</div>${view?'<div style="padding:12px">'+roster()+'</div>':map()}<div class="row legend">${['全部',...dirs].map((t,n)=>btn((n?'<b class="dot" style="background:'+colors[n-1]+'"></b>':'')+t,'group('+(n-1)+')',filter===n-1?'soft':'plain')).join('')}</div></section>
+<aside class="box stack"><div class="row"><h2>潜力观察</h2>${btn('完整画像 ↗','profile()','plain accent')}</div>${person(i)}${insight()}${btn(cur().task?'查看已下发任务 →':status(i)==='待复核'?'复核作品 →':'为'+names[i]+'安排任务 →',status(i)==='待复核'?'review()':'go(1)','primary')}</aside></div>
+<section class="box stack"><div class="row"><h2>培养跟进</h2>${btn('查看全部记录 →','go(2)')}</div>${[...new Set([...names.map((_,n)=>n).filter(n=>get(n).task||last(n)),0,1,2])].slice(0,3).map(n=>`<div class="row line"><div class="flex">${face(n)}<b>${names[n]}</b><span class="pill">${dirs[dir(n)]}</span></div><p>${esc(get(n).task?.project||last(n)?.project||jobs[dir(n)])}</p>${btn(status(n)+'　›','go('+(last(n)&&!get(n).task?2:1)+','+n+')','plain accent')}</div>`).join('')}</section>`}
+function profile(){show('<div class="row"><h2>成长画像</h2>'+btn('关闭 ×','modal.close()')+'</div>'+person(i)+'<div class="soft">上次实训 · '+evidence(i)+'</div>'+insight()+historyList()+btn('安排实训','go(1)','primary'))}
+function historyList(){return records(i).slice().reverse().map(r=>`<details class="line"><summary>${esc(r.project)} · ${r.confirmed?'已复核':'待复核'} · ${levels[r.l]}</summary><p class="copy">${esc(r.work)}</p><b>${esc(r.feedback)}</b><p>${esc(r.next)} · ${r.source}</p></details>`).join('')}
+function picker(){return '<select aria-label="切换学生" onchange="go(page,+this.value)">'+names.map((t,n)=>'<option value="'+n+'" '+(n===i?'selected':'')+'>'+t+' · '+dirs[dir(n)]+'</option>').join('')+'</select>'}
+function workshop(){let t=cur().task;return title('AI 实训工坊','同一企业项目，按岗位方向和实践阶段设计任务。',picker())+`<div class="grid"><div class="box stack"><h2>01　项目与培养目标</h2>${t?taskBox(t)+btn('切换到学生端 →','go(3)','primary'):`<label>企业项目<input id="projectName" maxlength="100" value="${esc(project)}" oninput="project=this.value;draft='';document.querySelector('#plan').innerHTML=''"></label><p>示例情境　下午客流下滑，请在 7 天内用 1,000 元预算吸引更多同学到店。</p><div class="spread"><label>培养目标<br><select id="goal" onchange="planChange()">${dirs.map((j,n)=>'<option value="'+n+'" '+(goal===n?'selected':'')+'>'+j+'</option>').join('')}</select></label><label>本次岗位<br><select id="job" onchange="planChange()">${jobs.map((j,n)=>'<option value="'+n+'" '+(pending===n?'selected':'')+'>'+j+'</option>').join('')}</select></label><label>任务难度<br><select id="difficulty" onchange="planChange()">${levels.map((j,n)=>'<option value="'+n+'" '+(level===n?'selected':'')+'>'+j+'</option>').join('')}</select></label></div><div id="focus">${focusBox()}</div>${btn('换个目标，任务怎么变？','compare()','plain accent')}${btn('✦　生成个性化任务','generate()','primary')}<div id="plan" aria-live="polite"></div>`}</div><aside class="box stack">${person(i)}${insight()}${btn('查看成长证据','profile()','')}</aside></div><section class="box stack"><h2>同班学生 · 切换培养对象</h2>${roster(true)}</section>`}
+
+let pending=-1
+function taskBox(t){return '<div class="soft copy"><small>'+dirs[t.goal??dir(i)]+'　/　'+jobs[t.d]+'　/　'+levels[t.l]+'　/　'+t.source+'</small><h3>'+esc(t.project)+'</h3>'+esc(t.text)+'</div>'}
+let source=''
+async function model(kind,input,backup){
+document.body.inert=true;busy=true;source='离线模拟'
+try{if(mode.startsWith('已配置')){let r=await fetch('/ai',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({kind,input}),signal:AbortSignal.timeout(kind==='mentor'?43000:18000)});if(!r.ok)throw Error();let data=await r.json();source='模型生成';return data}
+await new Promise(ok=>setTimeout(ok,350))}catch{source='模型超时或异常 · 离线模拟'}finally{busy=false;document.body.inert=false}return backup}
+async function generate(){
+if(!project.trim())return alert('请填写企业项目')
+let d=+document.querySelector('#job').value;pending=d
+let el=document.querySelector('#plan');el.innerHTML='正在准备任务…'
+let m=mentorOf(i),focus=m?.confirmed&&m.role===d&&m.aim===goal?m.weeks.find((w,k)=>!m.done.includes(k)):''
+let result=await model('task',{project,focus,goal:dirs[goal],deliverable:goalTasks[goal],question:probes[d],role:jobs[d],level:levels[level],evidence:evidence(i),suggestion:last(i)?.next},{text:req[d]+'。'+guide[level]+goalTasks[goal]+(focus?' 本周练习：'+focus:'')+(last(i)&&d===last(i).d?' 重点练习：'+last(i).next:'')})
+draft=result.text+(focus&&m.approval?'\n教师指导：'+m.approval:'');el.innerHTML=`<div class="stack"><h2>02　审核与下发 <small>${source}</small></h2>${focus?'<label class="linkWeek"><input id="countWeek" type="checkbox" checked> 关联第 '+(m.weeks.findIndex((_,k)=>!m.done.includes(k))+1)+' 周练习 · 修改要求仍保留关联</label>':''}<textarea id="edit">${esc(draft)}</textarea>${btn('确认下发给'+names[i],'send()','primary')}</div>`}
+function send(){if(status(i)==='待复核')return show(cap('先复核上一份作品')+btn('去复核','go(2);review()','primary'));let text=document.querySelector('#edit').value.trim();if(!text)return alert('请补充任务要求');let m=mentorOf(i),week=m?.confirmed&&m.role===pending&&m.aim===goal?m.weeks.findIndex((w,k)=>!m.done.includes(k)):-1
+ S[i]={...cur(),task:{text,project,goal,d:pending,l:level,source,...(week>=0&&document.querySelector('#countWeek')?.checked?{week,planId:m.id}:{})}};save();render();show('<h2>任务已下发给'+names[i]+'</h2>'+taskBox(cur().task)+btn('进入学生端 →','go(3)','primary')+btn('返回沙盘','go(0)'))}
+
+function student(){let t=cur().task,r=last(i);return title('你好，'+names[i],'我的实训空间　/　'+dirs[dir(i)]+'方向',picker())+`<div class="grid"><section class="stack"><div class="sign stack">${cup()}<small>拾光商业　 /　校园实训基地</small><h1>${esc(t?.project||r?.project||base)}</h1><p>${t?'你本次的岗位是'+jobs[t.d]+'。请用自己的方式完成这次挑战。':r?'你的作品已存入成长护照。':'先选一个感兴趣的岗位，体验一份真实工作。'}</p></div><div class="box stack">${t?`<h2>我的任务</h2>${taskBox(t)}<div class="row"><label for="work">提交实践方案</label>${btn('填入示例','fillSample()','plain accent')}</div><textarea id="work" oninput="cacheDraft()" maxlength="3000" placeholder="写下你的方案、理由和评估效果的方法…"></textarea><div id="coachReply" aria-live="polite"></div>${btn('提交前问问企业导师','consult(this)','')}${btn('提交作品，获取反馈 →','submitWork(this)','primary')}`:r?feedback(r)+btn('打开成长护照 →','go(4)','primary'):'<h2>体验一个岗位</h2>'+jobs.map((j,n)=>btn(j+'　·　'+req[n],'tryJob('+n+')','')).join('')}</div></section><aside class="box stack">${t&&t.project===base?shock():''}<h2>我的成长路线</h2>${route()}<h3>想试试其他方向？</h3><p>体验岗位不会改变你的发展意愿。</p>${btn('探索其他岗位 →','explore()','')}</aside></div>`}
+function explore(){show('<div class="row"><h2>岗位体验</h2>'+btn('关闭 ×','modal.close()')+'</div>'+jobs.map((j,n)=>btn(j+'　·　'+req[n],'tryJob('+n+')','')).join(''))}
+function tryJob(d){if(status(i)==='待复核')return show(cap('作品待复核')+'<p>老师复核后可开始下一次练习。</p>'+btn('查看作品','go(4)','primary'));if(cur().task)return show('<h2>'+jobs[d]+'</h2><p>'+req[d]+'</p><p>当前任务仍在进行中，完成后可开启新体验。</p>'+btn('继续当前任务','go(3)','primary'));S[i]={...cur(),task:{d,goal:dir(i),l:0,text:req[d]+'。'+guide[0],project:base,source:'自主体验'}};save();go(3)}
+function fillSample(){let w=document.querySelector('#work');w.value=sample[cur().task.d]+(w.value.includes('按 200 杯')?'\n按 200 杯'+w.value.split('按 200 杯').at(-1):'');cacheDraft()}
+function route(){let r=last(i);return '<div class="soft">01　兴趣方向 · '+dirs[dir(i)]+'</div><div class="soft">02　作品积累 · '+records(i).length+' 份</div><div class="note"><b>03　'+(cur().task?'正在实践':'建议下一步')+'</b><p>'+esc(cur().task?.text||r?.next||req[dir(i)])+'</p></div>'}
+function feedback(r){return progressCard(r)+`<div class="row"><h2>本次实践反馈</h2><small>${r.source}</small></div><div class="note copy"><b>${esc(r.feedback)}</b><p>作品摘录　「${esc(r.quote)}」</p></div>${resources(r)}<h3>下一步 · ${levels[r.nextLevel]}</h3><p class="copy">${esc(r.next)}</p><span>${r.confirmed?'✓ 教师已复核':'等待教师复核'}</span>`}
+async function submitWork(b){
+let work=document.querySelector('#work').value.trim(),t=cur().task;if(work.length<8)return alert('请至少写下 8 个字，说明你的做法。')
+b.disabled=true;b.innerText='正在提取作品证据…'
+let rules=[[['目标人群',/同学|学生|老师|顾客/],['行动邀请',/领|来|到店|扫码/],['效果指标',/率|销量|客流/]], [['对照条件',/对比|对照/],['指标',/率|人数/],['风险',/风险|偏差/]], [['岗位',/员|运营|策划/],['行动',/采访|记录|调研/],['问题',/为什么|如何|想知道/]], [['价格',/元|售价/],['成本',/成本/],['保本',/保本|盈亏/]], [['举例',/如|比如/],['行为',/买|消费/],['解释',/因为|心理|理论/]]][t.d]
+let cost=work.match(/加上海报费共 (\d+) 元/),over=cost&&+cost[1]>700
+let hit=rules.filter(a=>a[1].test(work)),miss=rules.filter(a=>!a[1].test(work)),index=hit.length?work.search(hit[0][1]):0
+let result=await model('review',{task:t,work,criteria:rules.map(a=>a[0])},{feedback:hit.length?'找到与「'+hit.map(a=>a[0]).join('、')+'」相关的表述。请和老师确认是否合理。':'暂未找到足够的岗位证据，试着写出更具体的做法。',quote:work.slice(Math.max(0,index-6),index+18),next:miss.length?'补充「'+miss[0][0]+'」，用一个具体例子说明。':['比较两种开场的领券率，控制投放时间一致。','用一组样本数据解释实验误差。','试做一次岗位访谈并整理三条观察。','模拟成本上涨 20% 后的定价调整。','找一个反例，解释理论的适用范围。'][t.d]})
+if(over){result.feedback+=' 按当前方案，推广费超出 700 元上限。';result.next='把每杯补贴调到 2 元或以下，重新检查支出。'}
+let r={...t,...result,match:retrieve(work),skills:rules.map(a=>[a[0],a[1].test(work)]),work,source,nextLevel:Math.max(0,Math.min(2,t.l+(over?0:miss.length===0?1:hit.length===0?-1:0))),confirmed:false};let m=mentorOf(i);if(t.week!=null&&t.planId===m?.id&&!m.done.includes(t.week))m.done.push(t.week);S[i]={...cur(),task:null,draftWork:null,log:[...records(i),r]};save();go(3)}
+function verdictPreview(){
+ const r=last(i),v=document.querySelector('#verdict').selectedIndex
+ const items=offers().filter((o,k)=>o.d===r.d&&seats(k)>0&&!byUser(k,i))
+ const practical=v===1?(items.length?'可凭本次作品申请 · '+items.map(o=>o.title).join('、'):'作品将收录到实践简历，当前没有新的同岗名额。'):v===2?'这次作品留档。请在下一步写出建议试做的新岗位。':'这次作品暂不用于申请。请写明还需要补充的证据。'
+ document.querySelector('#impact').textContent=practical
+}
+function review(){let r=last(i);show('<div class="row"><h2>复核 · '+names[i]+'</h2>'+btn('关闭 ×','modal.close()')+'</div>'+taskBox(r)+'<p class="copy">'+esc(r.work)+'</p>'+skills()+'<div class="soft copy">'+esc(r.feedback)+'</div><div class="spread"><label>验证结论<br><select id="verdict" onchange="verdictPreview()">'+['证据不足，继续观察','支持原有猜想','调整培养方向'].map(t=>'<option '+(r.decision===t?'selected':'')+'>'+t+'</option>').join('')+'</select></label><label>下次难度<br><select id="nextL">'+levels.map((t,n)=>'<option value="'+n+'" '+(r.nextLevel===n?'selected':'')+'>'+t+'</option>').join('')+'</select></label></div><div id="impact" class="soft copy" aria-live="polite"></div><label>调整下一步<textarea id="advice">'+esc(r.next)+'</textarea></label>'+btn('确认反馈并同步到护照','confirmReview()','primary'));verdictPreview()}
+function confirmReview(){let r=last(i);r.nextLevel=+document.querySelector('#nextL').value;r.decision=document.querySelector('#verdict').value;r.next=document.querySelector('#advice').value.trim()||r.next;r.confirmed=true;save();go(2);let picks=offers().filter((o,k)=>o.d===r.d&&proof(o,i)===r&&!byUser(k,i)&&seats(k)>0);if(picks.length)show(cap('发现新的实践机会')+'<p>'+names[i]+'的'+jobs[r.d]+'作品通过复核，符合以下机会的岗位要求。</p>'+picks.map(o=>'<div class="soft copy"><h3>'+esc(o.title)+'</h3>'+esc(o.brief)+'</div>').join('')+btn('切换学生视角，查看机会 →','go(7)','primary')+btn('返回培养档案','modal.close()'))}
+function track(){return title('培养档案','按学生查看作品原文、反馈与下一步安排。',picker())+'<div class="grid"><div class="box stack">'+person(i)+stampSummary(true)+(mentorOf(i)?.confirmed?planBox(mentorOf(i),true):'')+(cur().task?taskBox(cur().task):'')+(last(i)?feedback(last(i))+btn('复核与调整','review()','primary')+historyList():'<p>尚无新作品</p>')+btn('安排下一项任务','go(1)','')+'</div><div class="box stack"><h2>班级进度</h2>'+names.map((t,n)=>btn(t+'　·　'+status(n),'go(2,'+n+')',i===n?'soft':'plain')).join('')+'</div></div>'}
+function skills(){let r=last(i);if(!r)return '';return '<h3>本次能力线索 · '+jobs[r.d]+'</h3>'+r.skills.map(([t,y])=>'<div class="row line">'+t+'<span class="pill">'+(y?'找到相关表述':'待探索')+'</span></div>').join('')+'<small>关键词仅供定位，是否掌握由教师结合原文判断。</small>'}
+function passport(){return title('成长护照','我的作品与实践记录','<div class="flex">'+btn('实践简历','resume()','more')+picker()+'</div>')+'<div class="grid"><div class="box stack">'+person(i)+stampSummary()+skills()+'<h2>实践证据</h2>'+historyList()+'<div class="soft">初始记录　'+evidence(i)+'</div>'+btn('探索其他岗位','explore()','')+'</div><div class="box stack">'+route()+btn('返回实训空间','go(3)','primary')+'</div></div>'}
+let cohort=0
+const palettes=[['#eff5ff','#d0e3ff','#194ec6','#3667ec'],['#5558f3','#ba9afa','#fff','#7954ef'],['#fff2e9','#fce5e8','#c63e36','#ff7666'],['#e9fbfd','#d1f1fd','#007f88','#14c1c9'],['#f1f4ff','#dce9ff','#224dbd','#4575f7']]
+function artwork(n){
+const c=palettes[n][3],id='art'+n
+const drawings=[
+[0,1,2].map(k=>`<g transform="translate(${[45,80,65][k]} ${[78,69,45][k]})"><path d="M-35 0L0 15L35 0V13L0 29L-35 13Z" fill="url(#shade)"/><path d="M0 15V29L35 13V0Z" fill="#2340bf" opacity=".48"/><path d="M-35 0L0-15L35 0L0 15Z" fill="url(#light)" stroke="#fff" stroke-width=".8"/></g>`).join(''),
+'<g transform="rotate(6 70 62)"><rect x="35" y="12" width="65" height="85" rx="8" fill="url(#shade)"/><rect x="31" y="10" width="65" height="85" rx="8" fill="url(#light)" stroke="#fff"/><path d="M42 31H83M42 44H79M42 57H61" stroke="#8a73e1" stroke-width="5" opacity=".63" stroke-linecap="round"/></g><path stroke="#6341d4" stroke-width="10" stroke-linecap="round" d="M95 84l19 18"/><circle cx="82" cy="72" r="21" fill="#eeeaff99" stroke="url(#shade)" stroke-width="7"/>',
+'<g transform="rotate(9 78 69)"><path d="M51 27H111L129 95H52Z" fill="url(#shade)"/><rect x="27" y="27" width="81" height="75" rx="8" fill="url(#light)" stroke="white" stroke-width="2"/><path d="M27 48V35Q27 27 35 27H100Q108 27 108 35V48Z" fill="url(#shade)"/><path d="M44 18V34M90 18V34" stroke="#fffaf5" stroke-width="7" stroke-linecap="round"/>'+Array.from({length:9},(_,k)=>'<rect x="'+(39+21*(k%3))+'" y="'+(56+13*Math.floor(k/3))+'" width="12" height="8" rx="2" fill="'+(k===4?'#ff7966':'#fff')+'"/>').join('')+'</g>',
+'<path d="M57 42V29Q57 22 64 22H94Q101 22 101 29V42" stroke="#4fd2d6" stroke-width="7" fill="none"/><rect x="23" y="34" width="102" height="68" rx="10" fill="url(#shade)"/><rect x="18" y="32" width="100" height="67" rx="10" fill="url(#light)" stroke="white"/><path d="M18 53Q18 75 68 75T118 53V93Q118 100 110 100H26Q18 100 18 92Z" fill="url(#shade)"/><rect x="61" y="66" width="14" height="19" rx="3" fill="white"/>',
+[0,1,2].map(k=>`<g transform="translate(${21+k*32} ${88-k*18})"><path d="M0 0L16-7L34 0L18 8Z" fill="#fff"/><path d="M0 0L18 8V${20+k*18}L0 ${13+k*18}Z" fill="url(#light)"/><path d="M18 8L34 0V${13+k*18}L18 ${20+k*18}Z" fill="url(#shade)"/></g>`).join('')+'<path d="M12 79Q71 56 92 20L80 15L118 2L114 42L103 31Q78 62 12 79" fill="url(#shade)" stroke="#ffffff88"/>']
+return `<svg viewBox="0 0 145 116" aria-hidden="true"><defs><linearGradient id="shade" x2=".8" y2="1"><stop stop-color="#ffffff"/><stop offset=".44" stop-color="${c}" stop-opacity=".65"/><stop offset="1" stop-color="${c}"/></linearGradient><linearGradient id="light" x2=".9" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="${c}" stop-opacity=".42"/></linearGradient></defs><ellipse cx="77" cy="103" rx="62" ry="9" fill="${c}" opacity=".12"/>${drawings[n]}</svg>`.replaceAll('shade',id+'s').replaceAll('light',id+'l')}
+function tiny(k){return `<span class="ico" style="--a:${['#ffbc69','#9984f5','#6597ff','#5bd5b7','#a882ee'][k]};--b:${['#f5a345','#6762ee','#537bea','#20ba96','#8662de'][k]}"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="${['M6 3h12v18l-6-4-6 4z M10 9h4M12 7v4','M2 8l10-5 10 5-10 5zM3 12l9 5 9-5M3 16l9 5 9-5','M12 6Q7 3 3 5v14q4-2 9 1 5-3 9-1V5q-4-2-9 1v14','M5 4h14q2 0 2 2v10q0 2-2 2h-5l-4 3v-3H5q-2 0-2-2V6q0-2 2-2M8 11h.1M12 11h.1M16 11h.1','M4 14v-3a8 8 0 0 1 16 0v6q0 4-7 4M4 12h3v6H4zM20 12h-3v6h3z'][k]}"/></svg></span>`}
+function changeCohort(k){cohort=Math.min(2,Math.max(0,Math.floor(+k||0)));render()}
+function openReview(){let n=names.findIndex((_,n)=>status(n)==='待复核');go(2,n<0?i:n)}
+function homePage(){
+let cards=[['潜力发现','从作品看见闪光点','对照实训记录，为学生安排一次验证潜力的机会。',names[i],'查看线索','discover()'],['实训工坊','同一项目，多种任务','按培养目标、岗位和难度，定制一次企业实训。','拾光咖啡','进入工坊','go(1)'],['作品复核','核对证据与建议','查看学生提交的作品原文，调整下一阶段的练习。',names.filter((_,n)=>status(n)==='待复核').length+' 份待复核','查看进度','openReview()'],['机会中心','把作品变成新机会','匹配实习、竞赛与校内项目，审核学生的参与申请。',queue().length+' 份待审核','管理机会','go(6)'],['成长回放','回看每一步变化','从最初的观察到最新作品，回顾培养方案的变化。',records(i).length+' 份作品','查看回放','replay()']]
+return '<section class="home">'+title('教师工作台','电子商务 2401 班　·　15 名学生　·　'+queue().length+' 份申请待审核','<div class="flex">'+btn('查看沙盘','go(0)','more')+btn('✦ 体验成长导师','go(11)','primary')+'</div>')+'<div class="five">'+cards.map(([t,s,p,f,a,action],n)=>`<button class="tile" onclick="${action}"><div class="cover" style="--pale:${palettes[n][0]};--tone:${palettes[n][1]};--fg:${palettes[n][2]}"><strong>${t}</strong><span>${s}</span>${artwork(n)}</div><p>${p}</p><div class="end">${f}<b>${a} →</b></div></button>`).join('')+'</div><div class="five">'+names.slice(cohort*5,cohort*5+5).map((t,k)=>{let n=cohort*5+k;return `<button class="brief" onclick="inspect(${n})"><div class="flex">${tiny(k)}<div><strong>${t}</strong><small>${dirs[dir(n)]}方向 · ${jobs[get(n).task?.d??last(n)?.d??dir(n)]}</small></div></div><div class="end">${status(n)}<b>→</b></div></button>`}).join('')+'</div><div class="flex pager"><button aria-label="上一页" onclick="changeCohort(cohort-1)" '+(!cohort?'disabled':'')+'>‹</button>'+[0,1,2].map(k=>btn(k+1,'changeCohort('+k+')',k===cohort?'on':'')).join('')+'<button aria-label="下一页" onclick="changeCohort(cohort+1)" '+(cohort===2?'disabled':'')+'>›</button><label>跳至　<input type="number" min="1" max="3" value="'+(cohort+1)+'" onchange="changeCohort(this.value-1)">　页</label></div></section>'}
+const offers=()=>S.offers??=[
+ {title:'校园新媒体工作室',type:'项目',d:0,cap:5,brief:'与校园记者一起策划迎新短视频，负责开场文案与到店转化复盘。'},
+ {title:'电商数据分析挑战赛',type:'竞赛',d:1,cap:3,brief:'对比两组营销实验，解释转化差异并完成现场答辩。'},
+ {title:'校园门店轮岗体验',type:'体验',d:2,cap:8,brief:'跟随值班店长做一次顾客访谈，记录三个可以改进的服务细节。'},
+ {title:'青年创业实践营',type:'创业',d:3,cap:4,brief:'负责新品定价与成本估算，模拟原料涨价后的经营决策。'},
+ {title:'消费者研究助理',type:'实习',d:4,cap:2,brief:'整理访谈记录，结合消费理论解释顾客偏好。'}]
+const requests=()=>S.applications??=[]
+const proofs=(o,n)=>records(n).filter(r=>r.d===o.d&&r.confirmed&&r.decision==='支持原有猜想')
+const proof=(o,n)=>proofs(o,n).at(-1)
+const seats=k=>offers()[k].cap-requests().filter(a=>a.k===k&&a.state==='已录取').length
+const byUser=(k,n)=>requests().find(a=>a.k===k&&a.n===n)
+const queue=()=>requests().filter(a=>a.state==='待审核')
+const ranked=n=>offers().map((o,k)=>k).sort((a,b)=>rank(b,n)-rank(a,n)||b-a)
+function rank(k,n){
+ let o=offers()[k],a=byUser(k,n)
+ return (a?20:0)+(seats(k)>0?8:0)+(proof(o,n)?4:0)+(o.d===(mentorOf(n)?.confirmed?mentorOf(n).role:dir(n))?2:0)+(records(n).some(r=>r.d===o.d)?1:0)
+}
+function cap(title){return '<div class="row"><h2>'+title+'</h2>'+btn('关闭 ×','modal.close()')+'</div>'}
+function decisionBadge(a){return '<span class="pill">'+a.state+'</span>'}
+function applicationLog(n){
+ let rows=requests().filter(a=>a.n===n)
+ return '<section class="box stack"><h2>机会记录</h2>'+(rows.length?rows.slice().reverse().map(a=>'<div class="line"><div class="row"><h3>'+esc(offers()[a.k].title)+'</h3>'+decisionBadge(a)+'</div><p class="copy">'+esc(a.reply||'申请已送达，等待老师审核。')+'</p></div>').join(''):'<p>还没有申请记录。完成岗位实践并通过老师复核后，就可以带着作品申请。</p>')+btn(page===4?'查看成长机会 →':'前往机会中心 →',page===4?'go(7)':'go(6)','plain accent')+'</section>'
+}
+function offerCard(k,teacher){
+ let o=offers()[k],r=proof(o,i),a=byUser(k,i),work=records(i).filter(x=>x.d===o.d).at(-1)
+ let text=r?'已匹配 · 《'+esc(r.project)+'》经教师复核支持本岗位能力。':work&&!work.confirmed?'作品已提交，等待教师复核。':work?'继续准备 · '+esc(work.next):'还需一份教师认可的'+jobs[o.d]+'作品。'
+ let candidates=names.filter((_,n)=>proof(o,n)&&!byUser(k,n))
+ let action=teacher?btn('查看匹配学生 →','candidatesFor('+k+')',''):a?decisionBadge(a):!seats(k)?'<span class="pill">本期已满</span>':r?btn('带作品申请 →','applyFor('+k+')','primary'):btn('查看准备任务','prepare('+k+')','')
+ return `<article class="box stack opportunity"><div class="row"><div class="flex">${tiny(o.d)}<div><small>${esc(o.type)}　/　${jobs[o.d]}</small><h2>${esc(o.title)}</h2></div></div></div><p>${esc(o.brief)}</p><div class="soft copy">${teacher?'<b>'+candidates.length+' 位学生有匹配作品</b><p>'+candidates.slice(0,4).join('、')+'</p>':text}</div>${a&&!teacher&&a.reply?'<p>老师留言　'+esc(a.reply)+'</p>':''}<div class="row" style="margin-top:auto"><small>剩余 ${seats(k)} / ${o.cap} 席</small>${action}</div></article>`
+}
+function candidatesFor(k){
+ let o=offers()[k]
+ show(cap(esc(o.title))+'<p>依据为教师已确认支持猜想的'+jobs[o.d]+'作品。仅展示尚未申请者。</p>'+(names.map((t,n)=>!byUser(k,n)&&proof(o,n)?'<div class="line">'+person(n)+'<p class="copy">「'+esc(proof(o,n).quote)+'」</p>'+btn('查看培养档案','go(2,'+n+')','plain accent')+btn('查看学生视角','go(7,'+n+')','')+'</div>':'').join('')||'<div class="soft">暂时没有新的匹配学生。可先为学生安排岗位验证任务。</div>')+btn('为'+names[i]+'设计验证任务','assignRole('+o.d+')','primary'))
+}
+function assignRole(d){go(1);if(!cur().task){document.querySelector('#job').value=d;planChange()}}
+function publishForm(){
+ show(cap('发布成长机会')+`<form class="stack" onsubmit="publishOpportunity(event)"><label>机会名称<input name="title" maxlength="36" placeholder="例如 校园品牌摄影实习" required></label><div class="spread"><label>类型<br><select name="type">${['项目','竞赛','实习','创业','体验'].map(x=>'<option>'+x+'</option>').join('')}</select></label><label>匹配岗位<br><select name="d">${jobs.map((j,n)=>'<option value="'+n+'">'+j+'</option>').join('')}</select></label><label>名额<input type="number" name="cap" min="1" max="15" value="3" required></label></div><label>工作内容<textarea name="brief" maxlength="180" placeholder="学生将承担的职责和交付成果" required></textarea></label><p>发布后本班可见，系统会查找教师认可的同岗作品。</p><button class="primary">发布并匹配</button></form>`)
+}
+function publishOpportunity(e){
+ e.preventDefault()
+ let o=Object.fromEntries(new FormData(e.target))
+ o.title=o.title.trim();o.brief=o.brief.trim()
+ if(!o.title||!o.brief||offers().some(m=>m.title===o.title))return alert('请填写内容，并使用不同的机会名称。')
+ o.d=+o.d;o.cap=+o.cap
+ let k=offers().push(o)-1;save();go(6);candidatesFor(k)
+}
+function prepare(k){
+ let o=offers()[k],t=cur().task,r=last(i)
+ show(cap('准备一份'+jobs[o.d]+'作品')+'<div class="bubble">'+probes[o.d]+'</div><p>'+req[o.d]+'。'+guide[0]+'</p><p>提交后请老师复核。老师确认作品支持岗位能力后，可以回来申请。</p>'+(t?btn('先完成当前任务','go(3)','primary'):r&&!r.confirmed?btn('已有待复核作品，查看进度','go(4)','primary'):btn('开始岗位练习','tryJob('+o.d+')','primary')))
+}
+function applyFor(k){
+ let o=offers()[k],r=proof(o,i)
+ if(!r||byUser(k,i)||!seats(k))return
+ show(cap('申请 · '+esc(o.title))+'<div class="soft copy"><b>随附作品 · '+esc(r.project)+'</b><p>'+esc(r.work)+'</p></div><label>想对老师说的话（选填）<textarea id="letter" maxlength="240" placeholder="我想通过这次机会练习…"></textarea></label>'+btn('确认提交申请','sendApplication('+k+')','primary'))
+}
+function sendApplication(k){
+ let r=proof(offers()[k],i)
+ if(!r||byUser(k,i)||!seats(k))return
+ requests().push({n:i,k,state:'待审核',letter:document.querySelector('#letter').value.trim(),work:r.work,project:r.project,decision:r.decision})
+ save();go(7)
+}
+function audit(j){
+ let a=requests()[j],o=offers()[a.k]
+ show(cap(names[a.n]+' · '+esc(o.title))+'<small>剩余 '+seats(a.k)+' 席　/　'+esc(a.decision)+'</small><div class="soft copy"><b>'+esc(a.project)+'</b><p>'+esc(a.work)+'</p></div><p>申请留言　'+esc(a.letter||'无')+'</p><label>给学生的反馈<textarea id="reply" maxlength="240" placeholder="写下报到安排或下一次准备建议"></textarea></label><div class="spread">'+btn('暂未录取','resolveApp('+j+',false)','')+(seats(a.k)>0?btn('确认录取','resolveApp('+j+',true)','primary'):'')+'</div>')
+}
+function resolveApp(j,accept){
+ let a=requests()[j]
+ if(a.state!=='待审核'||(accept&&!seats(a.k)))return
+ a.reply=document.querySelector('#reply').value.trim()||(accept?'请与指导老师联系，确认第一次项目安排。':'建议继续积累同岗作品，关注下一期机会。')
+ a.state=accept?'已录取':'暂未录取';save();go(6,a.n)
+}
+function opportunityCenter(){
+ let teacher=page===6
+ let all=teacher?offers().map((_,k)=>k).sort((a,b)=>(b>=5?b:0)-(a>=5?a:0)):ranked(i)
+ return title(teacher?'机会中心':'成长机会',teacher?'电子商务 2401 班　·　'+offers().length+' 个机会　·　'+queue().length+' 份待审核':'优先展示已申请和有同岗作品的机会，录取由老师确认。',teacher?btn('＋ 发布机会','publishForm()','primary'):picker())+(teacher&&requests().length?'<section class="box stack"><h2>学生申请</h2>'+requests().map((a,j)=>'<div class="row line"><div class="flex">'+face(a.n)+'<b>'+names[a.n]+'</b>'+esc(offers()[a.k].title)+'</div>'+(a.state==='待审核'?btn('审核申请 →','audit('+j+')','primary'):btn(a.state+' · 查看档案','go(2,'+a.n+')',''))+'</div>').reverse().join('')+'</section>':'')+'<div class="offergrid">'+all.map(k=>offerCard(k,teacher)).join('')+'</div>'
+}
+function studentHome(){
+ let t=cur().task,r=last(i),k=ranked(i)[0],m=mentorOf(i)
+ let plan=!t&&status(i)!=='待复核'&&m?.confirmed&&m.weeks.find((_,j)=>!m.done.includes(j))
+ return title('你好，'+names[i],'电子商务 2401 班 · '+dirs[dir(i)]+'方向',picker())+mentorIntro()+`<div class="grid"><div class="stack"><section class="sign stack">${cup()}<small>今日行动　/　${status(i)}</small><h1>${t?esc(t.project):plan?'继续四周计划':r?'回顾本次实训':'发现适合你的岗位'}</h1><p>${esc(t?.text||plan||r?.next||evidence(i))}</p><div>${btn(t?'继续我的任务 →':plan?'查看本周练习 →':r?'查看作品反馈 →':'体验一个岗位 →',plan?'go(11)':t||r?'go(3)':'go(10)','more')}</div></section><div class="box stack"><div class="row"><h2>我的成长</h2>${btn('成长护照 →','go(4)','plain accent')}</div>${route()}</div></div><div class="stack"><div class="row"><h2>成长机会</h2>${btn('查看全部 →','go(7)','plain accent')}</div>${offerCard(k,false)}</div></div>`+applicationLog(i)
+}
+function potential(){
+ return title('潜力发现','从已有作品和课堂观察出发，选择一个值得验证的问题。',btn('班级沙盘 →','go(0)','more'))+'<div class="offergrid">'+names.map((t,n)=>{let r=last(n),d=get(n).task?.d??(mentorOf(n)?.confirmed?mentorOf(n).role:r?.d??dir(n));return '<article class="box stack">'+person(n)+'<div class="reason"><small>'+jobs[d]+' · 待验证问题</small><h3>'+probes[d]+'</h3></div><p>'+evidence(n)+'</p>'+(r?'<div class="soft copy">作品摘录　'+esc(r.quote)+'<br>'+esc(r.decision||'等待复核')+'</div>':'')+btn(status(n)==='待复核'?'复核作品 →':get(n).task?'查看任务 →':'查看线索 →',status(n)==='待复核'?'go(2,'+n+');review()':get(n).task?'go(1,'+n+')':'i='+n+';discover()','plain accent')+'</article>'}).join('')+'</div>'
+}
+function explorePage(){return title('探索未来','先做一道小挑战，再选择完整实训。',picker())+'<iframe id="quickFrame" title="岗位探索与学伴挑战"></iframe><h2>完整实训</h2><p>独立提交作品，获取老师的反馈。</p><div class="offergrid">'+jobs.map((j,d)=>'<article class="box stack"><div class="flex">'+art([0,1,7,2,3][d],'width:38px;flex:none')+'<h2>'+j+'</h2></div><h3>'+probes[d]+'</h3><p>'+req[d]+'</p>'+btn('体验这个岗位 →','tryJob('+d+')','primary')+'</article>').join('')+'</div>'}
+function resume(){
+ let items=records(i).filter(r=>r.confirmed&&r.decision==='支持原有猜想')
+ let placements=requests().filter(a=>a.n===i&&a.state==='已录取')
+ show(cap('我的实践简历')+person(i)+'<h3>已获机会</h3><p>'+ (placements.map(a=>esc(offers()[a.k].title)).join(' · ')||'暂未录取，继续积累实践作品。')+'</p><h3>已验证的岗位实践</h3>'+(items.map(r=>'<div class="reason copy"><b>'+jobs[r.d]+' · '+esc(r.project)+'</b><p>'+esc(r.work)+'</p></div>').join('')||'<p>教师复核并支持猜想后，作品会收录在这里。</p>')+btn('查看成长机会','go(7)','primary'))
+}
+const mentorOf=n=>get(n).mentor
+const mentorExamples=['我帮社团拍过招新视频，想了三种开场，最后有很多同学报名。','我用表格对比了两次活动的报名人数，发现了不同时间段的差异。','我还没找到方向，想先试试不同的工作。']
+const questions=['从选题、写文案到剪辑，你最喜欢哪一步？为什么？','你是怎么发现差异的？最想继续验证什么？','如果今天只体验一个小时，你想观察店员、采访顾客，还是设计活动？','定价、选品和控制成本，哪件事最让你有成就感？','你最想用什么方法了解同学购买背后的原因？']
+function interest(text){
+ let scores=[/创意|文案|写作|拍摄|视频|策划|剪辑|设计|海报/g,/数据|人数|统计|表格|分析|对比|数字/g,/体验|迷茫|观察|沟通|店员/g,/经营|成本|价格|定价|创业|开店|利润/g,/理论|研究|心理|问卷|访谈|调研/g].map(r=>text.match(r)?.length||0)
+ return Math.max(...scores)?scores.indexOf(Math.max(...scores)):2
+}
+function remember(change){
+ S[i]={...cur(),mentor:{...mentorOf(i),...change}}
+ save();go(11)
+}
+function mentorSelect(id,list,v){return '<select id="'+id+'">'+list.map((s,n)=>'<option value="'+n+'" '+(v===n?'selected':'')+'>'+s+'</option>').join('')+'</select>'}
+function mentorIntro(){
+ let m=mentorOf(i)
+ return `<section class="box row coachIntro"><div class="flex">${tiny(1)}<div><h2>AI 成长导师</h2><p>${m?.weeks?'我的四周计划 · '+jobs[m.role]+' · '+(m.confirmed?'已确认':'待我确认'):'从一件有成就感的小事开始，找到值得尝试的岗位。'}</p></div></div>${btn(m?.weeks?'查看我的计划 →':m?.ask?'继续访谈 →':'开始访谈 →','go(11)','primary')}</section>`
+}
+function coach(){
+ let m=mentorOf(i)||{},r=last(i)
+ let ready=m.weeks&&!m.editing,follow=m.ask&&!m.restart
+ let header=title('AI 成长导师','我的兴趣、实践证据与下一步行动',picker())
+ let a=`<section class="sign stack">${cup()}<small>PATHS　 /　${ready?'03　成长计划':follow?'02　兴趣探索':'01　认识自己'}</small><h2>${ready?'AI 眼中的我':follow?'再了解你一点':'从一件小事开始'}</h2><p>${ready?'你可以随时纠正建议，决定下一步想练什么。':'不需要先确定职业目标。课程、社团或生活中的经历都可以。'}</p></section>`
+ if(!ready){
+ a+=follow?`<section class="box stack"><div class="reason copy">${esc(m.story)}</div><small>${esc(m.askSource)}</small><h2>${esc(m.ask)}</h2><textarea id="detail" maxlength="480" placeholder="我最喜欢……也想再试试……">${esc(m.answer)}</textarea><div class="spread"><label>想试的岗位<br>${mentorSelect('role',jobs,m.role)}</label><label>本次目标<br>${mentorSelect('aim',dirs,m.aim)}</label><label>每周时间<br>${mentorSelect('hours',['30 分钟','60 分钟','90 分钟'],m.time)}</label></div><small>岗位由你选择。这次计划不会更改班级登记的意愿。</small>${btn('生成画像与四周计划 →','buildMentor(this)','primary')}${btn('修改第一段经历','remember({restart:true})')}</section>`:`<section class="box stack"><h2>最近哪件事让你觉得自己做得不错？</h2><textarea id="story" maxlength="600" placeholder="也可以写暂时没找到方向，想从头试一试。">${esc(m.story)}</textarea><div class="flex" style="flex-wrap:wrap"><small>试填示例</small>${['社团招新','分析报名','还没方向'].map((s,n)=>btn(s,'document.getElementById(\'story\').value=mentorExamples['+n+']','soft')).join('')}</div>${btn('继续，听听导师怎么问 →','askMentor(this)','primary')}</section>`
+ }else{
+ a+='<article class="box stack"><div class="row"><h2>'+jobs[m.role]+' · '+dirs[m.aim]+'方向</h2><span class="pill">'+esc(m.source)+'</span></div><h3 class="copy">'+esc(m.summary)+'</h3><div class="reason copy"><small>我说过</small><p>'+esc(m.story)+'<br>'+esc(m.answer)+'</p></div><div class="soft"><b>还要通过实践确认</b><p>'+esc(m.question)+'</p></div><small>'+esc(m.trace)+'</small><div class="spread">'+btn('不太准确，重新调整','remember({editing:true})','')+(m.confirmed?'<span class="bubble">✓ 我已确认方向</span>':btn('符合我，确认计划','remember({confirmed:true})','primary'))+'</div></article>'
+ }
+ let side=ready?planBox(m,false):'<section class="box stack"><h2>我的成长记录</h2>'+person(i)+'<div class="bubble"><b>课堂观察</b><p>'+evidence(i)+'</p></div><p>'+esc(r?.next||'还没有实训作品。先说说你的经历，之后可以用一次岗位任务验证。')+'</p><div class="line"><b>导师如何使用资料</b><p>访谈和作品记录保存在当前浏览器。配置模型后，会提交访谈与所需的实训资料。确认计划后，教师可以在培养档案查看建议。</p></div><small>'+mode+'</small></section>'
+ return header+'<div class="grid coachGrid"><div class="stack">'+a+'</div>'+side+'</div>'
+}
+async function askMentor(b){
+ let story=document.querySelector('#story').value.trim()
+ if(story.length<3)return alert('请写下经历或选择一个示例。')
+ b.innerText='正在整理兴趣线索…'
+ let role=interest(story),res=await model('ask',{story},{text:questions[role]})
+ remember({story,ask:res.text,askSource:source,role,aim:dir(i),time:1,answer:'',editing:true,restart:false,confirmed:false})
+}
+const training=[
+ ['找两条校园广告，圈出人群和行动邀请。','写两个短视频开场，邀请同学试读。','根据试读反馈改写开场，记录理由。'],
+ ['从活动表选一个转化指标，写明分母。','用两组样本计算转化率并列表。','设计对照实验，标出不变条件。'],
+ ['选择一个门店岗位，列出三个想问的问题。','模拟采访一位顾客，记录原话。','试做一次接待，写下喜欢和困惑的环节。'],
+ ['列出一杯饮品的原料与固定费用。','给套餐定价，算出每单毛利。','调整销量假设，计算盈亏平衡点。'],
+ ['从一次校园消费中找出购买动机。','设计三道不带诱导的访谈问题。','用一个反例检验原来的解释。']]
+function recent(n,d){return records(n).filter(x=>x.d===d).at(-1)}
+async function buildMentor(b,refresh=false){
+ let m=mentorOf(i)
+ let answer=refresh?m.answer:document.querySelector('#detail').value.trim()
+ if(!answer)return alert('请补充你感兴趣的环节。')
+ let [role,aim,time]=refresh?[m.role,m.aim,m.time]:['role','aim','hours'].map(k=>+document.getElementById(k).value)
+ b.innerText='正在整理证据与可用机会…'
+ let history=records(i).slice(-4).map(r=>({role:jobs[r.d],quote:r.quote,next:r.next,decision:r.decision||'待复核'}))
+ let resources=offers().flatMap((o,k)=>o.d===role&&seats(k)>0?[{title:o.title,brief:o.brief,requirement:'教师复核支持同岗位作品'}]:[]).slice(0,5)
+ let minutes=(time+1)*30,prev=recent(i,role)
+ let input={interview:{story:m.story,question:m.ask,answer,role:jobs[role],goal:dirs[aim],minutes},history,resources,rubric:{practice:req[role],deliverable:goalTasks[aim],question:probes[role]}}
+ let weeks=[...training[role],goalTasks[aim]]
+ let completed=refresh?m.done.slice():[],nextWeek=weeks.findIndex((w,k)=>!completed.includes(k))
+ if(prev&&nextWeek>=0)weeks[nextWeek]=prev.next
+ if(time===2)weeks=weeks.map(w=>w+' 对照另一种做法写一句复盘。')
+ input.interview.practiced=completed.map(k=>({week:k+1,task:m.weeks[k]}))
+ input.interview.latestAdvice=prev?.next
+ input.interview.teacherNote=m.approval
+ let toolNames={read_evidence:'实践记录',find_opportunities:'校内机会',read_rubric:'岗位要求'}
+ let result=await model('mentor',input,{summary:'你选择了'+jobs[role]+'，可以从「'+answer.slice(0,45).replace(/[。！？]+$/,'')+'」这条兴趣线索开始。'+(prev?'已有同岗实践，先跟进最近反馈。':'目前需要一份作品来验证兴趣。'),question:probes[role],weeks})
+ for(let k of completed)result.weeks[k]=m.weeks[k]
+ let change=refresh&&nextWeek>=0&&m.weeks[nextWeek]!==result.weeks[nextWeek]?{week:nextWeek+1,old:m.weeks[nextWeek],why:prev?.next||'结合近期学习记录重新规划'}:null
+ remember({change,answer,role,aim,time,summary:result.summary,question:result.question,weeks:result.weeks,source,trace:result.tools?'模型调用工具 · '+result.tools.map(k=>toolNames[k]).join('、'):'本地规则 · 自选岗位、培养目标与同岗反馈',confirmed:false,editing:false,id:refresh?m.id:Date.now(),done:completed,snapshot:prev?.next||'',approval:''})
+}
+function planBox(m,teacher){
+ let r=recent(i,m.role),changed=r&&m.snapshot!==r.next
+ let action=teacher?btn(m.approval?'调整指导建议':'审核培养计划','approvePlan()','primary'):m.confirmed?btn(cur().task?'继续当前任务':status(i)==='待复核'?'查看待复核作品':m.done.length===4?'查看成长机会 →':'开始计划练习 →',cur().task||status(i)==='待复核'?'go(3)':'startPlan()','primary'):'<small>确认画像后可以练习并分享计划给老师。</small>'
+ return '<section class="box stack"><div class="row"><h2>四周培养计划</h2><span class="pill">每周 '+(m.time+1)*30+' 分钟</span></div>'+(teacher?'<p>'+jobs[m.role]+' · '+dirs[m.aim]+' · '+esc(m.source)+'</p><b>'+esc(m.question)+'</b>':'')+(m.change?'<div class="soft copy"><b>第 '+m.change.week+' 周调整对照</b><p>原计划 · '+esc(m.change.old)+'</p><p>最新反馈 · '+esc(m.change.why)+'</p><b>新练习 · '+esc(m.weeks[m.change.week-1])+'</b></div>':'')+m.weeks.map((w,k)=>'<div class="reason copy"><small>第 '+(k+1)+' 周　'+(m.done.includes(k)?'✓ 已练习':'')+'</small><p>'+esc(w)+'</p></div>').join('')+(m.approval?'<div class="bubble copy">教师建议　'+esc(m.approval)+'</div>':'')+(changed?'<div class="soft copy"><b>同岗反馈已更新</b><p>'+esc(r.next)+'</p></div>':'')+action+(teacher?btn('带入实训工坊','go(1)'):(m.done.length<4?btn('结合最新记录重新规划','buildMentor(this,true)','plain accent'):'')+btn('查看岗位机会 →','go(7)'))+'</section>'
+}
+function approvePlan(){show(cap('审核培养计划')+'<label>给学生的指导建议<textarea id="planAdvice" maxlength="240">'+esc(mentorOf(i).approval)+'</textarea></label>'+btn('确认并同步','syncPlan()','primary'))}
+function syncPlan(){let m=mentorOf(i);m.approval=document.querySelector('#planAdvice').value.trim()||'计划已通过，请按周提交作品。';save();go(2)}
+function startPlan(){
+ if(cur().task||status(i)==='待复核')return go(3)
+ let m=mentorOf(i),week=m.weeks.findIndex((_,k)=>!m.done.includes(k))
+ if(week<0)return go(7)
+ let r=recent(i,m.role)
+ S[i]={...cur(),task:{project:base,text:m.weeks[week]+' '+req[m.role]+'。'+(m.approval||''),l:r?.nextLevel??0,goal:m.aim,d:m.role,source:m.source+' · 第 '+(week+1)+' 周',week,planId:m.id}}
+ save();go(3)
+}
+
+async function consult(b){
+ const work=document.querySelector('#work').value.trim()
+ if(!work)return alert('先写下你打算怎么做。')
+ const t=cur().task
+ const cash=t.project===base?{cups:200,subsidy:allowance,promotion:300+allowance*200,budget:700,balance:700-300-allowance*200}:null
+ let hint=cash&&cash.balance<0?'当前滑块方案超支 '+(-cash.balance)+' 元。如果海报费不变，单杯最多能补贴多少？':probes[t.d]+' 请在方案里标出你打算怎么验证效果。'
+ b.innerText='正在看你的草稿…'
+ const a=await model('consult',{work,task:t.text,slider:cash},{text:hint})
+ b.innerText='再问企业导师'
+ document.querySelector('#coachReply').innerHTML='<div class="bubble copy"><small>'+source+' · 本次草稿</small><p>'+esc(a.text)+'</p></div>'
+}
+
+function render(){
+let st=[3,4,7,8,10,11].includes(page)
+let nav=st?[['我的首页',8],['成长导师',11],['探索未来',10],['实训中心',3],['成长机会',7],['我的成长',4]]:[['工作台',5],['潜力发现',9],['实训中心',1],['机会中心',6],['培养档案',2]]
+head.innerHTML=`<div class="top"><button class="flex brand plain" onclick="go(${st?8:5})"><svg width="39" height="39" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="25 25 398 398">
+<title>万径</title>
+<defs><linearGradient id="wjBook" x2="0" y2="1"><stop stop-color="#58A6FF"/><stop offset=".62" stop-color="#386CF8"/><stop offset="1" stop-color="#315FEB"/></linearGradient></defs>
+<path fill="url(#wjBook)" d="M224 257C218 197 213 161 192 136C163 104 104 78 52 68Q45 67 45 74V225Q45 230 51 231C95 240 132 260 162 284Q113 259 52 253.5Q45 253 45 260V302Q45 308 51 309C106 315 168 340 216 379Q224 385 232 379C280 340 342 315 397 309Q403 308 403 302V260Q403 253 396 253.5Q335 259 286 284C316 260 353 240 397 231Q403 230 403 225V74Q403 67 396 68C344 78 285 104 256 136C235 161 230 197 224 257Z"/>
+</svg><span>万径成长中心<small>PATHS LEARNING</small></span></button><nav>${nav.map(([t,n])=>btn(t,'go('+n+')','plain '+(page===n?'active':''))).join('')}</nav><div class="flex"><details class="account"><summary aria-label="账户与演示设置">${face(st?i:4)}<span>${st?names[i]:'张老师'}</span>⌄</summary><div>${btn('重置演示','reset()')}${btn(st?'我的实践简历':'查看当前学生',st?'resume()':'profile()')}</div></details>${btn(st?'教师端':'学生端',st?'go(5)':'go(8)','role')}</div></div>`
+app.innerHTML=[dashboard,workshop,track,student,passport,homePage,opportunityCenter,opportunityCenter,studentHome,potential,explorePage,coach][page]()+(page===4||page===2?applicationLog(i):'')+'<footer>万径成长中心　 ·　虚构班级　 ·　<span id="mode">'+mode+'</span></footer>';
+if(page===10)document.getElementById('quickFrame').srcdoc='<!doctype html><html lang="zh-CN">'+document.getElementById('quickTemplate').innerHTML+'</html>'
+restoreDraft()}
+
+
+function seedPortfolio(){
+ if(Object.keys(S).length)return
+ const examples=[
+ [5,'校园迎新周','给刚报到的同学一张校园地图，扫码领取新生券。以当日核销率衡量效果。','目标人群,行动邀请,效果指标','对比两个开场的领券率。'],
+ [6,'校园市集复盘','随机分两组投放，对比扫码转化率，保持价格和时段一致。样本偏差可能影响结果。','对照条件,指标,风险','用样本量说明实验误差。'],
+ [7,'门店访谈','我在收银员身边观察了十五分钟，采访了三名顾客，了解为什么他们在门口放弃排队。','岗位,行动,问题','画出顾客到店的服务流程。'],
+ [8,'社团义卖','帆布袋售价 20 元，单件成本 12 元，摊位费 80 元，保本销量 10 件。','价格,成本,保本','重新计算原料涨价后的保本量。'],
+ [9,'消费心理小调查','例如同学跟着室友购买同款水杯，可能因为从众心理，也可能是团购优惠。','举例,行为,解释','设计问题区分这两种动机。'],
+ [10,'图书馆主题活动','晚自习的同学，带上借书证到店领一杯热茶。统计借书证核销率。','目标人群,行动邀请,效果指标','对比两个时段的到店人数。']]
+ for(const [n,name,work,labels,next] of examples){
+  const d=dir(n)
+  S[n]={log:[{project:'示例 · '+name,d,goal:d,l:1,text:req[d],work,quote:work,feedback:'已有作品支持本次判断，建议在新场景继续练习。',decision:'支持原有猜想',next,nextLevel:2,skills:labels.split(',').map(t=>[t,true]),confirmed:true,source:'虚构历史示例'}]}
+ }
+}
+seedPortfolio()
+render()
+if(location.protocol.startsWith('http'))fetch('/status').then(r=>r.json()).then(r=>{if(r.ready){mode='已配置模型 · 以结果来源为准';document.querySelector('#mode').textContent=mode}}).catch(()=>{})
+</script></html>
