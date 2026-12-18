@@ -322,7 +322,7 @@ return docs.map((d,k)=>{let words=[...query].filter(w=>d.has(w)),score=words.red
 function resources(r){let m=r.match;return m?'<div class="reason"><span class="eyebrow">相似案例 · 本地文本检索</span><h3>'+m.title+'</h3><p>'+m.action+'</p><small>共同片段　'+m.words.slice(0,4).join(' / ')+'</small></div>':''}
 
 // Each portrait file is numbered in roster order.
-function face(n){return `<div class="face" aria-hidden="true"><img src="assets/student-avatars/student-${String(n+1).padStart(2,'0')}.png" alt="" loading="lazy"></div>`}
+function face(n){return `<div class="face" aria-hidden="true"><img src="assets/student-avatars/student-${String(n+1).padStart(2,'0')}.png?v=2" alt="" loading="lazy"></div>`}
 function btn(t,a,c='plain'){return `<button class="${c}" onclick="${a}">${t}</button>`}
 function go(p,n=i){if(busy)return;if(p===0&&filter>=0&&dir(n)!==filter)filter=-1;i=n;page=p;modal.close();if(p===1){let m=mentorOf(i);goal=m?.confirmed?m.aim:dir(i);pending=m?.confirmed?m.role:last(i)?.d??dir(i);draft='';level=cur().task?.l??recent(i,pending)?.nextLevel??[1,2,0,1,1,0,1,0,2,0,2,1,0,1,1][i];project=cur().task?.project||base}render();scrollTo(0,0)}
 function tabs(arr,active,fn){return '<div class="switch">'+arr.map((t,k)=>btn(t,fn+'('+k+')',k===active?'active':'')).join('')+'</div>'}
