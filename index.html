@@ -122,12 +122,9 @@ dialog.supportPopover>.stack{height:100%;min-height:0;gap:0}
 .mapCanvas{position:absolute;left:50%;top:50%;width:100%;aspect-ratio:1672 / 941;transform:translate(-50%,-50%);overflow:hidden;container-type:inline-size}
 .mapCanvas>.mapBackgroundLayer{position:absolute;inset:0;z-index:0;pointer-events:none}
 .mapCanvas>.mapIslandLayer{position:absolute;inset:0;z-index:1;pointer-events:none}
-.mapIsland{position:absolute;display:block;border:1px solid #ffffffde;box-shadow:0 2px 7px #6c86ad0b,inset 0 1px 2px #ffffffb8}
-.mapIsland-employment{border-radius:38% 62% 48% 52% / 33% 37% 63% 67%;background:linear-gradient(140deg,#e3f7f3ed,#ccece7db)}
-.mapIsland-exploration{border-radius:52% 48% 40% 60% / 45% 35% 65% 55%;background:linear-gradient(140deg,#fff8e7ed,#f8ebcfe0)}
-.mapIsland-competition{border-radius:42% 58% 47% 53% / 35% 44% 56% 65%;background:linear-gradient(140deg,#f0effbed,#e2e0f9e0)}
-.mapIsland-startup{border-radius:48% 52% 38% 62% / 44% 52% 48% 56%;background:linear-gradient(140deg,#fcedf3ef,#f8deeadf)}
-.mapIsland-further-study{border-radius:54% 46% 40% 60% / 45% 37% 63% 55%;background:linear-gradient(140deg,#e9f5ffef,#d8eafdde)}
+.mapIslandLayer svg{display:block;width:100%;height:100%}
+.mapIsland{stroke:#ffffffcf;stroke-width:2;fill-opacity:.94}
+.map .pin:hover{transform:translate(-50%,-50%)}
 .mapBackground{display:block;width:100%;height:100%;object-fit:fill}
 .mapCanvas>svg{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
 .map .mapCanvas>.zone,.map .mapCanvas>.pin{z-index:3}
@@ -324,7 +321,7 @@ let docs=examples.map(x=>new Set(grams(x[1]))),query=new Set(grams(text))
 return docs.map((d,k)=>{let words=[...query].filter(w=>d.has(w)),score=words.reduce((s,w)=>s+Math.log(7/docs.filter(z=>z.has(w)).length),0)/Math.sqrt(d.size*Math.max(1,query.size));return {words,score,title:examples[k][0],action:examples[k][2]}}).sort((a,b)=>b.score-a.score).find(x=>x.words.length>=2)}
 function resources(r){let m=r.match;return m?'<div class="reason"><span class="eyebrow">相似案例 · 本地文本检索</span><h3>'+m.title+'</h3><p>'+m.action+'</p><small>共同片段　'+m.words.slice(0,4).join(' / ')+'</small></div>':''}
 
-// Avatar sprite order follows the supplied 5×3 sheet, left-to-right and top-to-bottom.
+// Each portrait file is numbered in roster order.
 function face(n){return `<div class="face" aria-hidden="true"><img src="assets/student-avatars/student-${String(n+1).padStart(2,'0')}.png" alt="" loading="lazy"></div>`}
 function btn(t,a,c='plain'){return `<button class="${c}" onclick="${a}">${t}</button>`}
 function go(p,n=i){if(busy)return;if(p===0&&filter>=0&&dir(n)!==filter)filter=-1;i=n;page=p;modal.close();if(p===1){let m=mentorOf(i);goal=m?.confirmed?m.aim:dir(i);pending=m?.confirmed?m.role:last(i)?.d??dir(i);draft='';level=cur().task?.l??recent(i,pending)?.nextLevel??[1,2,0,1,1,0,1,0,2,0,2,1,0,1,1][i];project=cur().task?.project||base}render();scrollTo(0,0)}
@@ -379,8 +376,14 @@ function inspect(n){choose(n);profile()}
 
 function map(){
 const panelLayer=`<div class="mapBackgroundLayer" aria-hidden="true"><img class="mapBackground" src="assets/map-campus-background.webp" alt=""></div>`
-const islands=[['employment',2,4,32,44],['exploration',36,18,25,43],['competition',64,5,34,35],['startup',2,52,32,31],['further-study',64,45,34,38]]
-const islandLayer=`<div class="mapIslandLayer" aria-hidden="true">${islands.map(([name,left,top,width,height])=>`<div class="mapIsland mapIsland-${name}" style="left:${left}%;top:${top}%;width:${width}%;height:${height}%"></div>`).join('')}</div>`
+const islandLayer=`<div class="mapIslandLayer" aria-hidden="true">
+<svg viewBox="0 0 1350 760" preserveAspectRatio="none">
+  <path class="mapIsland" fill="#d7f1ef" d="M32 107 Q48 29 155 23 C280 14 433 15 463 103 C486 170 452 274 407 327 Q365 373 205 378 C78 383 9 352 16 246 Q19 165 32 107Z"/>
+  <path class="mapIsland" fill="#fbf1de" d="M486 288 C525 189 567 128 661 126 C762 124 809 209 834 297 C868 416 802 507 661 511 C508 516 427 440 486 288Z"/>
+  <path class="mapIsland" fill="#e6e5fb" d="M859 123 C862 41 978 19 1106 30 C1213 39 1328 73 1335 153 C1344 263 1268 314 1155 322 C1043 330 918 331 887 253 Q855 179 859 123Z"/>
+  <path class="mapIsland" fill="#f8e6ef" d="M17 536 C28 434 111 396 239 396 C379 396 452 441 463 549 C476 664 362 682 229 670 C104 659 5 631 17 536Z"/>
+  <path class="mapIsland" fill="#d6eaff" d="M857 511 C875 386 983 349 1121 345 C1256 341 1340 374 1336 492 C1330 636 1247 680 1115 682 C962 685 836 660 857 511Z"/>
+</svg></div>`
 return `<div class="land"><div class="mapCanvas">${panelLayer}${islandLayer}<svg viewBox="0 0 800 450" preserveAspectRatio="none" aria-hidden="true"><defs><marker id="mapArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#fff"/></marker></defs><g class="trace" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-dasharray="6 9" opacity=".9"><path d="M248 129C275 133 302 150 321 165" marker-end="url(#mapArrow)"/><path d="M430 176C442 145 478 132 508 136" marker-end="url(#mapArrow)"/><path d="M264 306C340 300 422 352 489 318" marker-end="url(#mapArrow)"/></g></svg>
 ${[[11.5,7.5],[66.9,13.3],[50.3,22.2],[18,55.5],[78.5,50.2]].map(([x,y],k)=>`<button class="zone ${filter===k?'active':''}" style="left:${x}%;top:${y}%;--zone:${colors[k]}" onclick="group(${k})" title="筛选${dirs[k]}方向"><i aria-hidden="true"></i><span>${dirs[k]}</span><b>· ${names.filter((_,n)=>dir(n)===k).length}</b></button>`).join('')}
 ${positions.map(([x,y],n)=>{let personState=get(n).task?'await':last(n)?.confirmed?'done':last(n)?'await':'';let label=get(n).task?'待提交':last(n)?.confirmed?'已复核':last(n)?'待复核':'待安排';return `<button type="button" title="${names[n]} · ${label}" aria-label="${names[n]}，${label}，查看成长档案" aria-pressed="${i===n}" onclick="choose(${n})" class="pin ${personState} ${i===n?'sel':''}" style="left:${x}%;top:${y}%;opacity:${filter<0||dir(n)===filter?1:.24}" ${filter>=0&&dir(n)!==filter?'disabled':''}>${face(n)}<span>${names[n]}</span></button>`}).join('')}</div></div>`}
