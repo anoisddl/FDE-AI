@@ -123,7 +123,15 @@ dialog.supportPopover>.stack{height:100%;min-height:0;gap:0}
 .mapCanvas>.mapBackgroundLayer{position:absolute;inset:0;z-index:0;pointer-events:none}
 .mapCanvas>.mapIslandLayer{position:absolute;inset:0;z-index:1;pointer-events:none}
 .mapIslandLayer svg{display:block;width:100%;height:100%}
-.mapIsland{paint-order:stroke fill;stroke:#ffffff70;stroke-width:18;stroke-linejoin:round;fill-opacity:.96}
+.mapIsland{paint-order:stroke fill;stroke:#ffffff70;stroke-width:18;stroke-linejoin:round;fill-opacity:1;pointer-events:fill;cursor:pointer;transition:fill .32s ease}
+.mapIsland.mutedIsland{fill:var(--pale)}
+.map .mapCanvas>.pin{transition:transform .24s cubic-bezier(.2,.75,.3,1),opacity .22s ease}
+.map .pin .face{transition:opacity .22s ease}
+.map .pin:not(.sel):not(:hover):not(:focus-visible) .face{opacity:.76}
+.map .pin:disabled{opacity:.45}
+.map .pin span{transition:background-color .2s,color .2s,box-shadow .2s}
+.studentObservation{display:contents}
+@media(prefers-reduced-motion:reduce){.mapIsland,.map .mapCanvas>.pin,.map .pin .face,.map .pin span{transition:none}}
 .map .pin:hover{transform:translate(-50%,-50%)}
 .mapBackground{display:block;width:100%;height:100%;object-fit:fill}
 .mapCanvas>svg{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
@@ -347,14 +355,40 @@ function show(html){modal.innerHTML='<div class="stack">'+html+'</div>';modal.sh
 function person(n){return `<div class="flex person">${face(n)}<div><h2>${names[n]}</h2><small>电商 2401 · ${dirs[dir(n)]}方向　${status(n)}</small></div></div>`}
 function title(t,s,b=''){return `<div class="row heading"><div><h1>${!t.startsWith('你好')&&t.length<=7?t.slice(0,-2)+'<em>'+t.slice(-2)+'</em>':t}</h1><p>${s}</p></div>${b}</div>`}
 function choose(n){
- const scrollLeft=document.querySelector('.map .land')?.scrollLeft
  if(filter>=0&&dir(n)!==filter)filter=-1
  i=n
- render()
- if(scrollLeft)document.querySelector('.map .land')?.scrollTo(scrollLeft,0)
+ if(page===0)updateSelection()
+ else render()
 }
 function changeView(v){view=v;render()}
-function group(d){filter=d;if(d>=0&&dir(i)!==d)i=names.findIndex((_,n)=>dir(n)===d);render()}
+function group(d){
+ filter=d
+ if(d>=0&&dir(i)!==d)i=names.findIndex((_,n)=>dir(n)===d)
+ updateSelection()
+}
+function updateSelection(){
+ const mapBox=app.querySelector('.map')
+ if(!mapBox)return
+ mapBox.querySelectorAll('.pin').forEach((pin,n)=>{
+  pin.classList.toggle('sel',n===i)
+  pin.setAttribute('aria-pressed',String(n===i))
+  pin.disabled=filter>=0&&dir(n)!==filter
+ })
+ mapBox.querySelectorAll('.mapIsland').forEach(island=>{
+  island.classList.toggle('mutedIsland',filter>=0&&Number(island.dataset.direction)!==filter)
+ })
+ function mark(button,active){
+  button.classList.toggle('active',active)
+  button.setAttribute('aria-pressed',String(active))
+ }
+ mapBox.querySelectorAll('.zone').forEach((button,d)=>mark(button,d===filter))
+ mapBox.querySelectorAll('.mapFilter').forEach((button,k)=>mark(button,k-1===filter))
+ const panel=app.querySelector('.studentObservation')
+ if(panel&&panel.dataset.student!==String(i)){
+  panel.innerHTML=observation()
+  panel.dataset.student=i
+ }
+}
 function roster(all=false){return '<div class="list">'+names.map((t,n)=>!all&&filter>=0&&dir(n)!==filter?'':btn(face(n)+'<div>'+t+'<small>'+jobs[dir(n)]+' · '+status(n)+'</small></div>',all?'go(1,'+n+')':'inspect('+n+')','flex '+(i===n?'chosen':''))).join('')+'</div>'}
 function attentionRank(n){
  const order={'待复核':0,'待提交':1,'待安排':2,'已复核':3}
@@ -400,20 +434,21 @@ function map(){
 const panelLayer=`<div class="mapBackgroundLayer" aria-hidden="true"><img class="mapBackground" src="assets/map-campus-background.webp" alt=""></div>`
 const islandLayer=`<div class="mapIslandLayer" aria-hidden="true">
 <svg viewBox="0 0 1360 765" preserveAspectRatio="none">
-  <path class="mapIsland" fill="#d5f1f0" d="M73 143 C84 59 129 49 244 49 S465 51 504 98 Q552 155 482 266 C438 339 408 349 282 359 C144 370 39 379 56 252Z"/>
-  <path class="mapIsland" fill="#f7efdf" d="M487 303 C545 203 551 151 649 151 C736 151 772 194 819 290 C849 352 812 435 746 451 C689 465 568 464 512 427 Q445 382 487 303Z"/>
-  <path class="mapIsland" fill="#e3e5fd" d="M801 197 C767 103 817 61 927 61 C1025 61 1064 90 1181 126 C1239 144 1264 182 1255 237 C1246 300 1198 307 1103 309 C920 313 870 372 801 197Z"/>
-  <path class="mapIsland" fill="#f5e5ef" d="M79 491 C89 391 156 387 244 385 C331 382 402 374 468 427 C546 492 540 592 445 607 C348 622 203 605 129 571 Q72 546 79 491Z"/>
-  <path class="mapIsland" fill="#cfe7fd" d="M785 502 Q815 367 981 347 C1103 332 1218 313 1260 408 C1288 470 1266 575 1197 602 C1148 624 1011 623 925 621 C827 618 771 577 785 502Z"/>
+  <path class="mapIsland" data-direction="0" onclick="group(0)" style="--pale:#f2fbfa" fill="#d5f1f0" d="M73 143 C84 59 129 49 244 49 S465 51 504 98 Q552 155 482 266 C438 339 408 349 282 359 C144 370 39 379 56 252Z"/>
+  <path class="mapIsland" data-direction="2" onclick="group(2)" style="--pale:#fdfaf4" fill="#f7efdf" d="M487 303 C545 203 551 151 649 151 C736 151 772 194 819 290 C849 352 812 435 746 451 C689 465 568 464 512 427 Q445 382 487 303Z"/>
+  <path class="mapIsland" data-direction="1" onclick="group(1)" style="--pale:#f6f7ff" fill="#e3e5fd" d="M801 197 C767 103 817 61 927 61 C1025 61 1064 90 1181 126 C1239 144 1264 182 1255 237 C1246 300 1198 307 1103 309 C920 313 870 372 801 197Z"/>
+  <path class="mapIsland" data-direction="3" onclick="group(3)" style="--pale:#fdf6fa" fill="#f5e5ef" d="M79 491 C89 391 156 387 244 385 C331 382 402 374 468 427 C546 492 540 592 445 607 C348 622 203 605 129 571 Q72 546 79 491Z"/>
+  <path class="mapIsland" data-direction="4" onclick="group(4)" style="--pale:#f0f7ff" fill="#cfe7fd" d="M785 502 Q815 367 981 347 C1103 332 1218 313 1260 408 C1288 470 1266 575 1197 602 C1148 624 1011 623 925 621 C827 618 771 577 785 502Z"/>
 </svg></div>`
 return `<div class="land"><div class="mapCanvas">${panelLayer}${islandLayer}<svg viewBox="0 0 800 450" preserveAspectRatio="none" aria-hidden="true"><defs><marker id="mapArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#fff"/></marker></defs><g class="trace" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 9" opacity=".9"><path d="M252 129C278 132 304 152 321 165" marker-end="url(#mapArrow)"/><path d="M437 176C448 146 479 134 512 136" marker-end="url(#mapArrow)"/><path d="M266 307C333 302 422 359 492 320" marker-end="url(#mapArrow)"/></g></svg>
 ${[[205,98],[929,103],[653,209],[252,425],[1074,383]].map(mapPoint).map(([x,y],k)=>`<button class="zone ${filter===k?'active':''}" style="left:${x}%;top:${y}%;--zone:${colors[k]}" onclick="group(${k})" title="筛选${dirs[k]}方向"><i aria-hidden="true"></i><span>${dirs[k]}</span><b>· ${names.filter((_,n)=>dir(n)===k).length}</b></button>`).join('')}
-${positions.map(([x,y],n)=>{let personState=get(n).task?'await':last(n)?.confirmed?'done':last(n)?'await':'';let label=get(n).task?'待提交':last(n)?.confirmed?'已复核':last(n)?'待复核':'待安排';return `<button type="button" title="${names[n]} · ${label}" aria-label="${names[n]}，${label}，查看成长档案" aria-pressed="${i===n}" onclick="choose(${n})" class="pin ${personState} ${i===n?'sel':''}" style="left:${x}%;top:${y}%;opacity:${filter<0||dir(n)===filter?1:.24}" ${filter>=0&&dir(n)!==filter?'disabled':''}>${face(n)}<span>${names[n]}</span></button>`}).join('')}</div></div>`}
+${positions.map(([x,y],n)=>{let personState=get(n).task?'await':last(n)?.confirmed?'done':last(n)?'await':'';let label=get(n).task?'待提交':last(n)?.confirmed?'已复核':last(n)?'待复核':'待安排';return `<button type="button" title="${names[n]} · ${label}" aria-label="${names[n]}，${label}，查看成长档案" aria-pressed="${i===n}" onclick="choose(${n})" class="pin ${personState} ${i===n?'sel':''}" style="left:${x}%;top:${y}%">${face(n)}<span>${names[n]}</span></button>`}).join('')}</div></div>`}
 function evidence(n){if(n>=5)return ['曾为社团写过招新标题，还没有独立跟进报名转化。','上次实训能解释流量变化，尚未排除时段影响。','做过一次顾客访谈，希望再了解收银岗位。','主动比较过两家供应商报价，尚未评估销量波动。','能区分冲动消费与计划消费，还需结合门店实例。','独立做过宣传片，尚未比较不同开场的留存。','能做简单图表，还需要练习选择合理的对照组。','擅长整理访谈记录，想尝试独立提问。','尝试用问卷分析消费行为，还没做过反例分析。','能写清新品卖点，尚未设计到店转化环节。'][n-5];return ['两次脚本都从同学的校园生活切入，尚未独立策划活动。','能独立计算转化率，上次复盘还主动比较了两组数据。','体验过门店接待，想尝试一个新的岗位。','完成了套餐成本表，还需要验证定价依据。','能解释消费动机，尝试将理论应用到门店案例。'][groups[n]]}
 function insight(){let r=last(i);return `${!r&&!cur().task?'<div class="reason"><small>待验证的问题</small><h3>'+probes[dir(i)]+'</h3></div>':''}<div class="note"><h3 class="accent">✦　${r?'最新实训反馈':'潜力线索'}</h3><p>${esc(r?.feedback||evidence(i))}</p></div><div><small>建议下一步</small><h3>${esc(cur().task?.text||r?.next||req[dir(i)])}</h3></div>`}
+function observation(){return person(i)+insight()+btn(cur().task?'查看已下发任务 →':status(i)==='待复核'?'复核作品 →':'为'+names[i]+'安排任务 →',status(i)==='待复核'?'review()':'go(1)','primary')}
 function dashboard(){
  const legend=view?'':'<div class="mapLegend"><div class="mapLegendGroups">'+['全部',...dirs].map((t,n)=>btn((n?'<b class="dot" style="background:'+colors[n-1]+'"></b>':'')+t,'group('+(n-1)+')','mapFilter '+(filter===n-1?'active':''))).join('')+'</div><div class="mapLegendStates"><span class="mapStatusKey"><i class="mapStatusMark">✓</i>已复核</span><span class="mapStatusKey"><i class="mapStatusMark pending"></i>待跟进</span></div></div>'
- return title('班级成长总览','电子商务 2401 班　 /　15 名学生　 /　新商科实训','<div class="flex">'+btn('成长回放','replay()','')+btn('✦　发现潜力','discover()','primary')+'</div>')+'<div class="grid"><section class="box map"><div class="row"><div><h2>'+(view?'班级学生名单':'发展方向分布')+'</h2>'+(view?'':'<small class="mapHint">按学生意愿分布，不表示能力排名<span class="mobileMapHint"> · 左右滑动查看</span></small>')+'</div>'+tabs(['地图总览','学生名单'],view,'changeView')+'</div>'+(view?directoryRoster():map())+legend+'</section><aside class="box stack"><div class="row"><h2>潜力观察</h2>'+btn('完整画像 ↗','profile()','plain accent')+'</div>'+person(i)+insight()+btn(cur().task?'查看已下发任务 →':status(i)==='待复核'?'复核作品 →':'为'+names[i]+'安排任务 →',status(i)==='待复核'?'review()':'go(1)','primary')+'</aside></div><section class="box stack"><div class="row"><h2>培养跟进</h2>'+btn('查看全部记录 →','go(2)')+'</div>'+[...new Set([...names.map((_,n)=>n).filter(n=>get(n).task||last(n)),0,1,2])].slice(0,3).map(n=>'<div class="row line"><div class="flex">'+face(n)+'<b>'+names[n]+'</b><span class="pill">'+dirs[dir(n)]+'</span></div><p>'+esc(get(n).task?.project||last(n)?.project||jobs[dir(n)])+'</p>'+btn(status(n)+'　›','go('+(last(n)&&!get(n).task?2:1)+','+n+')','plain accent')+'</div>').join('')+'</section>'
+ return title('班级成长总览','电子商务 2401 班　 /　15 名学生　 /　新商科实训','<div class="flex">'+btn('成长回放','replay()','')+btn('✦　发现潜力','discover()','primary')+'</div>')+'<div class="grid"><section class="box map"><div class="row"><div><h2>'+(view?'班级学生名单':'发展方向分布')+'</h2>'+(view?'':'<small class="mapHint">按学生意愿分布，不表示能力排名<span class="mobileMapHint"> · 左右滑动查看</span></small>')+'</div>'+tabs(['地图总览','学生名单'],view,'changeView')+'</div>'+(view?directoryRoster():map())+legend+'</section><aside class="box stack"><div class="row"><h2>潜力观察</h2>'+btn('完整画像 ↗','profile()','plain accent')+'</div>'+'<div class="studentObservation" data-student="'+i+'">'+observation()+'</div>'+'</aside></div><section class="box stack"><div class="row"><h2>培养跟进</h2>'+btn('查看全部记录 →','go(2)')+'</div>'+[...new Set([...names.map((_,n)=>n).filter(n=>get(n).task||last(n)),0,1,2])].slice(0,3).map(n=>'<div class="row line"><div class="flex">'+face(n)+'<b>'+names[n]+'</b><span class="pill">'+dirs[dir(n)]+'</span></div><p>'+esc(get(n).task?.project||last(n)?.project||jobs[dir(n)])+'</p>'+btn(status(n)+'　›','go('+(last(n)&&!get(n).task?2:1)+','+n+')','plain accent')+'</div>').join('')+'</section>'
 }
 function profile(){show('<div class="row"><h2>成长画像</h2>'+btn('关闭 ×','modal.close()')+'</div>'+person(i)+'<div class="soft">上次实训 · '+evidence(i)+'</div>'+insight()+historyList()+btn('安排实训','go(1)','primary'))}
 function historyList(){return records(i).slice().reverse().map(r=>`<details class="line"><summary>${esc(r.project)} · ${r.confirmed?'已复核':'待复核'} · ${levels[r.l]}</summary><p class="copy">${esc(r.work)}</p><b>${esc(r.feedback)}</b><p>${esc(r.next)} · ${r.source}</p></details>`).join('')}
@@ -974,6 +1009,7 @@ head.innerHTML=`<div class="top"><button class="flex brand plain" onclick="go(${
 <path fill="url(#wjBook)" d="M224 257C218 197 213 161 192 136C163 104 104 78 52 68Q45 67 45 74V225Q45 230 51 231C95 240 132 260 162 284Q113 259 52 253.5Q45 253 45 260V302Q45 308 51 309C106 315 168 340 216 379Q224 385 232 379C280 340 342 315 397 309Q403 308 403 302V260Q403 253 396 253.5Q335 259 286 284C316 260 353 240 397 231Q403 230 403 225V74Q403 67 396 68C344 78 285 104 256 136C235 161 230 197 224 257Z"/>
 </svg><span>万径成长中心<small>PATHS LEARNING</small></span></button><nav>${nav.map(([t,n])=>btn(t,'go('+n+')','plain '+(page===n?'active':''))).join('')}</nav><div class="flex"><details class="account"><summary aria-label="账户与演示设置">${face(st?i:4)}<span>${st?names[i]:'张老师'}</span></summary><div>${btn('重置演示','reset()')}${btn(st?'我的实践简历':'查看当前学生',st?'resume()':'profile()')}</div></details><button class="apiEntry" type="button" aria-label="AI API 设置" title="配置自定义 AI API" onclick="openApiSettings()">API</button>${btn(st?'教师端':'学生端',st?'go(5)':'go(8)','role')}</div></div>`
 app.innerHTML=[dashboard,workshop,track,student,passport,homePage,opportunityCenter,opportunityCenter,studentHome,potential,explorePage,coach][page]()+(page===4||page===2?applicationLog(i):'')+'<footer>万径成长中心　 ·　虚构班级　 ·　<span id="mode">'+mode+'</span></footer>';
+if(page===0)updateSelection()
 if(page===10)document.getElementById('quickFrame').srcdoc='<!doctype html><html lang="zh-CN">'+document.getElementById('quickTemplate').innerHTML+'</html>'
 restoreDraft()}
 
