@@ -134,10 +134,11 @@ dialog.supportPopover>.stack{height:100%;min-height:0;gap:0}
 @media(max-width:600px){.map .land{height:clamp(240px,72vw,350px);min-height:240px;aspect-ratio:auto}.mapCanvas{width:100%}.map .zone{gap:4px;padding:5px 8px;font-size:10px}.map .zone i{width:6px;height:6px}.map .zone b{font-size:10px}.map .pin .face{width:36px}.mapLegend{gap:8px;padding:10px 12px}.mapLegendStates{gap:12px;font-size:10px}.mapFilter{padding:5px 7px;font-size:10px}}
 </style>
 <style>
-.face{position:relative;isolation:isolate;overflow:hidden;display:block;flex:0 0 auto;width:43px;height:43px;aspect-ratio:1;border-radius:50%;background:#edf3ff}
-.face img{position:absolute;inset:0;display:block;width:100%;height:100%;max-width:none;object-fit:cover;object-position:50% 50%;border-radius:inherit}
+.face{position:relative;isolation:isolate;overflow:visible;display:block;flex:0 0 auto;width:43px;height:43px;aspect-ratio:1;border-radius:0;background:transparent}
+.face img{position:static;display:block;width:100%;height:100%;max-width:none;object-fit:contain;object-position:center;border-radius:0}
 .flex.person,.directoryPerson,.followupTop,.account summary{align-items:center}
-.map .pin .face{width:clamp(36px,3vw,48px);height:clamp(36px,3vw,48px);aspect-ratio:1}
+.map .pin .face{width:clamp(36px,3vw,48px);height:clamp(36px,3vw,48px);aspect-ratio:1;border:0;box-shadow:none;filter:drop-shadow(0 3px 5px #33584235)}
+.map .pin.sel .face{outline:0}
 @media(max-width:600px){.map .pin .face{width:36px;height:36px}}
 </style>
 <template id="quickTemplate"><style>
@@ -252,7 +253,7 @@ function stampSummary(teacher=false){
 
 const names='林晓雨 陈浩 赵宇 王悦 李明 周可 苏安 许诺 陈果 方俊 夏宁 沈一 周航 叶可欣 郑阳'.split(' '),dirs=['就业','竞赛','探索','创业','升学'],colors=['#58ad88','#9b87d6','#e9a440','#ef8977','#639ceb'],groups=[0,1,2,3,4,0,1,2,3,4,0,1,2,4,0],levels=['引导练习','独立实践','拓展挑战'],jobs=['内容运营','数据分析','岗位探索','门店经营','营销研究'],req=['写一段短视频开场，交代目标人群与行动邀请','设计两组推广实验，写清对照条件与转化指标','选一个感兴趣的岗位，说明要做的事和想了解的问题','为套餐定价，估算单份成本与保本销量','用消费者行为理论解释一个购买动机并举例'],guide=['按「对象、行动、理由」填写，附一个具体例子。','独立提出方案，说明选择依据和效果指标。','对比两种方案，说明预算限制、预期效果及风险。']
 const sample=['下课后赶去图书馆的同学，来杯醒脑拿铁吗？下午三点凭学生证到店领券。用一周的核销率判断效果。','对比两班学生看到不同开场的到店转化率，保持价格一致。预算各100元，风险是两班人数不同。','我想体验店员，采访下课的同学，了解他们为什么排队。','为学生推出15元套餐，成本9元，固定支出300元，保本销量50份。','例如学生跟随同学买咖啡，因为从众心理会影响购买选择。']
-const positions=[[14,25],[76,29],[43,31],[22,71],[43,72],[27,19],[89,31],[50,40],[29,79],[59,80],[30,35],[66,33],[57,31],[51,84],[9,42]]
+const positions=[[16.9,25.2],[66.7,25.1],[46.6,38.7],[17.1,66.6],[65.5,68.3],[28.2,19.9],[75.5,24.2],[40.6,49.1],[28,68.3],[74,61.4],[10,38],[85.2,29.8],[54.4,46.4],[83.3,68.3],[27,35.2]]
 const base='拾光咖啡 · 校园营销季',key='paths-fde-1',aiConfigKey='paths-ai-settings'
 function loadAiConfig(){
  try{
@@ -367,10 +368,10 @@ function inspect(n){choose(n);profile()}
 
 function map(){
 const panelLayer=`<div class="mapBackgroundLayer" aria-hidden="true"><img class="mapBackground" src="assets/map-campus-background.webp" alt=""></div>`
-const islands=[['employment',-1.3,0.1,40.1,57.0],['exploration',34.5,7.4,30.8,42.6],['competition',62.0,-2.2,37.7,55.6],['startup',-0.55,48.1,36.8,48.3],['further-study',31.0,43.8,39.2,54.3]]
+const islands=[['employment',-0.6,-6.3,43.5,70.4],['exploration',29.8,12.1,33.3,55.0],['competition',53.9,-10.9,41.8,69.0],['startup',1.4,31.7,42.4,64.1],['further-study',51.6,20.6,46.3,79.4]]
 const islandLayer=`<div class="mapIslandLayer" aria-hidden="true">${islands.map(([name,left,top,width,height])=>`<img class="mapIsland" src="assets/map-islands/${name}.webp" alt="" style="left:${left}%;top:${top}%;width:${width}%;height:${height}%">`).join('')}</div>`
-return `<div class="land"><div class="mapCanvas">${panelLayer}${islandLayer}<svg viewBox="0 0 800 450" preserveAspectRatio="none" aria-hidden="true"><defs><marker id="mapArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#fff"/></marker></defs><g class="trace" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-dasharray="6 9" opacity=".9"><path d="M264 140C275 134 285 136 296 144" marker-end="url(#mapArrow)"/><path d="M507 136C516 133 521 136 528 144" marker-end="url(#mapArrow)"/><path d="M252 342C266 338 276 338 288 342" marker-end="url(#mapArrow)"/></g></svg>
-${[[16,16],[81,16],[50,17],[16,65],[51,64]].map(([x,y],k)=>`<button class="zone ${filter===k?'active':''}" style="left:${x}%;top:${y}%;--zone:${colors[k]}" onclick="group(${k})" title="筛选${dirs[k]}方向"><i aria-hidden="true"></i><span>${dirs[k]}</span><b>· ${names.filter((_,n)=>dir(n)===k).length}</b></button>`).join('')}
+return `<div class="land"><div class="mapCanvas">${panelLayer}${islandLayer}<svg viewBox="0 0 800 450" preserveAspectRatio="none" aria-hidden="true"><defs><marker id="mapArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#fff"/></marker></defs><g class="trace" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-dasharray="6 9" opacity=".9"><path d="M248 129C275 133 302 150 321 165" marker-end="url(#mapArrow)"/><path d="M430 176C442 145 478 132 508 136" marker-end="url(#mapArrow)"/><path d="M264 306C340 300 422 352 489 318" marker-end="url(#mapArrow)"/></g></svg>
+${[[14.7,13],[66.9,13.3],[47.6,27.4],[18,55.5],[78.5,50.2]].map(([x,y],k)=>`<button class="zone ${filter===k?'active':''}" style="left:${x}%;top:${y}%;--zone:${colors[k]}" onclick="group(${k})" title="筛选${dirs[k]}方向"><i aria-hidden="true"></i><span>${dirs[k]}</span><b>· ${names.filter((_,n)=>dir(n)===k).length}</b></button>`).join('')}
 ${positions.map(([x,y],n)=>{let personState=get(n).task?'await':last(n)?.confirmed?'done':last(n)?'await':'';let label=get(n).task?'待提交':last(n)?.confirmed?'已复核':last(n)?'待复核':'待安排';return `<button type="button" title="${names[n]} · ${label}" aria-label="${names[n]}，${label}，查看成长档案" aria-pressed="${i===n}" onclick="choose(${n})" class="pin ${personState} ${i===n?'sel':''}" style="left:${x}%;top:${y}%;opacity:${filter<0||dir(n)===filter?1:.24}" ${filter>=0&&dir(n)!==filter?'disabled':''}>${face(n)}<span>${names[n]}</span></button>`}).join('')}</div></div>`}
 function evidence(n){if(n>=5)return ['曾为社团写过招新标题，还没有独立跟进报名转化。','上次实训能解释流量变化，尚未排除时段影响。','做过一次顾客访谈，希望再了解收银岗位。','主动比较过两家供应商报价，尚未评估销量波动。','能区分冲动消费与计划消费，还需结合门店实例。','独立做过宣传片，尚未比较不同开场的留存。','能做简单图表，还需要练习选择合理的对照组。','擅长整理访谈记录，想尝试独立提问。','尝试用问卷分析消费行为，还没做过反例分析。','能写清新品卖点，尚未设计到店转化环节。'][n-5];return ['两次脚本都从同学的校园生活切入，尚未独立策划活动。','能独立计算转化率，上次复盘还主动比较了两组数据。','体验过门店接待，想尝试一个新的岗位。','完成了套餐成本表，还需要验证定价依据。','能解释消费动机，尝试将理论应用到门店案例。'][groups[n]]}
 function insight(){let r=last(i);return `${!r&&!cur().task?'<div class="reason"><small>待验证的问题</small><h3>'+probes[dir(i)]+'</h3></div>':''}<div class="note"><h3 class="accent">✦　${r?'最新实训反馈':'潜力线索'}</h3><p>${esc(r?.feedback||evidence(i))}</p></div><div><small>建议下一步</small><h3>${esc(cur().task?.text||r?.next||req[dir(i)])}</h3></div>`}
