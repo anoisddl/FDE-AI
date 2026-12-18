@@ -11,7 +11,7 @@ body{background:#f6f7f3;color:#1a3332}.top nav .active,.accent{color:#cd481c}.bo
 body{background:radial-gradient(ellipse at 80% 6%,#d8e7ff 0,transparent 34%),radial-gradient(ellipse at 0 100%,#dae7ff,transparent 39%),linear-gradient(125deg,#f8fbff,#f0f5fe);background-attachment:fixed;color:var(--ink);min-height:100vh;display:flex;flex-direction:column;isolation:isolate}
 body:before,body:after{content:'';position:fixed;z-index:-1;border-radius:50%;pointer-events:none;background:linear-gradient(120deg,#a3c5ff85,#e5f7ff90 69%,#a0cbff50);box-shadow:inset 18px -20px 40px #85b5ff33}
 body:before{width:260px;height:260px;right:10%;top:-88px}body:after{width:330px;height:330px;left:11%;bottom:-240px}
-header{background:linear-gradient(100deg,#ffffffed,#ffffffb5 60%,#e2ecffd9);border-color:#fff;box-shadow:0 1px 7px #486b9f08}
+header{background:#fff;border-color:#fff;box-shadow:0 1px 7px #486b9f08}
 .top,main{width:100%;max-width:1480px;padding-inline:4%}.top{height:82px}.top .brand{font-size:19px;letter-spacing:1px;line-height:1.25;text-align:left;padding:0;gap:16px;white-space:nowrap}.brand small{display:block;letter-spacing:1.4px;font-size:10px;color:#6c7994;margin-top:4px}.top nav{gap:clamp(10px,3.5vw,66px)}.top nav button{position:relative;color:#2b3651;padding:0 3px;font-size:16px;font-weight:500;height:82px}.top nav .active{color:var(--blue);border:0;font-weight:700}.top nav .active:after{position:absolute;content:'';height:4px;border-radius:4px;background:var(--blue);bottom:0;left:50%;width:32px;transform:translateX(-50%)}
 .account summary{display:flex;align-items:center;gap:8px;cursor:pointer}.account{position:relative}.account .face{width:31px;height:31px}.account>div{position:absolute;right:0;top:44px;z-index:12;background:white;border-radius:12px;box-shadow:0 9px 32px #23407625;padding:8px;width:158px}.account button{width:100%}.role,.more{border-radius:40px;padding:6px 20px;font-weight:500}.role,.primary,.primary:hover{background:linear-gradient(100deg,#386cf8,#7581fa);border:1px solid #ffffff91;box-shadow:0 5px 12px #466bf024;color:white}.more{background:#ffffffab;color:var(--blue);border:2px solid white;box-shadow:var(--shadow);padding:8px 25px}
 button:hover,.accent,.eyebrow,.top nav button:hover{color:var(--blue);border-color:#94afff}.role:hover{color:white}.primary:hover,.role:hover{filter:brightness(1.06)}button:focus-visible,input:focus,select:focus,textarea:focus{outline:3px solid #658dff60;border-color:#6287ed}button,input,select,textarea{border-color:#dce5f6}p,small,.muted{color:#63708a}
@@ -386,7 +386,7 @@ function refreshDirectory(){
 function updateDirectoryQuery(value){directoryQuery=value;refreshDirectory()}
 function setDirectoryStatus(value){directoryStatus=value;refreshDirectory()}
 function setDirectoryDirection(value){directoryDirection=Number(value);refreshDirectory()}
-function openRoster(){view=1;filter=-1;directoryQuery='';directoryStatus='全部状态';directoryDirection=-1;go(0)}
+function openRoster(){view=0;filter=-1;directoryQuery='';directoryStatus='全部状态';directoryDirection=-1;go(0)}
 
 function inspect(n){choose(n);profile()}
 
