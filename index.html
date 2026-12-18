@@ -130,7 +130,7 @@ dialog.supportPopover>.stack{height:100%;min-height:0;gap:0}
 .map .mapCanvas>.zone,.map .mapCanvas>.pin{z-index:3}
 .map .zone{display:flex;align-items:center;gap:6px;white-space:nowrap;padding:6px 11px;border:1px solid #fff;border-radius:999px;background:#ffffffdf;color:#2d4166;box-shadow:0 3px 10px #47628a13;font-size:12px;font-weight:650}
 .map .zone i{width:8px;height:8px;flex:none;border-radius:50%;background:var(--zone)}.map .zone b{color:#71809b;font-size:11px}.map .zone.active{background:#eaf0ff;border-color:#b9ccff;color:#2855c5;box-shadow:0 0 0 2px #dce7ff}
-.map .pin{z-index:1}.map .pin .face{width:clamp(36px,3vw,48px);height:auto;border:3px solid #fff;box-shadow:0 3px 10px #334b6b20}.map .pin.sel{z-index:4}.map .pin span{top:calc(100% + 7px);padding:3px 10px;border-radius:999px;background:#386cf8;box-shadow:0 4px 12px #386cf82e;color:#fff;font-size:11px;font-weight:650;z-index:4}.map .pin.done:after{top:-3px;right:-3px;display:grid;place-items:center;width:19px;height:19px;border:2px solid white;border-radius:50%;background:#1ba77a;color:white;font-size:11px;font-weight:800;line-height:1;box-shadow:0 2px 5px #173d3520}.map .pin.await:after{content:'';top:-1px;right:-1px;width:13px;height:13px;border:3px solid white;border-radius:50%;background:#4678f5;box-shadow:0 2px 6px #25407830}
+.map .pin{z-index:1}.map .pin .face{width:clamp(36px,3vw,48px);height:auto;border:3px solid #fff;box-shadow:0 3px 10px #334b6b20}.map .mapCanvas>.pin.sel{z-index:4;transform:translate(-50%,-50%) scale(1.13)}.map .pin span{top:calc(100% + 7px);padding:3px 10px;border-radius:999px;background:#386cf8;box-shadow:0 4px 12px #386cf82e;color:#fff;font-size:11px;font-weight:650;z-index:4}.map .pin.done:after{top:-3px;right:-3px;display:grid;place-items:center;width:19px;height:19px;border:2px solid white;border-radius:50%;background:#1ba77a;color:white;font-size:11px;font-weight:800;line-height:1;box-shadow:0 2px 5px #173d3520}.map .pin.await:after{content:'';top:-1px;right:-1px;width:13px;height:13px;border:3px solid white;border-radius:50%;background:#4678f5;box-shadow:0 2px 6px #25407830}
 .mapLegend{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 18px;background:#fff}.mapLegendGroups,.mapLegendStates{display:flex;align-items:center;flex-wrap:wrap;gap:6px}.mapLegendStates{gap:14px;color:#5d6e8d;font-size:11px}.mapFilter{display:flex;align-items:center;gap:6px;padding:6px 9px;border:1px solid transparent;border-radius:999px;background:transparent;color:#53627e;font-size:11px;font-weight:550;white-space:nowrap}.mapFilter:hover{transform:none;background:#f4f7ff;border-color:#e2eaff;color:#315feb}.mapFilter.active{background:#edf3ff;border-color:#dce7ff;color:#315feb}.mapFilter .dot{width:8px;height:8px;margin:0;border-radius:50%}.mapStatusKey{display:flex;align-items:center;gap:5px;white-space:nowrap}.mapStatusMark{display:grid;place-items:center;width:16px;height:16px;border-radius:50%;background:#1ba77a;color:white;font-size:10px;font-style:normal;font-weight:800;line-height:1}.mapStatusMark.pending{width:12px;height:12px;border:3px solid white;background:#4678f5;box-shadow:0 0 0 1px #4678f5}
 @media(max-width:900px){.mapLegend{align-items:flex-start;flex-direction:column;padding:12px 16px}.mapLegendGroups{gap:4px}}
 @media(max-width:600px){.map .land{height:clamp(240px,72vw,350px);min-height:240px;aspect-ratio:auto}.mapCanvas{width:100%}.map .zone{gap:4px;padding:5px 8px;font-size:10px}.map .zone i{width:6px;height:6px}.map .zone b{font-size:10px}.map .pin .face{width:36px}.mapLegend{gap:8px;padding:10px 12px}.mapLegendStates{gap:12px;font-size:10px}.mapFilter{padding:5px 7px;font-size:10px}}
@@ -150,8 +150,8 @@ dialog.supportPopover>.stack{height:100%;min-height:0;gap:0}
 .map .zone b{font:inherit;color:inherit}
 .map .zone i{display:none}
 .map .pin .face{width:6cqw;background:white;border-radius:50%;padding:.24cqw;box-shadow:0 3px 7px #29406c26}
-.map .pin span{top:calc(100% + .2cqw);font-size:clamp(10px,1.35cqw,14px);line-height:1.35}
-.map .pin.sel span{padding:.12cqw .7cqw;border-radius:.9cqw}
+.map .pin span{top:calc(100% + .52cqw);padding:.32cqw .92cqw;font-size:clamp(10px,1.5cqw,16px);line-height:1.25;pointer-events:auto}
+.map .pin.sel span{font-weight:700;box-shadow:0 2px 6px #386cf82e}
 .map .pin.done:after,.map .pin.await:after{box-sizing:border-box;width:2.5cqw;height:2.5cqw;font-size:1.5cqw;right:-.3cqw;top:-.25cqw}
 .box.map{container-type:inline-size}
 @container (min-width:740px){
@@ -276,7 +276,7 @@ const names='林晓雨 陈浩 赵宇 王悦 李明 周可 苏安 许诺 陈果 �
 const sample=['下课后赶去图书馆的同学，来杯醒脑拿铁吗？下午三点凭学生证到店领券。用一周的核销率判断效果。','对比两班学生看到不同开场的到店转化率，保持价格一致。预算各100元，风险是两班人数不同。','我想体验店员，采访下课的同学，了解他们为什么排队。','为学生推出15元套餐，成本9元，固定支出300元，保本销量50份。','例如学生跟随同学买咖啡，因为从众心理会影响购买选择。']
 // Map coordinates use the same 1360 × 765 canvas as the island outlines.
 const mapPoint=([x,y])=>[100*x/1360,100*y/765]
-const positions=[[234,194],[915,193],[640,296],[236,512],[1014,469],[388,151],[1165,228],[745,355],[386,520],[1140,521],[370,267],[1033,185],[559,375],[896,521],[140,288]].map(mapPoint)
+const positions=[[234,194],[915,193],[640,296],[236,510],[1014,469],[395,123],[1165,228],[745,355],[386,510],[1140,521],[353,269],[1033,185],[549,370],[896,521],[140,288]].map(mapPoint)
 const base='拾光咖啡 · 校园营销季',key='paths-fde-1',aiConfigKey='paths-ai-settings'
 function loadAiConfig(){
  try{
@@ -346,7 +346,13 @@ function reset(){if(confirm('清除本次演示的任务和作品，恢复初始
 function show(html){modal.innerHTML='<div class="stack">'+html+'</div>';modal.showModal()}
 function person(n){return `<div class="flex person">${face(n)}<div><h2>${names[n]}</h2><small>电商 2401 · ${dirs[dir(n)]}方向　${status(n)}</small></div></div>`}
 function title(t,s,b=''){return `<div class="row heading"><div><h1>${!t.startsWith('你好')&&t.length<=7?t.slice(0,-2)+'<em>'+t.slice(-2)+'</em>':t}</h1><p>${s}</p></div>${b}</div>`}
-function choose(n){if(filter>=0&&dir(n)!==filter)filter=-1;i=n;render()}
+function choose(n){
+ const scrollLeft=document.querySelector('.map .land')?.scrollLeft
+ if(filter>=0&&dir(n)!==filter)filter=-1
+ i=n
+ render()
+ if(scrollLeft)document.querySelector('.map .land')?.scrollTo(scrollLeft,0)
+}
 function changeView(v){view=v;render()}
 function group(d){filter=d;if(d>=0&&dir(i)!==d)i=names.findIndex((_,n)=>dir(n)===d);render()}
 function roster(all=false){return '<div class="list">'+names.map((t,n)=>!all&&filter>=0&&dir(n)!==filter?'':btn(face(n)+'<div>'+t+'<small>'+jobs[dir(n)]+' · '+status(n)+'</small></div>',all?'go(1,'+n+')':'inspect('+n+')','flex '+(i===n?'chosen':''))).join('')+'</div>'}
