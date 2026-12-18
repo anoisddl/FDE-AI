@@ -129,7 +129,8 @@ dialog.supportPopover>.stack{height:100%;min-height:0;gap:0}
 @media(max-width:600px){.map .land{height:350px;min-height:350px}.map .zone{gap:4px;padding:5px 8px;font-size:10px}.map .zone i{width:6px;height:6px}.map .zone b{font-size:10px}.map .pin .face{width:36px}.mapLegend{gap:8px;padding:10px 12px}.mapLegendStates{gap:12px;font-size:10px}.mapFilter{padding:5px 7px;font-size:10px}}
 </style>
 <style>
-.face{object-fit:cover;background:#fff}
+.face{display:block;flex:0 0 auto;object-fit:cover;object-position:50% 50%;background:#fff}
+.flex.person,.directoryPerson,.followupTop,.account summary{align-items:center}
 .map .pin .face{width:clamp(36px,3vw,48px);height:clamp(36px,3vw,48px);aspect-ratio:1}
 @media(max-width:600px){.map .pin .face{width:36px;height:36px}}
 </style>
